@@ -1,0 +1,182 @@
+[
+ {
+  "ideia": "aakashnath/InvoiceGuard-AI",
+  "nota": 9.0,
+  "licenca": "MIT",
+  "quem_paga": "Empresa (PME/Contábil)",
+  "semanas": "2",
+  "risco": "Alto custo de softwares proprietários",
+  "rodada": "012"
+ },
+ {
+  "ideia": "talonicdev/talonic-python",
+  "nota": 9.0,
+  "licenca": "MIT",
+  "quem_paga": "Empresa (PME/Contábil)",
+  "semanas": "2",
+  "risco": "Dependência de API keys de concorrentes",
+  "rodada": "012"
+ },
+ {
+  "ideia": "vinta/hal-9000",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Escritórios de contabilidade e advocacia (consultoria de documentos)",
+  "semanas": "não apurado",
+  "risco": "alucinações de contexto em consultas jurídicas sem ajuste fino",
+  "rodada": "002"
+ },
+ {
+  "ideia": "ainova-systems/operator-autopilot",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Empreendedores e gestoras de PMEs (automação de tarefas)",
+  "semanas": "não apurado",
+  "risco": "falhas silenciosas em automação crítica sem feedback humano",
+  "rodada": "002"
+ },
+ {
+  "ideia": "RavioleLabs/invoice-fixtures",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Desenvolvedores/startups de IA",
+  "semanas": "2",
+  "risco": "Dados sintéticos podem não replicar 100% a complexidade do padrão fiscal brasileiro (códigos de barra, Sefaz).",
+  "rodada": "004"
+ },
+ {
+  "ideia": "tinyasr",
+  "nota": 8.0,
+  "licenca": "GPL-3.0",
+  "quem_paga": "Micro e pequenas empresas / desenvolvedores (tipo de cliente: desenvolvedor/tech)",
+  "semanas": "não apurado",
+  "risco": "precisão em ruídos reais de ambiente brasileiro e degradação de accuracy em sotaques regionais com modelos quantizados INT4",
+  "rodada": "005"
+ },
+ {
+  "ideia": "nampara-ai/librarian",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "PMEs varejistas e escritórios contábeis que acumulam PDFs",
+  "semanas": "6 semanas",
+  "risco": "Dependência de qualidade do texto de entrada",
+  "rodada": "007"
+ },
+ {
+  "ideia": "unified-kg-rag-on-aws",
+  "nota": 8.0,
+  "licenca": "Apache-2.0",
+  "quem_paga": "empresa (escritório de advocacia/contabilidade)",
+  "semanas": "2",
+  "risco": "necessidade de atualização manual do índice",
+  "rodada": "009"
+ },
+ {
+  "ideia": "dreamshiftdev/dreamshift",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Escritórios de contabilidade e PMEs (adoção comunitária)",
+  "semanas": "incerta",
+  "risco": "mercado saturado de automação",
+  "rodada": "010"
+ },
+ {
+  "ideia": "Macenajp/Security-Log-Analyzer",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "PMEs e escritórios de contabilidade (serviço de segurança e auditoria)",
+  "semanas": "6",
+  "risco": "Necessidade de conhecimento técnico para configuração de logs em ambientes brasileiros diversificados",
+  "rodada": "011"
+ },
+ {
+  "ideia": "analyticTalesmith/invoice-ocr-llm-finetune",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Desenvolvedor (Indie/Estúdio)",
+  "semanas": "4",
+  "risco": "Complexidade de finetuning e falta de pesos",
+  "rodada": "012"
+ },
+ {
+  "ideia": "lektohq/lekto",
+  "nota": 8.0,
+  "licenca": "GPL-3.0",
+  "quem_paga": "empresas de médio/grande porte que exigem compliance e auto-hospedagem",
+  "semanas": "4",
+  "risco": "curva de implantação exige conhecimento técnico interno",
+  "rodada": "015"
+ },
+ {
+  "ideia": "openamer/openamer",
+  "nota": 7.0,
+  "licenca": "Apache-2.0",
+  "quem_paga": "Pequenos varejos (análise de vendas/estoque)",
+  "semanas": "não apurado",
+  "risco": "performance de queries vetoriais em hardware de entrada sob carga",
+  "rodada": "002"
+ },
+ {
+  "ideia": "patrick-john02/Document-Intelligence-MCP",
+  "nota": 7.0,
+  "licenca": "MIT",
+  "quem_paga": "Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais",
+  "semanas": "4 semanas",
+  "risco": "Precisão de OCR em documentos fiscais brasileiros",
+  "rodada": "007"
+ },
+ {
+  "ideia": "sentinel-rag",
+  "nota": 7.0,
+  "licenca": "MIT",
+  "quem_paga": "empresa (multinacional/grandes firmas)",
+  "semanas": "3",
+  "risco": "complexidade de sincronização de políticas",
+  "rodada": "009"
+ },
+ {
+  "ideia": "mstieblov/oxium",
+  "nota": 7.0,
+  "licenca": "Apache-2.0",
+  "quem_paga": "Desenvolvedores e startups (Android de entrada)",
+  "semanas": "não informado",
+  "risco": "estabilidade de agentes em dispositivos variados",
+  "rodada": "010"
+ },
+ {
+  "ideia": "s-actom/arcanexcrm",
+  "nota": 7.0,
+  "licenca": "MIT",
+  "quem_paga": "Profissionais de vendas WhatsApp (self-hosted)",
+  "semanas": "não informado",
+  "risco": "precisão de IA em pipelines sem supervisão",
+  "rodada": "010"
+ },
+ {
+  "ideia": "Zacharon/fixloop",
+  "nota": 7.0,
+  "licenca": "MIT",
+  "quem_paga": "Desenvolvedores (manutenção de serviços)",
+  "semanas": "não informado",
+  "risco": "niche pequeno de teste e correção",
+  "rodada": "010"
+ },
+ {
+  "ideia": "dansasser/claude-code-marketplace",
+  "nota": 7.0,
+  "licenca": "MIT",
+  "quem_paga": "Desenvolvedores (marketplace plugins)",
+  "semanas": "não informado",
+  "risco": "compete com ecossistema vasto de agentes",
+  "rodada": "010"
+ },
+ {
+  "ideia": "adonaiongaia/MikroTitan",
+  "nota": 7.0,
+  "licenca": "GPL-3.0",
+  "quem_paga": "Escritórios de contabilidade e PMEs (licença ou serviço de implementação com SSD)",
+  "semanas": "7",
+  "risco": "Dependência de hardware com SSD para performance ótima, elevando custo de entrada em regiões com hardware mais antigo",
+  "rodada": "011"
+ }
+]

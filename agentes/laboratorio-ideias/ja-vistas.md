@@ -1,0 +1,54 @@
+# Ideias já vistas
+- Ave Maria | CONFERE | clientes premium | não apurado | risco de administração de registros | rodada 001
+- Pipoca de Dados | CONFERE | pequenos varejos | não apurado | compliance com SEFAZ | rodada 001
+- Roteador de Redes | CONFERE | integradores de redes | não apurado | consulta manual fora de regulação | rodada 001
+- Célula de Agentes | CONFERE | pequenos empreendedores | não apurado | custos de modelo na nuvem | rodada 001
+- Raganinha | CONFERE | universitários públicos | não apurado | ausência de licença declarada | rodada 001
+- vinta/hal-9000 | 8 | Escritórios de contabilidade e advocacia (consultoria de documentos) | não apurado | alucinações de contexto em consultas jurídicas sem ajuste fino | rodada 002
+- openamer/openamer | 7 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | rodada 002
+- ainova-systems/operator-autopilot | 8 | Empreendedores e gestoras de PMEs (automação de tarefas) | não apurado | falhas silenciosas em automação crítica sem feedback humano | rodada 002
+- vsokoltsov/invoices-ocr | 4 | Contadores/PMEs | 6 | Licença não declarada impede uso comercial direto; modelo treinado em layouts internacionais, não brasileiros. | rodada 004
+- AnvishaAJawanjal/LedgerLens | 3 | PMEs com conectividade limitada | 8 | Código fechado sem licença; OCR offline em imagens de baixa qualidade reduz acurácia fiscal. | rodada 004
+- RavioleLabs/invoice-fixtures | 8 | Desenvolvedores/startups de IA | 2 | Dados sintéticos podem não replicar 100% a complexidade do padrão fiscal brasileiro (códigos de barra, Sefaz). | rodada 004
+- titron | 4 | PMEs e profissionais liberais (tipo de cliente: pequeno negócio) | não apurado | dependência de hardware Apple específico e otimização de LLM em dispositivos de baixo consumo não detalhada | rodada 005
+- lecta-live-subtitles | 3 | Instituições de ensino e empresas (tipo de cliente: organização) | não apurado | adaptação de modelo para português brasileiro e remoção de eco não indicada nas fontes | rodada 005
+- tinyasr | 8 | Micro e pequenas empresas / desenvolvedores (tipo de cliente: desenvolvedor/tech) | não apurado | precisão em ruídos reais de ambiente brasileiro e degradação de accuracy em sotaques regionais com modelos quantizados INT4 | rodada 005
+- Starlight-Tree/StoreChat | 5 | cliente PME varejista | 8 | integração com sistemas existentes e LGPD | rodada 006
+- leman2307/inventory-intelligence | 5 | dono de restaurantes | 6 | modelo não treinado com dados locais | rodada 006
+- fleury-fcn/DataBricks_project | 0 | não apurado | não apurado | licença não declarada impede uso comercial | rodada 006
+- Akram1233/E-Commerce-Sales-Analytics-Demand-Forecasting-System | 0 | não apurado | não apurado | licença não declarada impede uso comercial | rodada 006
+- nadhil13/GridForecast | 0 | não serve | não apurado | foco em eletricidade 2050 | rodada 006
+- DarkSwordman999/flower-demand-planning | 0 | não serve | não apurado | fora do escopo | rodada 006
+- Prince-410/western-india-peak-forecast | 0 | não serve | não apurado | Índia específica | rodada 006
+- dnitucodes/retail-demand-forecasting | 0 | não apurado | não apurado | licença não declarada | rodada 006
+- externos | 0 | não serve | não apurado | projetos acadêmicos/corporativos | rodada 006
+- Aastharanaa/retail-demand-forecasting-model | 0 | não serve | não apurado | downloads/likes zerados | rodada 006
+- NityaSharma26/sales-demand-forecasting | 0 | não serve | não apurado | downloads/likes zerados | rodada 006
+- nampara-ai/librarian | 8 | PMEs varejistas e escritórios contábeis que acumulam PDFs | 6 semanas | Dependência de qualidade do texto de entrada | rodada 007
+- patrick-john02/Document-Intelligence-MCP | 7 | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | rodada 007
+- DeepTechJay/documind-ai | 2 | Empreendedores brasileiros que precisam consultar manuais ou contratos | 0 semanas | Licença não declarada impede uso comercial | rodada 007
+- unified-kg-rag-on-aws | 8 | empresa (escritório de advocacia/contabilidade) | 2 | necessidade de atualização manual do índice | rodada 009
+- sentinel-rag | 7 | empresa (multinacional/grandes firmas) | 3 | complexidade de sincronização de políticas | rodada 009
+- simple-local-rag | 5 | comércio varejista/prestador de serviço | 1 | falta de interface amigável | rodada 009
+- dreamshiftdev/dreamshift | 8 | Escritórios de contabilidade e PMEs (adoção comunitária) | incerta | mercado saturado de automação | rodada 010
+- mstieblov/oxium | 7 | Desenvolvedores e startups (Android de entrada) | não informado | estabilidade de agentes em dispositivos variados | rodada 010
+- s-actom/arcanexcrm | 7 | Profissionais de vendas WhatsApp (self-hosted) | não informado | precisão de IA em pipelines sem supervisão | rodada 010
+- Zacharon/fixloop | 7 | Desenvolvedores (manutenção de serviços) | não informado | niche pequeno de teste e correção | rodada 010
+- iacompa/iacompa | 0 | N/A | N/A | projeto é agência comercial, não técnico aberto | rodada 010
+- dansasser/claude-code-marketplace | 7 | Desenvolvedores (marketplace plugins) | não informado | compete com ecossistema vasto de agentes | rodada 010
+- barryw/vice-mcp | 6 | Entusiastas automação (MCP + emulação) | não informado | licença não declarada limita uso comercial | rodada 010
+- Best 50+ Open Source AI Agents Listed | 0 | N/A | N/A | é lista curada, não projeto técnico | rodada 010
+- slavakurilyak/awesome-ai-agents | 0 | N/A | N/A | é lista curada, não projeto técnico | rodada 010
+- Macenajp/Security-Log-Analyzer | 8 | PMEs e escritórios de contabilidade (serviço de segurança e auditoria) | 6 | Necessidade de conhecimento técnico para configuração de logs em ambientes brasileiros diversificados | rodada 011
+- m-usman-k/small-ai-experiments | 3 | Não apurado | 8 | Incerteza legal sobre direitos autorais e viabilidade de produto fechado | rodada 011
+- adonaiongaia/MikroTitan | 7 | Escritórios de contabilidade e PMEs (licença ou serviço de implementação com SSD) | 7 | Dependência de hardware com SSD para performance ótima, elevando custo de entrada em regiões com hardware mais antigo | rodada 011
+- aakashnath/InvoiceGuard-AI | 9 | Empresa (PME/Contábil) | 2 | Alto custo de softwares proprietários | rodada 012
+- analyticTalesmith/invoice-ocr-llm-finetune | 8 | Desenvolvedor (Indie/Estúdio) | 4 | Complexidade de finetuning e falta de pesos | rodada 012
+- talonicdev/talonic-python | 9 | Empresa (PME/Contábil) | 2 | Dependência de API keys de concorrentes | rodada 012
+- Whisper Medium Português | 5 | desenvolvedores/usuários | gratuito (código aberto) | não apurado | Modelo "grande" gratuito; "medium" otimiza hardware comum, mas não comprova economia real para usuário final | rodada 013
+- Aditya35335/gridpulse | 3 | empresa que paga conta de energia | 2 | risco legal por licença não declarada | rodada 014
+- apoorva-shree/Vyapaar_Intelligence | 4 | comerciante varejista que perde vendas | 3 | risco legal por licença não declarada | rodada 014
+- vaishnavityra712/Global-Ocean-Freight-Demand-Forecasting-Container-Capacity-Optimization | 5 | importador que paga frete internacional | 4 | risco legal por licença não declarada | rodada 014
+- lektohq/lekto | 8 | empresas de médio/grande porte que exigem compliance e auto-hospedagem | 4 | curva de implantação exige conhecimento técnico interno | rodada 015
+- AndreasDietzel/document-scanner | 6 | profissionais autônomos e pequenas empresas | 3 | dependência de chaves de API externas gera custos recorrentes | rodada 015
+- iamsaiteja/buildmind-ai | 5 | empresas do setor da construção civil | 2 | licença não declarada impede uso comercial seguro | rodada 015

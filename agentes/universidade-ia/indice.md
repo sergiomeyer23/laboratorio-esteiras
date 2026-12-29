@@ -1,0 +1,9 @@
+# Índice · Universidade IA
+
+| Rodada | Tema | Arquivo | Quando (Brasília) |
+|---|---|---|---|
+| 001 | agentes e multiagentes | rodadas/001-20261227T2316Z.md | 2026-12-27 20:16:09 |
+| 007 | agentes e multiagentes | rodadas/007-20261228T1605Z.md | 2026-12-28 13:05:15 |
+| 008 | RAG local barato | rodadas/008-20261228T1805Z.md | 2026-12-28 15:05:41 |
+| 009 | modelos pequenos e provedores gratuitos | rodadas/009-20261228T2013Z.md | 2026-12-28 17:13:32 |
+| 013 | agentes e multiagentes | rodadas/013-20261229T0405Z.md | 2026-12-29 01:05:22 |

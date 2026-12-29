@@ -1,0 +1,5 @@
+[
+ "vsokoltsov/invoices-ocr | 4 | Contadores/PMEs | 6 | Licença não declarada impede uso comercial direto; modelo treinado em layouts internacionais, não brasileiros.",
+ "AnvishaAJawanjal/LedgerLens | 3 | PMEs com conectividade limitada | 8 | Código fechado sem licença; OCR offline em imagens de baixa qualidade reduz acurácia fiscal.",
+ "RavioleLabs/invoice-fixtures | 8 | Desenvolvedores/startups de IA | 2 | Dados sintéticos podem não replicar 100% a complexidade do padrão fiscal brasileiro (códigos de barra, Sefaz)."
+]

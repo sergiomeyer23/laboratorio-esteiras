@@ -1,0 +1,12 @@
+# Índice · Garimpo
+
+| Rodada | Tema | Arquivo | Quando (Brasília) |
+|---|---|---|---|
+| 001 | agentes e multiagentes | rodadas/001-20261227T2239Z.md | 2026-12-27 19:39:52 |
+| 002 | RAG local barato | rodadas/002-20261228T0035Z.md | 2026-12-27 21:35:28 |
+| 004 | agentes e multiagentes | rodadas/004-20261228T0441Z.md | 2026-12-28 01:41:46 |
+| 005 | RAG local barato | rodadas/005-20261228T1035Z.md | 2026-12-28 07:35:23 |
+| 007 | agentes e multiagentes | rodadas/007-20261228T1835Z.md | 2026-12-28 15:35:13 |
+| 010 | agentes e multiagentes | rodadas/010-20261229T0035Z.md | 2026-12-28 21:35:50 |
+| 013 | agentes e multiagentes | rodadas/013-20261229T1052Z.md | 2026-12-29 07:52:52 |
+| 014 | RAG local barato | rodadas/014-20261229T1150Z.md | 2026-12-29 08:50:01 |

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.out
+*.pid
+*.tmp
+*.lock
+.env
+.env.*
+juiz-setup/

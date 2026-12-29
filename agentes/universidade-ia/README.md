@@ -1,0 +1,40 @@
+# Universidade IA
+
+[Voltar ao painel](../../PAINEL.md)
+
+## Missão
+
+Selecionar artigos científicos abertos nos três temas do refoco (agentes e multiagentes; RAG local barato; modelos pequenos e provedores gratuitos) e traduzi-los em prática.
+
+## Etapas
+
+1. Triagem: escolhe um artigo aberto.
+2. Método: conjunto de teste, métrica, referência e risco de contaminação.
+3. Aplicação: tarefa prática no Brasil.
+4. Parecer: APTO ou DESCARTADO.
+
+## Cadência
+
+4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
+
+Situação: ativa. Última execução: 2026-12-29 01:05:22, rodada gravada (013 agentes e multiagentes).
+
+## Régua aplicada pelo juiz
+
+Régua própria para artigos: aderência e fontes, resultado mensurável, método reproduzível, risco de contaminação e tarefa prática no Brasil. Licença comercial e quem paga não são exigidos.
+
+Texto completo em [juiz/regras.md](../../juiz/regras.md).
+
+## Onde ler
+
+- [atual.md](atual.md): resumo atual
+- [diretriz.md](diretriz.md): diretriz vigente do juiz
+- [rodadas/](rodadas/): 5 entrega(s)
+- [indice.md](indice.md): índice das rodadas
+
+## Últimos vereditos do juiz
+
+| Quando | Entrega | Veredito | Nota | Motivo principal |
+|---|---|---|---|---|
+| 2026-12-29 09:00:31 | [013](../../juiz/vereditos/universidade-013-20261229T090031.md) | AJUSTAR | 5 | Resultado traz apenas ganho qualitativo na métrica de localização, sem números ou percentuais medidos no benchmark Who&When Pro. |
+| 2026-12-29 08:48:58 | [013](../../juiz/vereditos/universidade-013-20261229T084858.md) | REPROVAR | 3 | Não conferiu nem declarou a licença do método AFALens, do código ou do benchmark Who&When Pro. |

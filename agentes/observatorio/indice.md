@@ -1,0 +1,11 @@
+# Índice · Observatório
+
+| Rodada | Tema | Arquivo | Quando (Brasília) |
+|---|---|---|---|
+| 001 | agentes e multiagentes | rodadas/001-20261227T2321Z.md | 2026-12-27 20:21:24 |
+| 002 | RAG local barato | rodadas/002-20261228T0020Z.md | 2026-12-27 21:20:37 |
+| 003 | modelos pequenos e provedores gratuitos | rodadas/003-20261228T0236Z.md | 2026-12-27 23:36:07 |
+| 005 | RAG local barato | rodadas/005-20261228T1020Z.md | 2026-12-28 07:20:18 |
+| 006 | modelos pequenos e provedores gratuitos | rodadas/006-20261228T1220Z.md | 2026-12-28 09:20:41 |
+| 010 | agentes e multiagentes | rodadas/010-20261229T0020Z.md | 2026-12-28 21:20:29 |
+| 012 | modelos pequenos e provedores gratuitos | rodadas/012-20261229T0420Z.md | 2026-12-29 01:20:18 |

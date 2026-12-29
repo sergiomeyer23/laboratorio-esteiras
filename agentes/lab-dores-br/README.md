@@ -1,0 +1,36 @@
+# Lab Dores BR
+
+[Voltar ao painel](../../PAINEL.md)
+
+## Missão
+
+Levantar dores pagas e concretas de pequenos negócios brasileiros: tarefas manuais repetitivas ou funções ausentes em programas pagos.
+
+## Etapas
+
+1. Escolhe o próximo público da fila.
+2. Busca páginas públicas sobre tarefas manuais e retrabalho.
+3. Lista até 2 dores com fonte, ou encerra sem novidade.
+
+## Cadência
+
+2 vezes por dia (08h17 e 16h17), horário de Brasília.
+
+Situação: ativa. Última execução: 2026-12-29 08:10:33, sem novidade (lojista de varejo).
+
+## Régua aplicada pelo juiz
+
+Aderência ao tema, fontes reais abertas na rodada, aplicabilidade ao Brasil por uma pessoa sozinha, licença conferida, evidência de quem paga, achado concreto e sem repetição.
+
+Texto completo em [juiz/regras.md](../../juiz/regras.md).
+
+## Onde ler
+
+- [atual.md](atual.md): resumo atual
+- [diretriz.md](diretriz.md): diretriz vigente do juiz
+- [rodadas/](rodadas/): 0 entrega(s)
+- [descartes/](descartes/): testes iniciais descartados, fora do histórico válido
+
+## Últimos vereditos do juiz
+
+Nenhuma entrega julgada até agora.

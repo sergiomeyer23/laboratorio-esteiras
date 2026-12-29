@@ -1,0 +1,12 @@
+# Funcionalidades vistas
+- O001 | Caixa Fácil MEI | Aplicar OCR de IA para extração automática de campos em PDFs de comprovantes de vendas, substituindo digitação manual. | DESCARTAR
+- O002 | Validador Fiscal NF-e/NFS-e | Criar script Python que lê arquivo PDF sintético e chama endpoint https://validar.iti.gov.br, parseando resposta JSON para confirmar validação de assinatura. | RECOMENDAR TESTE
+- O003 | Ditado Técnico | Experimento com áudio sintético para validar acurácia >70% em termos técnicos. | DESCARTAR
+- O004 | Reposição de Estoque | Algoritmo de sugestão automática de reabastecimento que calcula a quantidade ideal com base em vendas reais e prazo de entrega do fornecedor. | PENDENTE
+- O005 | Mercavel | Alertar automaticamente quando o preço unitário do produto 'Mercavel' cair abaixo de 15% do custo médio nacional monitorado pelo Custo Por Prato. | sem decisão explícita
+- O006 | Caixa Fácil MEI | Validador Fiscal NF-e/NFS-e - script Python que lê arquivo PDF sintético e chama endpoint https://validar.iti.gov.br, parseando resposta JSON para confirmar val | sem decisão explícita
+- O007 | Validador Fiscal NF-e/NFS-e | Script Python que valida XML de NF-e/NFS-e pelo endpoint https://validar.iti.gov.br, parseando JSON para identificar código de rejeição e mensagem de correção. | DESCARTAR
+- O008 | Ditado Técnico | dentro das restrições de não criar produto novo e garantir vantagem concreta frente à planilha/digitação manual. | sem decisão explícita
+- O009 | Reposição de Estoque | Alerta automático de reposição com previsão semanal por SKU usando modelo LightGBM treinado com histórico do GestãoClick. | RECOMENDAR TESTE
+- O010 | Mercavel | Orçamento estimado consolidado por IA antes do contato formal, com comparação de fornecedores e validação de limite de preço. | RECOMENDAR TESTE
+- O011 | Caixa Fácil MEI | Previsão de risco de ruptura por SKU com 72h de antecedência usando regressão logística sobre histórico de vendas e prazo de fornecedor. | DESCARTAR

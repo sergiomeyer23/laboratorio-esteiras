@@ -1,0 +1,5 @@
+[
+ "titron | 4 | PMEs e profissionais liberais (tipo de cliente: pequeno negócio) | não apurado | dependência de hardware Apple específico e otimização de LLM em dispositivos de baixo consumo não detalhada",
+ "lecta-live-subtitles | 3 | Instituições de ensino e empresas (tipo de cliente: organização) | não apurado | adaptação de modelo para português brasileiro e remoção de eco não indicada nas fontes",
+ "tinyasr | 8 | Micro e pequenas empresas / desenvolvedores (tipo de cliente: desenvolvedor/tech) | não apurado | precisão em ruídos reais de ambiente brasileiro e degradação de accuracy em sotaques regionais com modelos quantizados INT4"
+]

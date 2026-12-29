@@ -1,0 +1,40 @@
+# Oficina de IA
+
+[Voltar ao painel](../../PAINEL.md)
+
+## Missão
+
+Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fácil MEI, Validador Fiscal NF-e/NFS-e, Ditado Técnico, Reposição de Estoque e Mercavel.
+
+## Etapas
+
+1. Radar: problema e funcionalidade proposta.
+2. Compras: evidência de gasto e custo de adoção.
+3. Bancada: implementação e experimento com métrica.
+4. Direção: recomenda teste, deixa pendente ou descarta.
+
+## Cadência
+
+4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
+
+Situação: ativa. Última execução: 2026-12-29 08:45:27, sem novidade (Validador Fiscal NF-e/NFS-e).
+
+## Régua aplicada pelo juiz
+
+Aderência ao tema, fontes reais abertas na rodada, aplicabilidade ao Brasil por uma pessoa sozinha, licença conferida, evidência de quem paga, achado concreto e sem repetição. Além disso: ligação a um dos 5 produtos e experimento com métrica, meta e limite de reprovação.
+
+Texto completo em [juiz/regras.md](../../juiz/regras.md).
+
+## Onde ler
+
+- [atual.md](atual.md): resumo atual
+- [diretriz.md](diretriz.md): diretriz vigente do juiz
+- [rodadas/](rodadas/): 11 entrega(s)
+- [vistas.md](vistas.md): funcionalidades já propostas
+- [resumos/](resumos/): histórico de resumos
+
+## Últimos vereditos do juiz
+
+| Quando | Entrega | Veredito | Nota | Motivo principal |
+|---|---|---|---|---|
+| 2026-12-29 08:47:48 | [O011](../../juiz/vereditos/oficina-O011-20261229T084748.md) | REPROVAR | 2 | A implementação baseia-se no repositório sistema-caixa-python sem licença declarada, configurando falha grave pela régua. |

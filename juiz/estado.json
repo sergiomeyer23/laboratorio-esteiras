@@ -1,0 +1,127 @@
+{
+ "esteiras": {
+  "laboratorio": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 1,
+   "aprovadas": 0,
+   "ajustes": 1,
+   "reprovadas": 0,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "015",
+    "veredito": "AJUSTAR",
+    "nota": 5,
+    "quando": "2026-12-29 08:47:48",
+    "motivo": "Vencedor lekto mira bancos e seguradoras e exige TI interna, fugindo do perfil de produto executável por uma pessoa sozinha no Brasil."
+   }
+  },
+  "oficina": {
+   "reprovacoes_seguidas": 1,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 1,
+   "aprovadas": 0,
+   "ajustes": 0,
+   "reprovadas": 1,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "O011",
+    "veredito": "REPROVAR",
+    "nota": 2,
+    "quando": "2026-12-29 08:48:08",
+    "motivo": "A implementação baseia-se no repositório sistema-caixa-python sem licença declarada, configurando falha grave pela régua."
+   }
+  },
+  "garimpo": {
+   "reprovacoes_seguidas": 1,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 2,
+   "aprovadas": 0,
+   "ajustes": 1,
+   "reprovadas": 1,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "014",
+    "veredito": "REPROVAR",
+    "nota": 4,
+    "quando": "2026-12-29 08:50:20",
+    "motivo": "Campos Feito, Pendente e Próxima tarefa vieram como 'não detalhado pelo modelo', sem próximo passo verificável."
+   }
+  },
+  "observatorio": {
+   "reprovacoes_seguidas": 1,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 1,
+   "aprovadas": 0,
+   "ajustes": 0,
+   "reprovadas": 1,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "012",
+    "veredito": "REPROVAR",
+    "nota": 0,
+    "quando": "2026-12-29 08:48:58",
+    "motivo": "Entrega vazia: Sinais, Série e Ponte trazem apenas 'Nada apurado', sem nenhum achado concreto."
+   }
+  },
+  "universidade": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 1,
+   "aprovadas": 0,
+   "ajustes": 1,
+   "reprovadas": 0,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "013",
+    "veredito": "AJUSTAR",
+    "nota": 5,
+    "quando": "2026-12-29 09:01:09",
+    "motivo": "Resultado traz apenas ganho qualitativo na métrica de localização, sem números ou percentuais medidos no benchmark Who&When Pro."
+   }
+  },
+  "arbitro": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 1,
+   "aprovadas": 0,
+   "ajustes": 1,
+   "reprovadas": 0,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "L013-O011",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-29 08:49:46",
+    "motivo": "Aplicou a régua de 0 a 5 igualmente aos dois lados com justificativa ponto a ponto e resultado coerente (0 a 0, empate)."
+   }
+  }
+ },
+ "julgadas": {
+  "laboratorio": [
+   "015"
+  ],
+  "oficina": [
+   "O011"
+  ],
+  "garimpo": [
+   "013",
+   "014"
+  ],
+  "observatorio": [
+   "012"
+  ],
+  "universidade": [
+   "013"
+  ],
+  "arbitro": [
+   "L013-O011"
+  ]
+ }
+}

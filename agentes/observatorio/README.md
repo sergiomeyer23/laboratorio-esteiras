@@ -1,0 +1,41 @@
+# Observatório
+
+[Voltar ao painel](../../PAINEL.md)
+
+## Missão
+
+Acompanhar sinais e tendências nos três temas do refoco e avaliar se fazem sentido no Brasil.
+
+## Etapas
+
+1. Sinais: mudança mensurável fora do Brasil.
+2. Série: a tendência é consistente?
+3. Ponte: condições de adoção no Brasil.
+4. Contraprova: equivalentes brasileiros.
+5. Direção: APTO ou DESCARTADO para teste.
+
+## Cadência
+
+4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
+
+Situação: ativa. Última execução: 2026-12-29 01:20:18, rodada gravada (012 modelos pequenos e provedores gratuitos).
+
+## Régua aplicada pelo juiz
+
+Aderência ao tema, fontes reais abertas na rodada, aplicabilidade ao Brasil por uma pessoa sozinha, licença conferida, evidência de quem paga, achado concreto e sem repetição.
+
+Texto completo em [juiz/regras.md](../../juiz/regras.md).
+
+## Onde ler
+
+- [atual.md](atual.md): resumo atual
+- [diretriz.md](diretriz.md): diretriz vigente do juiz
+- [rodadas/](rodadas/): 7 entrega(s)
+- [indice.md](indice.md): índice das rodadas
+- [descartes/](descartes/): testes iniciais descartados, fora do histórico válido
+
+## Últimos vereditos do juiz
+
+| Quando | Entrega | Veredito | Nota | Motivo principal |
+|---|---|---|---|---|
+| 2026-12-29 08:48:44 | [012](../../juiz/vereditos/observatorio-012-20261229T084844.md) | REPROVAR | 0 | Entrega vazia: Sinais, Série e Ponte trazem apenas 'Nada apurado', sem nenhum achado concreto. |
