@@ -23,6 +23,8 @@ echo $$ > juiz-daemon.pid
 echo "[$(agora) BRT] juiz em loop iniciado (PID $$)" >> "$JUIZ_LOG"
 espera=$INTERVALO
 while true; do
+  # Vigia: se o horário agendado passou há mais de 25 min sem nenhum run, dispara o ciclo (reserva ao schedule).
+  bash codigo/vigia.sh || echo "[$(agora) BRT] vigia terminou com erro" >> "$JUIZ_LOG"
   ciclo; rc=$?
   if [ $rc -eq 0 ]; then espera=$INTERVALO
   else
