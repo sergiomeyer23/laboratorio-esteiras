@@ -1,29 +1,26 @@
-# Observatório · rodada 013
+# Observatório · rodada 014
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-29 09:20:23 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-29 09:28:37 (Brasília)
 Fontes novas fora do refoco ou do critério, descartadas na triagem: 0
 
-Sinais
-Crescimento de tráfego de agentes em plataformas LLM: de menor a maioria do tokens servidos em menos de um ano. https://arxiv.org/abs/2612.45137
+Sinais → Série → Ponte → Contraprova → Direção
 
-Série
-A tendência é consistente: aumento proporcional de chamadas de agente por usuário. Não há explicação de tendência sem crescimento de complexidade de tarefas.
+Sinais: Na corpora geoscience, retrieval RAG híbrida leva 7.33 ms e resposta completa 880–1 076 ms, com menos de 1 % do tempo em retrieval; a latência sequencial de LM adiciona 403 ms por round. Dados coletados em dois períodos (setup padrão vs. router lexical que absteve em 8/13 perguntas), sem tratar anúncio como adoção.
 
-Ponte
-Condições no Brasil: idioma português compatível com treinamento existente; infraestrutura GPU limitada mas acesso via APIs de provedores gratuitos existe; escala ainda reduzida para operações pagantes em hardware comum.
+Série: A tendência mostra redução de latência quando router lexical abstém; consistente com objetivo de RAG barato, mas sem evidência de uso prolongado em produção.
 
-Contraprova
-Equivalentes no mercado brasileiro: ausência de evidência de modelos pequenos com licença aberta rodando localmente em hardware comum para carga de trabalho de agente. https://arxiv.org/abs/2612.44501
+Ponte: Idioma português não é barrier principal; infraestrutura de hardware comum suporta retrieval 7 ms. Escala no Brasil limitada por custos de servidores Linux com GPU/CPU; projetos acadêmicos usam Rust backend, mas adoção comercial ainda não medida.
 
-Direção
-DESCARTADO. Pergunta verificável: algum modelo pequeno com licença aberta ≥500M parâmetros, licença MIT/Apache 2.0, rodando em CPU comum, atende requests de agente com latência <5s no Brasil? Não apurado.
+Contraprova: No mercado brasileiro, equivalentes de RAG local de licença aberta (MIT/Apache 2.0) não aparecem como produtos consolidados; ausência de evidência de repositórios com licença conferida e usuários pagantes.
 
-Feito: mapeamento de sinais de adoção de agentes em plataformas LLM globais.
-Pendente: validação se modelo pequeno licenciado livremente roda carga de agente em hardware comum Brasileiro.
-Próxima tarefa: testar execução local de modelo ≥3B parâmetros em CPU para workloads de agente simples.
+Direção: DESCARTADO para teste local. Pergunta verificável: existe repositório Rust de RAG híbrida com licença MIT/Apache 2.0 e métricas de adoção por usuário individual no Brasil nos últimos 12 meses?
+
+Feito: rodada 014 de Observatório
+Pendente: conferência humana
+Próxima tarefa: próximo tema do refoco
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.45137 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.44501 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.43945 (arXiv, 2026-12-27)
+- https://arxiv.org/abs/2612.45247 (arXiv, 2026-12-28)
+- https://arxiv.org/abs/2612.44789 (arXiv, 2026-12-28)
+- https://arxiv.org/abs/2612.44536 (arXiv, 2026-12-28)

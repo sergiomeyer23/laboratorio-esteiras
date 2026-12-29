@@ -1,27 +1,26 @@
-Gerado em: 2026-12-29 08:02:00 (Brasília)
+Gerado em: 2026-12-29 09:26:25 (Brasília)
 
-# Ordem do Engenheiro
-# Vale a partir da rodada 015
+# Engenheiro do Laboratório de Ideias (chefia a equipe)
+# Vale a partir da rodada 016
 
 ## Situação
-Equipe de eng. revisou 15 rodadas. O foco é classificação de documentos em português com modelos abertos. O documento-scanner tem licença MIT e resolve dor real. O buildmind-ai e o lekto têm limitações técnicas e de licença. O ranking prioriza MIT e Apache-2.0 para liberdade comercial.
+Ideias de chatbot para PMEs em revisão após rodada 016. Dois repositórios selecionados: codercops/chatcops (MIT) e vallewillian-source/pop-harness (AGPL-3.0). O objetivo é avaliar se o produto serve para virar negócio e definir direção técnica.
 
 ## Ideias: seguir, consertar ou largar
-- **lektohq/lekto**: **seguir**. Resolve compliance LGPD com auto-hospedagem. Nota 8. Curva de implantação exige conhecimento técnico, mas licença clara viabiliza uso comercial.
-- **AndreasDietzel/document-scanner**: **seguir**. MIT, resolve renomeação/catalogação de PDFs/imagens offline. Nota 6. Dependência de chaves de API externas é risco de custo recorrente, mas core funciona sem internet.
-- **iamsaiteja/buildmind-ai**: **largar**. Licença sem declaração na API do GitHub (última conferência 2026-12-29). Impede uso comercial seguro no Brasil. Nota 5.
+- **codercops/chatcops**: **seguir**. Licença MIT declarada, permite uso comercial. Necessita validar execução 100% local sem APIs pagas.
+- **vallewillian-source/pop-harness**: **consertar**. Nota 3; licença AGPL-3.0 impõe obrigações de compartilhamento que limitam comercialização de versões fechadas. Requer análise jurídica ou troca por alternativa MIT/Apache.
 
 ## Caminhos até a próxima revisão
-1. Validar execução do document-scanner em hardware Brasil-compatível (sem API keys).
-2. Documentar requisitos técnicos do lekto para reduzir barreira de entrada de PMEs.
-3. Marcar buildmind-ai como arquivado; reapresentar somente com licença MIT/Apache-2.0 declarada.
+1. Validar execução de chatcops em computador comum com modelo de linguagem aberto local (sem custo de API).
+2. Documentar passos de implantação para PME brasileira, focando em qualidade em português.
+3. Caso pop-harness não seja viável comercialmente, buscar repositório semelhante com licença MIT declarada para atendimento via WhatsApp.
 
 ## Ordem para cada um
-- **Caçador**: Validar document-scanner em ambientes reais (PDFs/nativas brasileiras).
-- **Mercado**: Provar que lekto resolve dor de compliance sem nuvem estrangeira.
-- **Viabilidade**: Testar execução leve do lekto em hardware comum (sem GPU alta).
-- **Crítico**: Confirmar ausência de licença declarada no buildmind-í; arquivar se confirmado.
-- **Editor**: Selecionar document-scanner e lekto para próximo ciclo de protótipo; descartar buildmind-ai.
+- **Caçador**: Testar chatcops em ambiente local, capturar logs de desempenho em português Brasileiro.
+- **Mercado**: Pesquisar demanda de PMEs por chatbot próprio vs. assinaturas mensais; validar disposição em hospedar modelo próprio.
+- **Viabilidade**: Medir uso de memória e CPU ao rodar inferência local; confirmar se hardware comum sustenta carga de atendimento.
+- **Crítico**: Verificar cláusulas da licença AGPL-3.0 no pop-harness; catalogar restrições para comercialização.
+- **Editor**: Redigir guia rápido "como colocar chatbot próprio no site da PME sem mensalidade"; preparar template de documento para cliente.
 
 Feito: ordem gravada
 Pendente: nada
@@ -29,9 +28,11 @@ Próxima tarefa: próxima revisão
 
 
 ## Reconferência na API do GitHub
-- https://github.com/iamsaiteja/buildmind-ai: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 0, arquivado False
-- https://github.com/Adembenali2/flowerbot: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 0, arquivado False
-- https://github.com/JanaElnagar/Document-Classification-and-Routing_DEPI: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 0, arquivado False
-- https://github.com/AndreasDietzel/document-scanner: licença MIT, último envio 2026-12-29, estrelas 0, arquivado False
-- https://github.com/haaris23-nm/Policy_Desk: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 1, arquivado False
-- https://github.com/lektohq/lekto: licença GPL-3.0, último envio 2026-12-29, estrelas 15, arquivado False
+- https://github.com/PRASANTH-7-SENTHIL/MCP-Server-Github: licença MIT, último envio 2026-12-29, estrelas 0, arquivado False
+- https://github.com/vallewillian-source/pop-harness: licença AGPL-3.0, último envio 2026-12-29, estrelas 3, arquivado False
+- https://github.com/asmi-bae/Knowledge-Base-Chatbot-with-Vector-DB: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 0, arquivado False
+- https://github.com/sansanhatecode/askdocs: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 0, arquivado False
+- https://github.com/TalalD3/Dini: licença SEM LICENÇA DECLARADA, último envio 2026-12-29, estrelas 2, arquivado False
+- https://github.com/3DnC3/Ark_Mobile: licença NOASSERTION, último envio 2026-12-29, estrelas 0, arquivado False
+- https://github.com/codercops/chatcops: licença MIT, último envio 2026-12-28, estrelas 15, arquivado False
+- https://github.com/oberpierre/movie-graph-chatbot: licença MIT, último envio 2026-12-28, estrelas 0, arquivado False

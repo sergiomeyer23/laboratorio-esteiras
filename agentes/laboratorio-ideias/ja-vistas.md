@@ -52,3 +52,5 @@
 - lektohq/lekto | 8 | empresas de médio/grande porte que exigem compliance e auto-hospedagem | 4 | curva de implantação exige conhecimento técnico interno | rodada 015
 - AndreasDietzel/document-scanner | 6 | profissionais autônomos e pequenas empresas | 3 | dependência de chaves de API externas gera custos recorrentes | rodada 015
 - iamsaiteja/buildmind-ai | 5 | empresas do setor da construção civil | 2 | licença não declarada impede uso comercial seguro | rodada 015
+- codercops/chatcops | 5 | Pequenas empresas (tipo: comerciantes locais, clínicas, despachantes) | 8 | Dependência de APIs externas (Claude/OpenAI/Gemini) gera custo recorrente e inviabiliza execução 100% local sem pagamentos. | rodada 016
+- vallewillian-source/pop-harness | 3 | PMEs brasileiras que já usam WhatsApp para atendimento | 8 | Licença AGPL-3.0 impõe obrigações de compartilhamento de alterações, limitando a comercialização de versões fechadas sem análise jurídica prévia. | rodada 016

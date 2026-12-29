@@ -1,23 +1,19 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 011
-Atualizado em: 2026-12-29 00:46:36 (Brasília)
+Última rodada examinada: 012
+Atualizado em: 2026-12-29 09:27:32 (Brasília)
 
 ## Melhor funcionalidade recomendada para o duelo
 
-Rodada O011
-Produto alvo: Caixa Fácil MEI
+Rodada O012
+Produto alvo: Validador Fiscal NF-e/NFS-e
 
-Funcionalidade proposta: Previsão de risco de ruptura por SKU com 72h de antecedência usando regressão logística sobre histórico de vendas e prazo de fornecedor.
+Funcionalidade proposta: Script Python que valida XML de NF-e/NFS-e pelo endpoint https://validar.iti.gov.br, parseando JSON para listar todos os códigos de rejeição em lote, permitindo corretivo em bloco via planilha Google Sheets.
 Decisão: DESCARTAR
-Feito: O009 "Reposição de Estoque" definido com alerta automático semanal por SKU usando modelo LightGBM treinado com histórico do GestãoClick.
-Pendente: validar se o modelo LightGBM consegue prever antecipadamente o risco de falta com base no histórico real de vendas e prazos de fornecedor do MEI, evitando a dependência de planilhas manuais.
-Próxima tarefa: testar a funcionalidade O009 em ambiente controlado comparando alertas gerados contra rotina atual de digitação manual no Excel.
 
 
 ## Páginas abertas nesta rodada
-- https://materiais.asaas.com/planilha-controle-financeiro-para-mei
-- https://github.com/GabrielLeandroSilva/consulta-sim
-- https://github.com/brunosansou/controle-de-loja
-- https://github.com/EDY075/EDY-Enterprise
-- https://github.com/Felipesemprerei/sistema-caixa-python
+- https://apps.apple.com/ma/app/instagram/id389801252?l=ar
+- https://apps.apple.com/pl/app/instagram/id389801252?l=pl
+- https://apps.apple.com/my/app/instagram/id389801252
+- https://github.com/danilovalente1/projeto-01-ecommerce-entregas

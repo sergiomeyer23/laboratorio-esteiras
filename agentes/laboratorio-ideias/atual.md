@@ -1,56 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: 001 a 015
-Atualizado em: 2026-12-29 08:02:38 (Brasília)
+Rodadas cobertas: 001 a 016
+Atualizado em: 2026-12-29 09:26:43 (Brasília)
 
 ## O que aprendemos
 
-- Licenças não declaradas impedem uso comercial no Brasil; projetos MIT/Apache são prioridade.
-- Modelos de linguagem open-source exigem ajuste fino para contexto jurídico/financeiro brasileiro.
-- Hardware comum suporta inferência, mas dependência de APIs externas gera custos recorrentes.
-- Dados sintéticos ainda não replicam 100% a complexidade do padrão fiscal brasileiro (códigos de barra, Sefaz).
-- Transcrição em português com Whisper Medium roda localmente sem custos de API.
+Rodadas 013 a 016 mostraram desafios recorrentes: validação de licenças, dependência de APIs externas e viabilidade técnica em contexto brasileiro. Na Rodada 013, foco em transcrição com Whisper Medium Português (nota 5) e InvoiceGuard-AI (nota 4). Na 014, previsão de demanda bloqueada por licenças não declaradas. Na 015, classificação de documentos com lekto (nota 8, MIT) viável para compliance, mas limitado por conhecimento técnico; document-scanner (nota 6) enfrenta custo com chaves de API. Na 016, chatbots codercops (nota 5) e pop-harness (nota 3, AGPL-3.0) enfrentam restrições de modelo local e licenças.
 
-## Melhores ideias até agora (até 5, com nota, quem paga e o que falta provar)
+## Melhores ideias até agora
 
-1. aakashnath/InvoiceGuard-AI | 9 | Empresa (PME/Contábil) | 2 semanas | Falta provar viabilidade em hardware comum sem API keys de concorrentes
-2. talonicdev/talonic-python | 9 | Empresa (PME/Contábil) | 2 semanas | Falta provar independência de APIs externas para processamento completo
-3. Whisper Medium Português | 5 | desenvolvedores/usuários | gratuito (código aberto) | Não apurado se modelo "medium" comprova economia real para usuário final em cenários reais
-4. analyticTalesmith/invoice-ocr-llm-finetune | 8 | Desenvolvedor (Indie/Estúdio) | 4 semanas | Falta provar que finetuning é viável sem pesos pré-treinados especializados
-5. lektohq/lekto | 8 | empresas de médio/grande porte que exigem compliance e auto-hospedagem | 4 semanas | Curva de implantação exige conhecimento técnico interno; risco de adoção sem suporte
+1. Whisper Medium Português: nota 5 | gratuito (código aberto) | desenvolvedores/usuários | não apurado | código aberto, mas requer conhecimento técnico; "barata" depende de quem tiver desenvolvedor disponível
+2. lektohq/lekto: nota 8 | empresas de médio/grande porte que exigem compliance e auto-hospedagem | 4 | curva de implantação exige conhecimento técnico interno
+3. analyticTalesmith/invoice-ocr-llm-finetune: nota 3 | desenvolvedores | não apurado | não apurado | código aberto, mas requer conhecimento técnico; "barata" depende de quem tiver desenvolvedor disponível
+4. codercops/chatcops: nota 5 | Pequenas empresas (tipo: comerciantes locais, clínicas, despachantes) | 8 | Dependência de APIs externas (Claude/OpenAI/Gemini) gera custo recorrente e inviabiliza execução 100% local sem pagamentos.
+5. valleyswillian-source/pop-harness: nota 3 | PMEs brasileiras que já usam WhatsApp para atendimento | 8 | Licença AGPL-3.0 impõe obrigações de compartilhamento de alterações, limitando a comercialização de versões fechadas sem análise jurídica prévia.
 
 ## Becos sem saída
 
-- analyticTalesmith/invoice-ocr-llm-finetune: complexidade de finetuning e falta de pesos tornam projeto tecnicamente desafiador para não especialistas.
-- InvoiceGuard-AI e talonicdev/talonic-python: embora notas 9, dependência de API keys de concorrentes limita autonomia de longo prazo.
-- buildmind-ai: licença não declarada impede uso comercial seguro; projeto fora do ranking até licença definida.
-- document-scanner: dependência de chaves de API externas gera custos recorrentes, inviabilizando modelo "offline" prometido.
-- Vyapaar_Intelligence e gridpulse: risco legal por licença não declarada bloqueia uso no Brasil; necessitam substituição por alternativas com licença MIT/Apache.
+- InvoiceGuard-AI: não apurado se há produto comercial pronto; risco de construir sem demanda validada.
+- Whisper Medium Português: modelo "grande" gratuito; "medium" otimiza hardware comum, mas não comprova economia real para usuário final.
+- Aditya35335/gridpulse, apoorva-shree/Vyapaar_Intelligence, vaishnavityra712/Global-Ocean-Freight-Demand-Forecasting-Container-Capacity-Optimization: risco legal por licença não declarada bloqueia uso no Brasil.
+- document-scanner: dependência de chaves de API externas gera custos recorrentes.
+- buildmind-ai: licença não declarada impede uso comercial seguro.
+- pop-harness: licença AGPL-3.0 impõe obrigações de compartilhamento de alterações, limitando a comercialização de versões fechadas sem análise jurídica prévia.
+- codercops/chatcops: dependência de APIs externas gera custo recorrente e inviabiliza execução 100% local sem pagamentos.
 
 ## Erros da equipe
 
-- Não validar licenças antes de incluir ideias no ranking; projetos sem licença declarada foram admitidos inadvertidamente.
-- Subestimar curva de conhecimento técnico necessário para implantação de modelos open-source em ambientes de PMEs.
-- Ignorar dependências de APIs externas como fator de custo recorrente para soluções autoproclamadas "offline".
-- Descartar Whisper Medium Português precocemente sem avaliar casos de uso para dictado local sem internet.
-- Priorizar notas altas sem conferir viabilidade prática de deploy em hardware comum.
+- Não validar licenças declaradas antes de avaliar viabilidade técnica ou comercial.
+- Ignorar contexto brasileiro (sotaques regionais, ruídos ambientais, padrões fiscais) em avaliações de modelos de áudio e OCR.
+- Subestimar curva de implantação para soluções que exigem conhecimento técnico interno.
+- Não documentar passos para execução local sem API paga em projetos de chatbot.
 
 ## Para onde ir agora
 
-- Substituir projetos sem licença declarada por alternativas MIT/Apache para garantir liberdade de uso e modificação.
-- Focar em projetos que demonstrem funcionamento em hardware comum sem dependência de APIs externas.
-- Desenvolver guias de finetuning simplificados para modelos de linguagem em contexto brasileiro.
-- Validar modelos de transcrição Whisper em sotaques regionais e ruídos reais de ambiente brasileiro.
-- Priorizar projetos auto-hospedados que atendam exigências de compliance e privacidade de dados.
+Testar execução local de chatbots com modelos abertos em computadores comuns; validar licenças MIT/Apache em projetos de previsão de demanda e OCR; ajustar escopo de MVPs para ideias com nota acima de 7; mapear demandas específicas de PMEs brasileiras para transcrição e ditado em português; analisar impacto da AGPL-3.0 em projetos de atendimento via WhatsApp.
 
 ## Pistas novas
 
-- https://github.com/aakashnath/InvoiceGuard-AI
-- https://github.com/talonicdev/talonic-python
-- https://huggingface.co/jlondonobo/whisper-medium-pt
-- https://github.com/AndreasDietzel/document-scanner
-- https://arxiv.org/abs/2612.43837
-- https://github.com/lektohq/lekto
+- https://github.com/ReviveCoding/retail-forecasting-decision-lab
+- https://github.com/ReviveCoding/support-capacity-reliability-platform
+- https://github.com/ReviveCoding/retail-planning-forecast-reliability
+- https://github.com/VoryxalSoftworks/proj (texto cortado na fonte, URL copiada conforme aparece)
+- https://github.com/Aditya35335/gridpulse
+- https://github.com/ReviveCoding/reliability-aware-heavy-bulky-delivery
 
 Feito: resumo atualizado
 Pendente: nada

@@ -16,7 +16,7 @@ Levantar dores pagas e concretas de pequenos negócios brasileiros: tarefas manu
 
 2 vezes por dia (08h17 e 16h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 08:10:33, sem novidade (lojista de varejo).
+Situação: ativa. Última execução: 2026-12-29 09:28:43, sem novidade (lojista de varejo).
 
 ## Régua aplicada pelo juiz
 

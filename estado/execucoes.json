@@ -1,129 +1,181 @@
 {
  "garimpo": {
-  "quando": "2026-12-29 08:50:01",
-  "resultado": "rodada gravada",
-  "detalhe": "014 RAG local barato",
-  "arquivos": [
-   "agentes/garimpo/rodadas/014-20261229T1150Z.md"
-  ],
-  "freeai": [
-   {
-    "status": 200,
-    "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 3.3,
-    "tokens": 1176
-   }
-  ]
+  "quando": "2026-12-29 09:28:38",
+  "resultado": "sem novidade",
+  "detalhe": "tema modelos pequenos e provedores gratuitos",
+  "arquivos": [],
+  "freeai": [],
+  "diretriz_injetada": true,
+  "segundos": 1.0
  },
  "laboratorio": {
-  "quando": "2026-12-29 08:02:38",
+  "quando": "2026-12-29 09:26:43",
   "resultado": "rodada fechada",
-  "detalhe": "rodada 015, tema classificação de documentos em português com modelos abertos",
+  "detalhe": "rodada 016, tema chatbot de atendimento com base de conhecimento local",
   "arquivos": [
-   "agentes/laboratorio-ideias/rodadas/015-1-cacador.md",
-   "agentes/laboratorio-ideias/rodadas/015-2-mercado.md",
-   "agentes/laboratorio-ideias/rodadas/015-3-viabilidade.md",
-   "agentes/laboratorio-ideias/rodadas/015-4-critico.md",
-   "agentes/laboratorio-ideias/rodadas/015-5-editor.md",
+   "agentes/laboratorio-ideias/rodadas/016-1-cacador.md",
+   "agentes/laboratorio-ideias/rodadas/016-2-mercado.md",
+   "agentes/laboratorio-ideias/rodadas/016-3-viabilidade.md",
+   "agentes/laboratorio-ideias/rodadas/016-4-critico.md",
+   "agentes/laboratorio-ideias/rodadas/016-5-editor.md",
    "agentes/laboratorio-ideias/atual.md",
    "agentes/laboratorio-ideias/ordens.md"
   ],
   "freeai": [
    {
     "status": 200,
-    "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 20.6,
-    "tokens": 3012
+    "modelo": "beam-contributor",
+    "segundos": 101.0,
+    "tokens": 4654
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 17.2,
-    "tokens": 2288
+    "segundos": 7.0,
+    "tokens": 2516
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 12.3,
-    "tokens": 2604
+    "segundos": 12.2,
+    "tokens": 2990
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 13.9,
-    "tokens": 3115
+    "segundos": 7.6,
+    "tokens": 3596
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
     "segundos": 8.3,
-    "tokens": 1614
+    "tokens": 1868
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 12.4,
-    "tokens": 3999
+    "segundos": 9.8,
+    "tokens": 4272
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 37.8,
-    "tokens": 4719
+    "segundos": 18.3,
+    "tokens": 4986
    }
-  ]
+  ],
+  "diretriz_injetada": true,
+  "segundos": 169.8
  },
  "oficina": {
-  "quando": "2026-12-29 08:45:27",
-  "resultado": "sem novidade",
-  "detalhe": "Validador Fiscal NF-e/NFS-e",
-  "arquivos": [],
-  "freeai": []
+  "quando": "2026-12-29 09:27:32",
+  "resultado": "rodada fechada",
+  "detalhe": "O012 Validador Fiscal NF-e/NFS-e",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/012-1-radar.md",
+   "agentes/oficina-ia/rodadas/012-2-compras.md",
+   "agentes/oficina-ia/rodadas/012-3-bancada.md",
+   "agentes/oficina-ia/rodadas/012-4-direcao.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 8.2,
+    "tokens": 2311
+   },
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 7.3,
+    "tokens": 1955
+   },
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 9.6,
+    "tokens": 3103
+   },
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 6.4,
+    "tokens": 2673
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 49.2
  },
  "arbitro": {
-  "quando": "2026-12-29 08:45:27",
-  "resultado": "sem confronto",
-  "detalhe": "só um lado avançou",
-  "arquivos": [],
-  "freeai": []
+  "quando": "2026-12-29 09:28:02",
+  "resultado": "duelo julgado",
+  "detalhe": "L016-O012: OFICINA",
+  "arquivos": [
+   "agentes/arbitro-ia/rodadas/L016-O012.md",
+   "agentes/arbitro-ia/placar.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 27.4,
+    "tokens": 3629
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 29.2
  },
  "universidade": {
-  "quando": "2026-12-29 09:05:14",
+  "quando": "2026-12-29 09:28:17",
+  "resultado": "rodada gravada",
+  "detalhe": "015 modelos pequenos e provedores gratuitos",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/015-20261229T1228Z.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 15.1,
+    "tokens": 2949
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 15.7
+ },
+ "observatorio": {
+  "quando": "2026-12-29 09:28:37",
   "resultado": "rodada gravada",
   "detalhe": "014 RAG local barato",
   "arquivos": [
-   "agentes/universidade-ia/rodadas/014-20261229T1205Z.md"
+   "agentes/observatorio/rodadas/014-20261229T1228Z.md"
   ],
   "freeai": [
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 10.4,
-    "tokens": 1263
+    "segundos": 14.5,
+    "tokens": 1790
    }
-  ]
- },
- "observatorio": {
-  "quando": "2026-12-29 09:20:23",
-  "resultado": "rodada gravada",
-  "detalhe": "013 agentes e multiagentes",
-  "arquivos": [
-   "agentes/observatorio/rodadas/013-20261229T1220Z.md"
   ],
-  "freeai": [
-   {
-    "status": 200,
-    "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 8.1,
-    "tokens": 1727
-   }
-  ]
+  "diretriz_injetada": true,
+  "segundos": 19.3
  },
  "dores": {
-  "quando": "2026-12-29 08:10:33",
+  "quando": "2026-12-29 09:28:43",
   "resultado": "sem novidade",
   "detalhe": "lojista de varejo",
   "arquivos": [],
-  "freeai": []
+  "freeai": [
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 1.1,
+    "tokens": 520
+   }
+  ],
+  "diretriz_injetada": false,
+  "segundos": 5.0
  }
 }

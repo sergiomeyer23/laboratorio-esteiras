@@ -1,0 +1,49 @@
+[
+ {
+  "esteira": "laboratorio",
+  "entrega": "016",
+  "arquivos": [
+   "agentes/laboratorio-ideias/rodadas/016-1-cacador.md",
+   "agentes/laboratorio-ideias/rodadas/016-2-mercado.md",
+   "agentes/laboratorio-ideias/rodadas/016-3-viabilidade.md",
+   "agentes/laboratorio-ideias/rodadas/016-4-critico.md",
+   "agentes/laboratorio-ideias/rodadas/016-5-editor.md"
+  ],
+  "quando": "2026-12-29 09:26:43"
+ },
+ {
+  "esteira": "oficina",
+  "entrega": "O012",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/012-1-radar.md",
+   "agentes/oficina-ia/rodadas/012-2-compras.md",
+   "agentes/oficina-ia/rodadas/012-3-bancada.md",
+   "agentes/oficina-ia/rodadas/012-4-direcao.md"
+  ],
+  "quando": "2026-12-29 09:27:32"
+ },
+ {
+  "esteira": "arbitro",
+  "entrega": "L016-O012",
+  "arquivos": [
+   "agentes/arbitro-ia/rodadas/L016-O012.md"
+  ],
+  "quando": "2026-12-29 09:28:02"
+ },
+ {
+  "esteira": "universidade",
+  "entrega": "015",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/015-20261229T1228Z.md"
+  ],
+  "quando": "2026-12-29 09:28:17"
+ },
+ {
+  "esteira": "observatorio",
+  "entrega": "014",
+  "arquivos": [
+   "agentes/observatorio/rodadas/014-20261229T1228Z.md"
+  ],
+  "quando": "2026-12-29 09:28:37"
+ }
+]

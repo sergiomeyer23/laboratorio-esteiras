@@ -1,19 +1,19 @@
 # Painel do Laboratório
 
-Atualizado em: 2026-12-29 09:23:33 (Brasília)
+Atualizado em: 2026-12-29 09:28:43 (Brasília)
 
 As esteiras rodam no GitHub Actions com o FreeAI (auto/coding:free). Ciclos diários às 08h17, 12h17, 16h17 e 20h17 (Brasília).
-Uso estimado do Actions em 2026-12: 0 de 1400 minutos reservados.
+Uso estimado do Actions em 2026-12: 5 de 1400 minutos reservados.
 
 | Esteira | Situação | Última execução | Resultado | Detalhe | Entregas | Último veredito | Nota | Na fila do juiz |
 |---|---|---|---|---|---|---|---|---|
-| [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-29 08:02:38 | rodada fechada | rodada 015, tema classificação de documentos em português com modelos abertos | 15 | 015 AJUSTAR | 5/10 | 0 |
-| [Lab Dores BR](agentes/lab-dores-br/) | ativa | 2026-12-29 08:10:33 | sem novidade | lojista de varejo | 0 | sem veredito | - | 0 |
-| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-29 08:45:27 | sem novidade | Validador Fiscal NF-e/NFS-e | 11 | O011 REPROVAR | 2/10 | 0 |
-| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-29 08:45:27 | sem confronto | só um lado avançou | 10 | L013-O011 AJUSTAR | 6/10 | 0 |
-| [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-29 09:05:14 | rodada gravada | 014 RAG local barato | 6 | 014 REPROVAR | 0/10 | 0 |
-| [Observatório](agentes/observatorio/) | ativa | 2026-12-29 09:20:23 | rodada gravada | 013 agentes e multiagentes | 8 | 013 AJUSTAR | 5/10 | 0 |
-| [Garimpo](agentes/garimpo/) | ativa | 2026-12-29 08:50:01 | rodada gravada | 014 RAG local barato | 8 | 014 REPROVAR | 4/10 | 0 |
+| [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-29 09:26:43 | rodada fechada | rodada 016, tema chatbot de atendimento com base de conhecimento local | 16 | 015 AJUSTAR | 5/10 | 1 |
+| [Lab Dores BR](agentes/lab-dores-br/) | ativa | 2026-12-29 09:28:43 | sem novidade | lojista de varejo | 0 | sem veredito | - | 0 |
+| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-29 09:27:32 | rodada fechada | O012 Validador Fiscal NF-e/NFS-e | 12 | O011 REPROVAR | 2/10 | 1 |
+| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-29 09:28:02 | duelo julgado | L016-O012: OFICINA | 11 | L013-O011 AJUSTAR | 6/10 | 1 |
+| [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-29 09:28:17 | rodada gravada | 015 modelos pequenos e provedores gratuitos | 7 | 014 REPROVAR | 0/10 | 1 |
+| [Observatório](agentes/observatorio/) | ativa | 2026-12-29 09:28:37 | rodada gravada | 014 RAG local barato | 9 | 013 AJUSTAR | 5/10 | 1 |
+| [Garimpo](agentes/garimpo/) | ativa | 2026-12-29 09:28:38 | sem novidade | tema modelos pequenos e provedores gratuitos | 8 | 014 REPROVAR | 4/10 | 0 |
 
 ## Motivo do último veredito
 

@@ -1,8 +1,8 @@
 # Pistas
 
-- [ ] https://github.com/aakashnath/InvoiceGuard-AI
-- [ ] https://github.com/talonicdev/talonic-python
-- [ ] https://huggingface.co/jlondonobo/whisper-medium-pt
-- [ ] https://github.com/AndreasDietzel/document-scanner
-- [ ] https://arxiv.org/abs/2612.43837
-- [ ] https://github.com/lektohq/lekto
+- [ ] https://github.com/ReviveCoding/retail-forecasting-decision-lab
+- [ ] https://github.com/ReviveCoding/support-capacity-reliability-platform
+- [ ] https://github.com/ReviveCoding/retail-planning-forecast-reliability
+- [ ] https://github.com/VoryxalSoftworks/proj (texto cortado na fonte, URL copiada conforme aparece)
+- [ ] https://github.com/Aditya35335/gridpulse
+- [ ] https://github.com/ReviveCoding/reliability-aware-heavy-bulky-delivery

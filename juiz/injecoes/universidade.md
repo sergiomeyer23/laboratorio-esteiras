@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 09:05:03 (Brasília)
+Injetado em: 2026-12-29 09:28:02 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-29 09:01:09 (Brasília), após julgar a entrega 013: AJUSTAR (nota 5/10)
-Reprovações seguidas: 0
+Atualizado em: 2026-12-29 09:05:43 (Brasília), após julgar a entrega 014: REPROVAR (nota 0/10)
+Reprovações seguidas: 1
 
 ## Foco da próxima rodada
 
-Priorizar artigos abertos dos três temas do refoco cujo resumo traga números medidos, nome da métrica, baseline claro e URL citada no corpo.
+Abrir efetivamente um artigo científico recente sobre RAG local barato (como recuperação híbrida leve ou compressão de índice em CPU/GPU modesta) e relatar apenas o que está no resumo aberto.
 
 ## O que evitar
 
-Evitar relatos só qualitativos, omitir a URL do artigo analisado, deixar o risco de contaminação sem avaliação provável e propor aplicações genéricas sem recursos.
+Citar URLs, artigos ou métricas de memória sem abrir a página na rodada, ou selecionar modelos fora dos três temas do refoco.
 
 ## Pergunta a responder
 
-Qual ganho numérico exato o artigo mede sobre qual baseline, qual o risco provável de contaminação e como rodá-lo com recursos modestos no Brasil?
+Qual artigo aberto nesta rodada sobre RAG local barato apresenta dataset, métrica numérica, baseline e risco de contaminação aplicáveis em hardware modesto no Brasil?
 
 ## Motivos do último veredito
 
-- Resultado traz apenas ganho qualitativo na métrica de localização, sem números ou percentuais medidos no benchmark Who&When Pro.
-- Método cita Who&When Pro, mas omite o nome exato da métrica e a referência de comparação usada no experimento.
-- Risco de contaminação foi marcado como não apurado sem oferecer avaliação honesta do risco provável de vazamento.
-- Aplicação no Brasil é genérica e não vincula explicitamente a URL aberta do artigo no corpo do texto.
+- A URL citada (arxiv.org/abs/2408.07493) não foi aberta na rodada; a única página aberta trata de embeddings de proteínas, fora do refoco.
+- Resultados numéricos, dataset e baseline foram inseridos sem constar em nenhuma fonte efetivamente aberta na rodada.
+- A análise de contaminação erra ao afirmar que URLs abertas não sofrem viés de treino em modelos.
+- A aplicação no Colab gratuito contradiz o requisito de 1xA100 e contexto de 1M tokens do método descrito.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

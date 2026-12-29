@@ -8,3 +8,4 @@
 | 009 | modelos pequenos e provedores gratuitos | rodadas/009-20261228T2013Z.md | 2026-12-28 17:13:32 |
 | 013 | agentes e multiagentes | rodadas/013-20261229T0405Z.md | 2026-12-29 01:05:22 |
 | 014 | RAG local barato | rodadas/014-20261229T1205Z.md | 2026-12-29 09:05:14 |
+| 015 | modelos pequenos e provedores gratuitos | rodadas/015-20261229T1228Z.md | 2026-12-29 09:28:17 |
