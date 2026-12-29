@@ -1,5 +1,7 @@
 # Laboratório de esteiras
 
+> **Ativação pendente.** Para ligar o agendamento, crie o arquivo `.github/workflows/esteiras.yml` com o conteúdo de [codigo/esteiras.workflow.yml](codigo/esteiras.workflow.yml).
+
 Esteiras de pesquisa pública que rodam sozinhas no GitHub Actions usando o FreeAI, com um juiz (Gemini Neon) que avalia as entregas e orienta as próximas rodadas.
 
 **Comece pelo [PAINEL.md](PAINEL.md)**: ele mostra o status de cada esteira e a última nota do juiz.
