@@ -1,19 +1,22 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 012
-Atualizado em: 2026-12-29 09:27:32 (Brasília)
+Última rodada examinada: 013
+Atualizado em: 2026-12-29 16:57:15 (Brasília)
 
 ## Melhor funcionalidade recomendada para o duelo
 
-Rodada O012
-Produto alvo: Validador Fiscal NF-e/NFS-e
+Rodada O013
+Produto alvo: Ditado Técnico
 
-Funcionalidade proposta: Script Python que valida XML de NF-e/NFS-e pelo endpoint https://validar.iti.gov.br, parseando JSON para listar todos os códigos de rejeição em lote, permitindo corretivo em bloco via planilha Google Sheets.
-Decisão: DESCARTAR
+Funcionalidade proposta: Algoritmo de sugestão de correção automática usando modelo de linguagem treinado com histórico de ditados anteriores para reduzir erros de digitação em 40% em textos de até 500 palavras.
+
+Decisão: PENDENTE
 
 
 ## Páginas abertas nesta rodada
-- https://apps.apple.com/ma/app/instagram/id389801252?l=ar
-- https://apps.apple.com/pl/app/instagram/id389801252?l=pl
-- https://apps.apple.com/my/app/instagram/id389801252
-- https://github.com/danilovalente1/projeto-01-ecommerce-entregas
+- https://dictionary.cambridge.org/dictionary/portuguese-english/ditado
+- https://ditado.com
+- https://www.pensador.com/ditados_populares_brasileiros_e_seus_significados
+- https://github.com/jsans04/Scriva
+- https://github.com/rlucio01/whisper-app
+- https://github.com/eduardohenrique-dev/prosa

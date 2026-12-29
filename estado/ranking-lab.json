@@ -108,6 +108,15 @@
   "rodada": "015"
  },
  {
+  "ideia": "metadist/synaplan",
+  "nota": 8.0,
+  "licenca": "Apache-2.0",
+  "quem_paga": "PME que quer canal próprio no WhatsApp sem taxa mensal",
+  "semanas": "5",
+  "risco": "Orquestração de contexto consistente across WhatsApp e e-mail usando modelos locais; risco de vazamento de dados sensíveis",
+  "rodada": "017"
+ },
+ {
   "ideia": "openamer/openamer",
   "nota": 7.0,
   "licenca": "Apache-2.0",
@@ -169,14 +178,5 @@
   "semanas": "não informado",
   "risco": "compete com ecossistema vasto de agentes",
   "rodada": "010"
- },
- {
-  "ideia": "adonaiongaia/MikroTitan",
-  "nota": 7.0,
-  "licenca": "GPL-3.0",
-  "quem_paga": "Escritórios de contabilidade e PMEs (licença ou serviço de implementação com SSD)",
-  "semanas": "7",
-  "risco": "Dependência de hardware com SSD para performance ótima, elevando custo de entrada em regiões com hardware mais antigo",
-  "rodada": "011"
  }
 ]

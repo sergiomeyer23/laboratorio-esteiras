@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 09:28:02 (Brasília)
+Injetado em: 2026-12-29 16:57:29 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-29 09:05:43 (Brasília), após julgar a entrega 014: REPROVAR (nota 0/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-29 09:31:22 (Brasília), após julgar a entrega 015: APROVADO (nota 9/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Abrir efetivamente um artigo científico recente sobre RAG local barato (como recuperação híbrida leve ou compressão de índice em CPU/GPU modesta) e relatar apenas o que está no resumo aberto.
+Avançar para o próximo tema do refoco (agentes e multiagentes) trazendo título, autores, métrica numérica, baseline e análise técnica de risco de contaminação.
 
 ## O que evitar
 
-Citar URLs, artigos ou métricas de memória sem abrir a página na rodada, ou selecionar modelos fora dos três temas do refoco.
+Descartar risco de contaminação em estudos com LLMs pré-treinados sob a justificativa de classificação simbólica, ou omitir título e autores do artigo.
 
 ## Pergunta a responder
 
-Qual artigo aberto nesta rodada sobre RAG local barato apresenta dataset, métrica numérica, baseline e risco de contaminação aplicáveis em hardware modesto no Brasil?
+Qual método aberto recente em agentes e multiagentes comprova ganho mensurável sobre baseline simples e qual seu risco real de contaminação em benchmarks públicos?
 
 ## Motivos do último veredito
 
-- A URL citada (arxiv.org/abs/2408.07493) não foi aberta na rodada; a única página aberta trata de embeddings de proteínas, fora do refoco.
-- Resultados numéricos, dataset e baseline foram inseridos sem constar em nenhuma fonte efetivamente aberta na rodada.
-- A análise de contaminação erra ao afirmar que URLs abertas não sofrem viés de treino em modelos.
-- A aplicação no Colab gratuito contradiz o requisito de 1xA100 e contexto de 1M tokens do método descrito.
+- Artigo aberto verificado na rodada, aderente ao tema modelos pequenos e provedores gratuitos, sem repetir achados anteriores.
+- Apresenta resultado mensurável numérico (reward gain +0.0010, -0.0002 e 0) comparando o mesh com o baseline TF-IDF em três tarefas.
+- Propõe tarefa prática viável no Brasil em CPU modesta: triagem de tickets com TF-IDF local e fallback opcional para modelo pequeno.
+- Avaliação de contaminação foi imprecisa ao dizer que não se aplica, ignorando possível vazamento de CVEs ou intenções no pré-treino do LLM 7B/8B.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

@@ -11,3 +11,4 @@
 - O010 | Mercavel | Orçamento estimado consolidado por IA antes do contato formal, com comparação de fornecedores e validação de limite de preço. | RECOMENDAR TESTE
 - O011 | Caixa Fácil MEI | Previsão de risco de ruptura por SKU com 72h de antecedência usando regressão logística sobre histórico de vendas e prazo de fornecedor. | DESCARTAR
 - O012 | Validador Fiscal NF-e/NFS-e | Script Python que valida XML de NF-e/NFS-e pelo endpoint https://validar.iti.gov.br, parseando JSON para listar todos os códigos de rejeição em lote, permitindo | DESCARTAR
+- O013 | Ditado Técnico | Algoritmo de sugestão de correção automática usando modelo de linguagem treinado com histórico de ditados anteriores para reduzir erros de digitação em 40% em t | PENDENTE

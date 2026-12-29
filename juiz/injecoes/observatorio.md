@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 09:28:17 (Brasília)
+Injetado em: 2026-12-29 16:57:45 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-29 09:20:45 (Brasília), após julgar a entrega 013: AJUSTAR (nota 5/10)
-Reprovações seguidas: 0
+Atualizado em: 2026-12-29 09:31:45 (Brasília), após julgar a entrega 014: REPROVAR (nota 4/10)
+Reprovações seguidas: 1
 
 ## Foco da próxima rodada
 
-Investigar adoção mensurável de agentes, RAG local barato ou modelos pequenos com números concretos, repositórios de licença aberta conferida (MIT/Apache 2.0) e sinais de quem paga no Brasil.
+Buscar sinais de adoção real em repositórios abertos com licença conferida (MIT/Apache-2.0), citando as URLs no corpo e mapeando alternativas pagas no Brasil.
 
 ## O que evitar
 
-Basear a entrega apenas em artigos do arXiv sem dados quantitativos, omitir perfil de cliente pagante ou encerrar em descarte sem conferir licenças de peças técnicas.
+Depender apenas de artigos do arXiv sem código verificável, omitir URLs no corpo do texto ou encerrar a rodada sem indicar perfil de cliente pagante.
 
 ## Pergunta a responder
 
-Qual modelo pequeno ou ferramenta de agentes com licença aberta conferida apresenta adoção mensurável em hardware comum e qual perfil de cliente brasileiro já paga por alternativa equivalente?
+Qual projeto aberto com licença conferida em RAG local barato, agentes ou modelos pequenos tem adoção comprovada em hardware comum e concorre com ferramentas pagas no Brasil?
 
 ## Motivos do último veredito
 
-- Aderente ao refoco de agentes e multiagentes, com duas fontes do arXiv efetivamente abertas e verificadas na rodada.
-- Sem evidência de quem paga: não identifica tipo de cliente brasileiro, sinal de gasto nem alternativa paga no mercado.
-- Nenhuma peça técnica ou repositório teve licença conferida; a checagem de licença aberta ficou apenas como pergunta pendente.
-- Sinais sem métricas concretas e ponte com o Brasil genérica, terminando em descarte sem validar uso por pessoa sozinha.
+- Nenhuma URL foi citada no corpo do texto para vincular as métricas de latência e o router lexical às páginas abertas.
+- Não houve conferência de licença de nenhum repositório ou projeto técnico citado, incluindo o backend em Rust.
+- Falta indicação de quem pagaria ou de alternativas pagas no mercado brasileiro, limitando-se a declarar ausência de dados.
+- Apoio exclusivo em artigos do arXiv repetiu o padrão de rodadas anteriores e terminou em descarte sem aplicabilidade prática.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

@@ -54,3 +54,6 @@
 - iamsaiteja/buildmind-ai | 5 | empresas do setor da construção civil | 2 | licença não declarada impede uso comercial seguro | rodada 015
 - codercops/chatcops | 5 | Pequenas empresas (tipo: comerciantes locais, clínicas, despachantes) | 8 | Dependência de APIs externas (Claude/OpenAI/Gemini) gera custo recorrente e inviabiliza execução 100% local sem pagamentos. | rodada 016
 - vallewillian-source/pop-harness | 3 | PMEs brasileiras que já usam WhatsApp para atendimento | 8 | Licença AGPL-3.0 impõe obrigações de compartilhamento de alterações, limitando a comercialização de versões fechadas sem análise jurídica prévia. | rodada 016
+- hoso-jpn/knowledge-memory-oss | 6 | Microempreendedor individual (MEI) que quer privacidade sem assinatura | 6 | Curva de integração para não-tecnicos e baixo engajamento da comunidade (0 estrelas) | rodada 017
+- lschaffer/tealkit | 5 | Pequeno dono de loja que quer automação zero custo | 4 | Variabilidade de desempenho em hardware brasileiro (CPU vs GPU) tornando a experiência inconsistente | rodada 017
+- metadist/synaplan | 8 | PME que quer canal próprio no WhatsApp sem taxa mensal | 5 | Orquestração de contexto consistente across WhatsApp e e-mail usando modelos locais; risco de vazamento de dados sensíveis | rodada 017
