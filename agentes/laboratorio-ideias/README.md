@@ -44,4 +44,5 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 09:29:37 | [016](../../juiz/vereditos/laboratorio-016-20261229T092937.md) | AJUSTAR | 6 | As duas URLs técnicas foram abertas e têm licenças conferidas (MIT e AGPL-3.0), mas nenhum achado comprova execução 100% local sem API paga. |
 | 2026-12-29 08:47:18 | [015](../../juiz/vereditos/laboratorio-015-20261229T084718.md) | AJUSTAR | 5 | Vencedor lekto mira bancos e seguradoras e exige TI interna, fugindo do perfil de produto executável por uma pessoa sozinha no Brasil. |

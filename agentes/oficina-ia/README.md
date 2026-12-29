@@ -17,7 +17,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 09:27:32, rodada fechada (O012 Validador Fiscal NF-e/NFS-e).
+Situação: troca obrigatória. Última execução: 2026-12-29 09:27:32, rodada fechada (O012 Validador Fiscal NF-e/NFS-e).
 
 ## Régua aplicada pelo juiz
 
@@ -37,4 +37,5 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 09:30:02 | [O012](../../juiz/vereditos/oficina-O012-20261229T093002.md) | REPROVAR | 2 | Repete a ideia já descartada em O007 (script Python com validar.iti.gov.br para XML de NF-e/NFS-e) sem novidade verificável. |
 | 2026-12-29 08:47:48 | [O011](../../juiz/vereditos/oficina-O011-20261229T084748.md) | REPROVAR | 2 | A implementação baseia-se no repositório sistema-caixa-python sem licença declarada, configurando falha grave pela régua. |

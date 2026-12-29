@@ -1,25 +1,31 @@
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-29 08:48:08 (Brasília), após julgar a entrega O011: REPROVAR (nota 2/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-29 09:30:24 (Brasília), após julgar a entrega O012: REPROVAR (nota 2/10)
+Reprovações seguidas: 2
+
+## TROCA OBRIGATÓRIA DE TEMA OU ESTRATÉGIA
+
+Houve 2 REPROVAR seguidos. A próxima rodada deve mudar de tema ou de estratégia.
+Opções de troca: Validador Fiscal NF-e/NFS-e; Reposição de Estoque; Ditado Técnico.
+Estratégia: usar só fontes abertas na rodada, conferir licença e trazer evidência de quem paga.
 
 ## Foco da próxima rodada
 
-Propor uma funcionalidade inédita e específica para o produto escolhido (ex.: conciliação bancária, categorização de extrato ou relatório mensal do Caixa Fácil MEI), baseada em biblioteca com licença aberta conferida, com evidência de gasto em alternativa paga e experimento com métrica, meta e limite de reprovação.
+Propor nova funcionalidade testável para o Validador Fiscal NF-e/NFS-e (ex.: validação local de XML contra schemas XSD oficiais da SEFAZ usando biblioteca open source com licença conferida) ou escolher outro dos 5 produtos, trazendo fontes abertas na rodada e preços reais de serviços concorrentes.
 
 ## O que evitar
 
-Basear a solução em repositórios sem licença declarada, copiar blocos ou ideias de rodadas anteriores (como O004/O009 de Reposição de Estoque) e mencionar ferramentas não abertas na rodada.
+Reutilizar o endpoint validar.iti.gov.br (já repetido em O002, O006, O007 e O012), citar URLs não abertas na rodada, coletar páginas irrelevantes e deixar Compras como 'Não apurado'.
 
 ## Pergunta a responder
 
-Qual dor financeira paga de MEI (com concorrente pago e preço verificados em página aberta) pode ser reduzida por uma funcionalidade testável construída sobre biblioteca com licença aberta conferida?
+Qual biblioteca open source com licença conferida valida localmente XML de NF-e/NFS-e (ou resolve dor concreta de outro dos 5 produtos), quanto custa uma alternativa paga no Brasil e qual experimento com meta e limite coerentes comprova o ganho?
 
 ## Motivos do último veredito
 
-- A implementação baseia-se no repositório sistema-caixa-python sem licença declarada, configurando falha grave pela régua.
-- Radar, Compras e Direção reciclam O009 (Reposição de Estoque), enquanto a Bancada repete previsão de ruptura de O004/O009 sob o rótulo Caixa Fácil MEI.
-- Não há evidência de quem paga nem de alternativa paga; cita-se apenas a planilha gratuita do Asaas.
-- Faltam URLs explícitas no corpo e há referências a GestãoClick e LightGBM sem páginas abertas nesta rodada.
+- Repete a ideia já descartada em O007 (script Python com validar.iti.gov.br para XML de NF-e/NFS-e) sem novidade verificável.
+- A única URL citada (validar.iti.gov.br) não foi aberta na rodada; as páginas abertas são irrelevantes (links do Instagram e repo alheio).
+- Etapa Compras ficou 'Não apurado', sem evidência de quem paga ou preços reais de concorrentes comerciais.
+- Nenhuma licença ou termo de uso técnico foi conferido, e a Bancada contradiz meta (100%) com número de sucesso (70%).
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

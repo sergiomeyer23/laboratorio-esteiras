@@ -35,4 +35,5 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 09:30:24 | [L016-O012](../../juiz/vereditos/arbitro-L016-O012-20261229T093024.md) | REPROVAR | 3 | Soma das notas incoerente com o julgamento ponto a ponto: L016 soma 0,0 (declarado 1,0) e O012 soma 2,0 (declarado 3,0). |
 | 2026-12-29 08:49:18 | [L013-O011](../../juiz/vereditos/arbitro-L013-O011-20261229T084918.md) | AJUSTAR | 6 | Aplicou a régua de 0 a 5 igualmente aos dois lados com justificativa ponto a ponto e resultado coerente (0 a 0, empate). |

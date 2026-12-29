@@ -4,34 +4,34 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 1,
+   "julgamentos": 2,
    "aprovadas": 0,
-   "ajustes": 1,
+   "ajustes": 2,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "015",
+    "entrega": "016",
     "veredito": "AJUSTAR",
-    "nota": 5,
-    "quando": "2026-12-29 08:47:48",
-    "motivo": "Vencedor lekto mira bancos e seguradoras e exige TI interna, fugindo do perfil de produto executável por uma pessoa sozinha no Brasil."
+    "nota": 6,
+    "quando": "2026-12-29 09:30:02",
+    "motivo": "As duas URLs técnicas foram abertas e têm licenças conferidas (MIT e AGPL-3.0), mas nenhum achado comprova execução 100% local sem API paga."
    }
   },
   "oficina": {
-   "reprovacoes_seguidas": 1,
+   "reprovacoes_seguidas": 2,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 1,
+   "julgamentos": 2,
    "aprovadas": 0,
    "ajustes": 0,
-   "reprovadas": 1,
+   "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O011",
+    "entrega": "O012",
     "veredito": "REPROVAR",
     "nota": 2,
-    "quando": "2026-12-29 08:48:08",
-    "motivo": "A implementação baseia-se no repositório sistema-caixa-python sem licença declarada, configurando falha grave pela régua."
+    "quando": "2026-12-29 09:30:24",
+    "motivo": "Repete a ideia já descartada em O007 (script Python com validar.iti.gov.br para XML de NF-e/NFS-e) sem novidade verificável."
    }
   },
   "garimpo": {
@@ -52,23 +52,40 @@
    }
   },
   "observatorio": {
+   "reprovacoes_seguidas": 1,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 3,
+   "aprovadas": 0,
+   "ajustes": 1,
+   "reprovadas": 2,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "014",
+    "veredito": "REPROVAR",
+    "nota": 4,
+    "quando": "2026-12-29 09:31:45",
+    "motivo": "Nenhuma URL foi citada no corpo do texto para vincular as métricas de latência e o router lexical às páginas abertas."
+   }
+  },
+  "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 2,
-   "aprovadas": 0,
+   "julgamentos": 3,
+   "aprovadas": 1,
    "ajustes": 1,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "013",
-    "veredito": "AJUSTAR",
-    "nota": 5,
-    "quando": "2026-12-29 09:20:45",
-    "motivo": "Aderente ao refoco de agentes e multiagentes, com duas fontes do arXiv efetivamente abertas e verificadas na rodada."
+    "entrega": "015",
+    "veredito": "APROVADO",
+    "nota": 9,
+    "quando": "2026-12-29 09:31:22",
+    "motivo": "Artigo aberto verificado na rodada, aderente ao tema modelos pequenos e provedores gratuitos, sem repetir achados anteriores."
    }
   },
-  "universidade": {
+  "arbitro": {
    "reprovacoes_seguidas": 1,
    "pausada": false,
    "pausa_hash": null,
@@ -78,37 +95,22 @@
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "014",
+    "entrega": "L016-O012",
     "veredito": "REPROVAR",
-    "nota": 0,
-    "quando": "2026-12-29 09:05:43",
-    "motivo": "A URL citada (arxiv.org/abs/2408.07493) não foi aberta na rodada; a única página aberta trata de embeddings de proteínas, fora do refoco."
-   }
-  },
-  "arbitro": {
-   "reprovacoes_seguidas": 0,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 1,
-   "aprovadas": 0,
-   "ajustes": 1,
-   "reprovadas": 0,
-   "nao_julgadas": 0,
-   "ultimo": {
-    "entrega": "L013-O011",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-29 08:49:46",
-    "motivo": "Aplicou a régua de 0 a 5 igualmente aos dois lados com justificativa ponto a ponto e resultado coerente (0 a 0, empate)."
+    "nota": 3,
+    "quando": "2026-12-29 09:30:52",
+    "motivo": "Soma das notas incoerente com o julgamento ponto a ponto: L016 soma 0,0 (declarado 1,0) e O012 soma 2,0 (declarado 3,0)."
    }
   }
  },
  "julgadas": {
   "laboratorio": [
-   "015"
+   "015",
+   "016"
   ],
   "oficina": [
-   "O011"
+   "O011",
+   "O012"
   ],
   "garimpo": [
    "013",
@@ -116,14 +118,17 @@
   ],
   "observatorio": [
    "012",
-   "013"
-  ],
-  "universidade": [
    "013",
    "014"
   ],
+  "universidade": [
+   "013",
+   "014",
+   "015"
+  ],
   "arbitro": [
-   "L013-O011"
+   "L013-O011",
+   "L016-O012"
   ]
  }
 }

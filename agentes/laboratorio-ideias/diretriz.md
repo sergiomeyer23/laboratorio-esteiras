@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-29 08:47:48 (Brasília), após julgar a entrega 015: AJUSTAR (nota 5/10)
+Atualizado em: 2026-12-29 09:30:02 (Brasília), após julgar a entrega 016: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar projetos de classificação de documentos em português com modelos abertos 100% locais (sem API paga), licença permissiva (MIT/Apache) e foco em PMEs brasileiras (contabilidade, clínicas, despachantes), trazendo preços reais de concorrentes pagos.
+Buscar projetos de chatbot/RAG com base de conhecimento 100% local (Ollama/llama.cpp), licença permissiva (MIT/Apache-2.0) e levantar preços reais de concorrentes pagos no Brasil.
 
 ## O que evitar
 
-Incluir repositórios sem licença declarada, projetos voltados a grandes empresas/bancos, ferramentas dependentes de APIs proprietárias, erros factuais sem fonte ou encerrar sem próximo passo verificável.
+Evitar ferramentas que exijam API paga externa por padrão, licenças copyleft restritivas (AGPL) sem modelo de receita claro e análises de mercado sem preços reais.
 
 ## Pergunta a responder
 
-Qual projeto open-source com licença permissiva classifica documentos em português localmente em computador comum e substitui uma ferramenta paga específica que pequenas empresas brasileiras já contratam?
+Qual projeto open-source permissivo roda RAG local em português num PC comum e quanto uma PME brasileira já paga hoje por alternativa SaaS equivalente?
 
 ## Motivos do último veredito
 
-- Vencedor lekto mira bancos e seguradoras e exige TI interna, fugindo do perfil de produto executável por uma pessoa sozinha no Brasil.
-- Falta evidência de preços, gasto real no Brasil e modelo de monetização, além de não analisar o impacto comercial da licença GPL-3.0.
-- Contradições e erros factuais: document-scanner ora dispensa ora exige API externa, e buildmind-ai cita OAB na construção civil e não tem licença.
-- Não comprova modelos abertos em português nem uso em computador comum, e termina sem próximo passo verificável e com síntese incoerente.
+- As duas URLs técnicas foram abertas e têm licenças conferidas (MIT e AGPL-3.0), mas nenhum achado comprova execução 100% local sem API paga.
+- Falta evidência real de quem paga: não há preços de concorrentes pagos no Brasil nem sinal concreto de gasto das PMEs citadas.
+- A hipótese de adaptar o chatcops para modelo local e português em PC comum não foi validada tecnicamente nas fontes abertas.
+- O Editor cometeu erro de síntese ao tratar nomes de repositórios como colegas e repetiu blocos de texto sem aprofundar a decisão.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

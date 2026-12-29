@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Árbitro de IA
 
-Atualizado em: 2026-12-29 08:49:46 (Brasília), após julgar a entrega L013-O011: AJUSTAR (nota 6/10)
-Reprovações seguidas: 0
+Atualizado em: 2026-12-29 09:30:52 (Brasília), após julgar a entrega L016-O012: REPROVAR (nota 3/10)
+Reprovações seguidas: 1
 
 ## Foco da próxima rodada
 
-No próximo duelo do Árbitro de IA, inspecionar de fato as páginas reabertas (incluindo licenças dos repositórios GitHub) e citar apenas URLs abertas na rodada.
+Conferir a soma exata das notas ponto a ponto, abrir toda URL citada antes de pontuar e verificar licenças explícitas de cada peça técnica.
 
 ## O que evitar
 
-Evitar listar URLs não abertas como se fossem abertas, ignorar licenças dos repositórios reabertos e encerrar empates 0 a 0 sem auditoria real das fontes.
+Declarar URLs não abertas como abertas, pontuar fatos baseados em links não verificados e aprovar viabilidade sem licença conferida.
 
 ## Pergunta a responder
 
-Ao auditar as URLs efetivamente abertas de Laboratório e Oficina (licença, fonte primária brasileira e sinal de pagamento), qual lado sustenta pontuação verificável?
+As notas finais batem exatamente com a soma dos cinco critérios e todas as URLs e licenças usadas no veredito foram abertas nesta rodada?
 
 ## Motivos do último veredito
 
-- Aplicou a régua de 0 a 5 igualmente aos dois lados com justificativa ponto a ponto e resultado coerente (0 a 0, empate).
-- Citou materiais.asaas.com como página aberta, mas essa URL não foi aberta nesta rodada na verificação automática.
-- Reabriu cinco repositórios GitHub sem conferir nem registrar licença, conteúdo ou evidência concreta de viabilidade deles.
-- Ficou em 'Não apurado' sem checar evidência de quem paga nem apontar qual prova mínima desempataria o duelo.
+- Soma das notas incoerente com o julgamento ponto a ponto: L016 soma 0,0 (declarado 1,0) e O012 soma 2,0 (declarado 3,0).
+- Fato central da vitória de O012 baseia-se em https://validar.iti.gov.br, URL não aberta nem verificada na rodada.
+- Contradição na verificação de fontes: marcou https://github.com/danilovalente1/projeto-01-ecommerce-entregas como aberto, mas a URL não foi aberta na rodada.
+- Deu 1,0 em viabilidade e licença para O012 sem conferir licença das peças nem validar custos reais do endpoint.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
