@@ -117,6 +117,15 @@
   "rodada": "017"
  },
  {
+  "ideia": "habanada/BadgerPilot",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "empresa/ferramenta de dev",
+  "semanas": "8",
+  "risco": "configuração complexa de pipelines",
+  "rodada": "018"
+ },
+ {
   "ideia": "openamer/openamer",
   "nota": 7.0,
   "licenca": "Apache-2.0",
@@ -168,15 +177,6 @@
   "quem_paga": "Desenvolvedores (manutenção de serviços)",
   "semanas": "não informado",
   "risco": "niche pequeno de teste e correção",
-  "rodada": "010"
- },
- {
-  "ideia": "dansasser/claude-code-marketplace",
-  "nota": 7.0,
-  "licenca": "MIT",
-  "quem_paga": "Desenvolvedores (marketplace plugins)",
-  "semanas": "não informado",
-  "risco": "compete com ecossistema vasto de agentes",
   "rodada": "010"
  }
 ]

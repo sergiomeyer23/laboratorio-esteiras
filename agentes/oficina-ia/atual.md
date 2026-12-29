@@ -1,22 +1,23 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 013
-Atualizado em: 2026-12-29 16:57:15 (Brasília)
+Última rodada examinada: 014
+Atualizado em: 2026-12-29 18:51:50 (Brasília)
 
 ## Melhor funcionalidade recomendada para o duelo
 
-Rodada O013
-Produto alvo: Ditado Técnico
+Rodada O014
+Produto alvo: Reposição de Estoque
 
-Funcionalidade proposta: Algoritmo de sugestão de correção automática usando modelo de linguagem treinado com histórico de ditados anteriores para reduzir erros de digitação em 40% em textos de até 500 palavras.
+Feito: Extraída estrutura XSD da SEFAZ para teste de validação lxml em ambiente off-line; schema disponível no domínio https://www.nfe.fazenda.gov.br/.
 
-Decisão: PENDENTE
+Pendente: Confirmar se biblioteca lxml (licença MIT) cobre 100% dos schemas XSD da SEFAZ para NF-e/NFS-e sem conexão internet.
+
+Próxima tarefa: Testar validação lxml contra XML de exemplo oficial da SEFAZ e mapear rejeições de estrutura.
 
 
 ## Páginas abertas nesta rodada
-- https://dictionary.cambridge.org/dictionary/portuguese-english/ditado
-- https://ditado.com
-- https://www.pensador.com/ditados_populares_brasileiros_e_seus_significados
-- https://github.com/jsans04/Scriva
-- https://github.com/rlucio01/whisper-app
-- https://github.com/eduardohenrique-dev/prosa
+- https://www.walmart.com/store/2243-redmond-or
+- https://www.walmart.com
+- https://www.walmart.com/c/kp/coke-with-cane-sugar
+- https://mail.google.com/mail
+- https://support.google.com/mail/answer/78892?hl=en

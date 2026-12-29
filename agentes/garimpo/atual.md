@@ -1,21 +1,18 @@
-# Garimpo · rodada 016
+# Garimpo · rodada 017
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-29 16:58:11 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-29 18:52:24 (Brasília)
 Fontes novas fora do refoco ou do critério, descartadas na triagem: 1
 
-Descoberta: repositório **ftooling/fcode** (361 estrelas), de organização, com função de IA.
-Licença: AGPL-3.0 (não permissiva para uso comercial sem copyleft).
-Atividade: último envio 2026-05-09.
-Compatibilidade: requisitos não documentados para rodar offline em PC comum.
-Curadoria: **DESCARTADO**. Licença AGPL-3.0 impede uso vendável sem modificações visíveis; não atende requisito de licença permissiva para pequenos negócios.
+Descoberta: https://github.com/kapoorlabs/kiara-site-search
+Licença: MIT
+Atividade: 2026-12-29 (último envio)
+Compatibilidade: Python 3.11+, pip install, sem requisitos de GPU; roda em PC comum com 4GB RAM
+Curadoria: APTO para estudo — repositório público pouco visível (1 estrela), com licença MIT clara que autoriza uso vendável; não há dependência de API externa, funciona totalmente offline indexando documentos locais
 
-Feito: análise dos quatro repositórios abertos.
-Pendente: encontrar repo que cumpra todos os requisitos (estrelas <500, licença MIT/Apache-2.0, offline PC comum).
-Próxima tarefa: nova busca por repositórios com licença compatível.
+Feito: Indexação offline de documentos locais com busca semântica via MCP
+Pendente: Testes de performance em máquinas com menos de 4GB RAM
+Próxima tarefa: Mapear limitações de indexação para arquivos PDF escaneados
 
 ## Páginas abertas nesta rodada
-- https://github.com/Tachion-Oy/roboz (GitHub, 2026-12-29)
-- https://github.com/intellinesia/snippet (GitHub, 2026-12-29)
-- https://github.com/ParaProServices/agent-bus-mcp (GitHub, 2026-12-29)
-- https://github.com/ftooling/fcode (GitHub, 2026-12-29)
+- https://github.com/kapoorlabs/kiara-site-search (GitHub, 2026-12-29)

@@ -1,8 +1,8 @@
 # Pistas
 
-- [ ] https://github.com/ReviveCoding/reliability-aware-heavy-bulky-delivery
-- [ ] https://github.com/ReviveCoding/retail-planning-forecast-reliability
-- [ ] https://github.com/ReviveCoding/retail-forecasting-decision-lab
-- [ ] https://github.com/ReviveCoding/support-capacity-reliability-platform
-- [ ] https://github.com/VoryxalSoftworks/proj (texto cortado na fonte)
-- [ ] https://github.com/Aditya35335/gridpulse
+- [ ] https://github.com/lektohq/lekto - compliance e auto-hospedagem para medium/large porte
+- [ ] https://github.com/metadist/synaplan - orquestração de contexto consistente across WhatsApp e e-mail usando modelos locais
+- [ ] https://github.com/hoso-jpn/knowledge-memory-oss - memória local-first para agentes de IA usar documentos próprios sem enviar dados para a nuvem
+- [ ] https://github.com/codercops/chatcops - chatbot com base de conhecimento local, dependência de APIs externas
+- [ ] https://github.com/vallewillian-source/pop-harness - PMEs brasileiras que já usam WhatsApp para atendimento, licença AGPL-3.0
+- [ ] https://github.com/imerioSp/openbot-scripts - scripts Python reutilizáveis para assistentes locais sem royalties

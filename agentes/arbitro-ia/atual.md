@@ -9,4 +9,4 @@ Régua de 0 a 5, mesmos cinco critérios para os dois lados.
 
 ## Totais
 
-Laboratório: 0 · Oficina: 4 · Empates: 8
+Laboratório: 0 · Oficina: 5 · Empates: 8

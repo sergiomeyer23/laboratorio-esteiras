@@ -17,7 +17,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: troca obrigatória. Última execução: 2026-12-29 16:57:15, rodada fechada (O013 Ditado Técnico).
+Situação: troca obrigatória. Última execução: 2026-12-29 18:51:50, rodada fechada (O014 Reposição de Estoque).
 
 ## Régua aplicada pelo juiz
 
@@ -29,7 +29,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 13 entrega(s)
+- [rodadas/](rodadas/): 14 entrega(s)
 - [vistas.md](vistas.md): funcionalidades já propostas
 - [resumos/](resumos/): histórico de resumos
 

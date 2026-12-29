@@ -112,5 +112,13 @@
  "second-brain-rag-benchmark": "SEM LICENÇA DECLARADA",
  "AI-rag": "GPL-3.0",
  "resufit": "SEM LICENÇA DECLARADA",
- "localm": "AGPL-3.0"
+ "localm": "AGPL-3.0",
+ "BadgerPilot": "MIT",
+ "nano-factory": "MIT",
+ "moi-cli": "Apache-2.0",
+ "ansible-proxmox-ai": "Apache-2.0",
+ "openbot-scripts": "Apache-2.0",
+ "Memory-Layered-Agent-Core": "SEM LICENÇA DECLARADA",
+ "Rokket-Orchestra": "SEM LICENÇA DECLARADA",
+ "orchestra-ctl": "SEM LICENÇA DECLARADA"
 }

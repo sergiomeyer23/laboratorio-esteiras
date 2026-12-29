@@ -11,3 +11,4 @@
 | 013 | agentes e multiagentes | rodadas/013-20261229T1052Z.md | 2026-12-29 07:52:52 |
 | 014 | RAG local barato | rodadas/014-20261229T1150Z.md | 2026-12-29 08:50:01 |
 | 016 | agentes e multiagentes | rodadas/016-20261229T1958Z.md | 2026-12-29 16:58:11 |
+| 017 | RAG local barato | rodadas/017-20261229T2152Z.md | 2026-12-29 18:52:24 |

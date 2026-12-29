@@ -18,7 +18,7 @@ Acompanhar sinais e tendências nos três temas do refoco e avaliar se fazem sen
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 16:57:59, rodada gravada (015 modelos pequenos e provedores gratuitos).
+Situação: ativa. Última execução: 2026-12-29 18:52:20, sem novidade (tema agentes e multiagentes).
 
 ## Régua aplicada pelo juiz
 
