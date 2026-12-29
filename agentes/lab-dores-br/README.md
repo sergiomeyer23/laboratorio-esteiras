@@ -33,4 +33,6 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 ## Últimos vereditos do juiz
 
-Nenhuma entrega julgada até agora.
+| Quando | Entrega | Veredito | Nota | Motivo principal |
+|---|---|---|---|---|
+| 2026-12-29 19:14:07 | [009](../../juiz/vereditos/dores-009-20261229T191407.md) | AJUSTAR | 6 | O valor de R$ 120/mês citado para assinatura de planilha não aparece comprovado no trecho extraído da fonte. |

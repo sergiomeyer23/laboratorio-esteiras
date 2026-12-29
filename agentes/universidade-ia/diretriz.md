@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-29 09:31:22 (Brasília), após julgar a entrega 015: APROVADO (nota 9/10)
+Atualizado em: 2026-12-29 19:15:59 (Brasília), após julgar a entrega 017: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Avançar para o próximo tema do refoco (agentes e multiagentes) trazendo título, autores, métrica numérica, baseline e análise técnica de risco de contaminação.
+Selecionar artigo recente alinhado ao tema do cabeçalho (RAG local barato) com título, autores, definição da métrica, baseline absoluto e risco de contaminação coerente com o domínio.
 
 ## O que evitar
 
-Descartar risco de contaminação em estudos com LLMs pré-treinados sob a justificativa de classificação simbólica, ou omitir título e autores do artigo.
+Misturar tema do cabeçalho com o do corpo, carregar termos de rodadas anteriores (como CVEs e intenções) ou contradizer o método no parecer.
 
 ## Pergunta a responder
 
-Qual método aberto recente em agentes e multiagentes comprova ganho mensurável sobre baseline simples e qual seu risco real de contaminação em benchmarks públicos?
+Qual técnica recente de RAG local barato com modelos pequenos supera um baseline explícito em métrica clara e qual o risco real de contaminação no domínio testado?
 
 ## Motivos do último veredito
 
-- Artigo aberto verificado na rodada, aderente ao tema modelos pequenos e provedores gratuitos, sem repetir achados anteriores.
-- Apresenta resultado mensurável numérico (reward gain +0.0010, -0.0002 e 0) comparando o mesh com o baseline TF-IDF em três tarefas.
-- Propõe tarefa prática viável no Brasil em CPU modesta: triagem de tickets com TF-IDF local e fallback opcional para modelo pequeno.
-- Avaliação de contaminação foi imprecisa ao dizer que não se aplica, ignorando possível vazamento de CVEs ou intenções no pré-treino do LLM 7B/8B.
+- Artigo sem título nem autores e desalinhado entre cabeçalho (RAG local barato) e corpo (agentes e multiagentes).
+- Avaliação de contaminação mistura CVEs e intenções da rodada 015 em artigo tributário e contradiz o próprio método.
+- Traz ganhos numéricos (+0.0344 e +0.0187), mas não define a métrica de reward nem informa o valor absoluto do baseline.
+- Aplicação no Brasil é concreta e viável com embeddings locais, fallback 4B e alternativa simples em CPU modesta.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-29 09:31:45 (Brasília), após julgar a entrega 014: REPROVAR (nota 4/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-29 19:13:44 (Brasília), após julgar a entrega 015: AJUSTAR (nota 5/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar sinais de adoção real em repositórios abertos com licença conferida (MIT/Apache-2.0), citando as URLs no corpo e mapeando alternativas pagas no Brasil.
+Analisar modelos pequenos ou provedores gratuitos com licença conferida, citando URLs abertas no corpo e identificando perfil pagante no Brasil.
 
 ## O que evitar
 
-Depender apenas de artigos do arXiv sem código verificável, omitir URLs no corpo do texto ou encerrar a rodada sem indicar perfil de cliente pagante.
+Usar referências soltas como [1] sem URL no texto, omitir licença real do modelo ou focar apenas em pesquisa acadêmica sem cliente pagante.
 
 ## Pergunta a responder
 
-Qual projeto aberto com licença conferida em RAG local barato, agentes ou modelos pequenos tem adoção comprovada em hardware comum e concorre com ferramentas pagas no Brasil?
+Qual modelo pequeno ou provedor gratuito com licença aberta verificada resolve uma demanda comercial real no Brasil com evidência de quem paga?
 
 ## Motivos do último veredito
 
-- Nenhuma URL foi citada no corpo do texto para vincular as métricas de latência e o router lexical às páginas abertas.
-- Não houve conferência de licença de nenhum repositório ou projeto técnico citado, incluindo o backend em Rust.
-- Falta indicação de quem pagaria ou de alternativas pagas no mercado brasileiro, limitando-se a declarar ausência de dados.
-- Apoio exclusivo em artigos do arXiv repetiu o padrão de rodadas anteriores e terminou em descarte sem aplicabilidade prática.
+- Nenhuma URL das páginas abertas foi citada no corpo do texto; a referência [1] não identifica qual paper sustenta os dados.
+- Não há indicação de quem pagaria nem sinal de gasto ou alternativa paga, limitando o texto ao público de pesquisadores.
+- Licenças do estudo PACA, do Gemma 2 2B e do citado SLMesh não foram conferidas nem declaradas.
+- Aplicabilidade ao Brasil e a uma pessoa sozinha ficou superficial, focada em benchmark em inglês e sem caso prático local.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

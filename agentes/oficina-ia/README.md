@@ -17,7 +17,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: troca obrigatória. Última execução: 2026-12-29 18:51:50, rodada fechada (O014 Reposição de Estoque).
+Situação: PAUSADA pelo juiz. Última execução: 2026-12-29 18:51:50, rodada fechada (O014 Reposição de Estoque).
 
 ## Régua aplicada pelo juiz
 
@@ -37,5 +37,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 19:14:53 | [O014](../../juiz/vereditos/oficina-O014-20261229T191453.md) | REPROVAR | 1 | Produto alvo é Reposição de Estoque, mas propõe validação XML de NF-e sem relação com o produto. |
+| 2026-12-29 19:12:17 | [O013](../../juiz/vereditos/oficina-O013-20261229T191217.md) | REPROVAR | 1 | Falta experimento estruturado com métrica, meta e limite de reprovação explícitos para a funcionalidade do Ditado Técnico. |
 | 2026-12-29 09:30:02 | [O012](../../juiz/vereditos/oficina-O012-20261229T093002.md) | REPROVAR | 2 | Repete a ideia já descartada em O007 (script Python com validar.iti.gov.br para XML de NF-e/NFS-e) sem novidade verificável. |
 | 2026-12-29 08:47:48 | [O011](../../juiz/vereditos/oficina-O011-20261229T084748.md) | REPROVAR | 2 | A implementação baseia-se no repositório sistema-caixa-python sem licença declarada, configurando falha grave pela régua. |

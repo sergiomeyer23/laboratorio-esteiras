@@ -4,131 +4,162 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 2,
+   "julgamentos": 4,
    "aprovadas": 0,
-   "ajustes": 2,
+   "ajustes": 4,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "016",
+    "entrega": "018",
     "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-29 09:30:02",
-    "motivo": "As duas URLs técnicas foram abertas e têm licenças conferidas (MIT e AGPL-3.0), mas nenhum achado comprova execução 100% local sem API paga."
+    "nota": 5,
+    "quando": "2026-12-29 19:14:53",
+    "motivo": "Falta evidência real de quem paga e preços de concorrentes no Brasil; o próprio Crítico admite que ninguém paga por BadgerPilot ou openbot-scripts."
    }
   },
   "oficina": {
-   "reprovacoes_seguidas": 2,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 2,
+   "reprovacoes_seguidas": 4,
+   "pausada": true,
+   "pausa_hash": "d31c4b3bf48ac991",
+   "julgamentos": 4,
    "aprovadas": 0,
    "ajustes": 0,
-   "reprovadas": 2,
+   "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O012",
+    "entrega": "O014",
     "veredito": "REPROVAR",
-    "nota": 2,
-    "quando": "2026-12-29 09:30:24",
-    "motivo": "Repete a ideia já descartada em O007 (script Python com validar.iti.gov.br para XML de NF-e/NFS-e) sem novidade verificável."
+    "nota": 1,
+    "quando": "2026-12-29 19:15:13",
+    "motivo": "Produto alvo é Reposição de Estoque, mas propõe validação XML de NF-e sem relação com o produto."
    }
   },
   "garimpo": {
-   "reprovacoes_seguidas": 1,
+   "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 2,
+   "julgamentos": 4,
    "aprovadas": 0,
-   "ajustes": 1,
+   "ajustes": 3,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "014",
-    "veredito": "REPROVAR",
-    "nota": 4,
-    "quando": "2026-12-29 08:50:20",
-    "motivo": "Campos Feito, Pendente e Próxima tarefa vieram como 'não detalhado pelo modelo', sem próximo passo verificável."
+    "entrega": "017",
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2026-12-29 19:16:19",
+    "motivo": "Aderente ao refoco de RAG local barato, com repositório pouco visível, licença MIT conferida e URL verificada na rodada."
    }
   },
   "observatorio": {
-   "reprovacoes_seguidas": 1,
+   "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 3,
+   "julgamentos": 4,
    "aprovadas": 0,
-   "ajustes": 1,
+   "ajustes": 2,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "014",
-    "veredito": "REPROVAR",
-    "nota": 4,
-    "quando": "2026-12-29 09:31:45",
-    "motivo": "Nenhuma URL foi citada no corpo do texto para vincular as métricas de latência e o router lexical às páginas abertas."
+    "entrega": "015",
+    "veredito": "AJUSTAR",
+    "nota": 5,
+    "quando": "2026-12-29 19:13:44",
+    "motivo": "Nenhuma URL das páginas abertas foi citada no corpo do texto; a referência [1] não identifica qual paper sustenta os dados."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 3,
+   "julgamentos": 5,
    "aprovadas": 1,
-   "ajustes": 1,
+   "ajustes": 3,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "015",
-    "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2026-12-29 09:31:22",
-    "motivo": "Artigo aberto verificado na rodada, aderente ao tema modelos pequenos e provedores gratuitos, sem repetir achados anteriores."
+    "entrega": "017",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-29 19:15:59",
+    "motivo": "Artigo sem título nem autores e desalinhado entre cabeçalho (RAG local barato) e corpo (agentes e multiagentes)."
    }
   },
   "arbitro": {
-   "reprovacoes_seguidas": 1,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 2,
+   "reprovacoes_seguidas": 3,
+   "pausada": true,
+   "pausa_hash": "639c4e403f34ae06",
+   "julgamentos": 4,
    "aprovadas": 0,
    "ajustes": 1,
-   "reprovadas": 1,
+   "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L016-O012",
+    "entrega": "L018-O014",
     "veredito": "REPROVAR",
     "nota": 3,
-    "quando": "2026-12-29 09:30:52",
-    "motivo": "Soma das notas incoerente com o julgamento ponto a ponto: L016 soma 0,0 (declarado 1,0) e O012 soma 2,0 (declarado 3,0)."
+    "quando": "2026-12-29 19:15:34",
+    "motivo": "Declara https://www.nfe.fazenda.gov.br/ como aberta no critério 1, contradizendo a verificação automática; as 6 páginas reabertas não são usadas no duelo."
+   }
+  },
+  "dores": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 1,
+   "aprovadas": 0,
+   "ajustes": 1,
+   "reprovadas": 0,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "009",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-29 19:14:31",
+    "motivo": "O valor de R$ 120/mês citado para assinatura de planilha não aparece comprovado no trecho extraído da fonte."
    }
   }
  },
  "julgadas": {
   "laboratorio": [
    "015",
-   "016"
+   "016",
+   "017",
+   "018"
   ],
   "oficina": [
    "O011",
-   "O012"
+   "O012",
+   "O013",
+   "O014"
   ],
   "garimpo": [
    "013",
-   "014"
+   "014",
+   "016",
+   "017"
   ],
   "observatorio": [
    "012",
    "013",
-   "014"
+   "014",
+   "015"
   ],
   "universidade": [
    "013",
    "014",
-   "015"
+   "015",
+   "016",
+   "017"
   ],
   "arbitro": [
    "L013-O011",
-   "L016-O012"
+   "L016-O012",
+   "L017-O013",
+   "L018-O014"
+  ],
+  "dores": [
+   "009"
   ]
  }
 }

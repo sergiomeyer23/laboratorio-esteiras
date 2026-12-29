@@ -1,31 +1,35 @@
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-29 09:30:24 (Brasília), após julgar a entrega O012: REPROVAR (nota 2/10)
-Reprovações seguidas: 2
+Atualizado em: 2026-12-29 19:15:13 (Brasília), após julgar a entrega O014: REPROVAR (nota 1/10)
+Reprovações seguidas: 4
+
+## ESTEIRA PAUSADA PELO CONTROLE
+
+Três ou mais REPROVAR seguidos. Para retomar, registre aqui uma nova diretriz ou rode: python3 codigo/juiz.py --retomar oficina
 
 ## TROCA OBRIGATÓRIA DE TEMA OU ESTRATÉGIA
 
-Houve 2 REPROVAR seguidos. A próxima rodada deve mudar de tema ou de estratégia.
+Houve 4 REPROVAR seguidos. A próxima rodada deve mudar de tema ou de estratégia.
 Opções de troca: Validador Fiscal NF-e/NFS-e; Reposição de Estoque; Ditado Técnico.
 Estratégia: usar só fontes abertas na rodada, conferir licença e trazer evidência de quem paga.
 
 ## Foco da próxima rodada
 
-Propor nova funcionalidade testável para o Validador Fiscal NF-e/NFS-e (ex.: validação local de XML contra schemas XSD oficiais da SEFAZ usando biblioteca open source com licença conferida) ou escolher outro dos 5 produtos, trazendo fontes abertas na rodada e preços reais de serviços concorrentes.
+Definir UMA funcionalidade testável de fato pertencente ao produto alvo escolhido (ex.: Reposição de Estoque), abrir fontes reais de mercado brasileiro e repositório com licença conferida, e entregar experimento completo com métrica, meta e limite de reprovação.
 
 ## O que evitar
 
-Reutilizar o endpoint validar.iti.gov.br (já repetido em O002, O006, O007 e O012), citar URLs não abertas na rodada, coletar páginas irrelevantes e deixar Compras como 'Não apurado'.
+Propor funcionalidade de NF-e sob o rótulo de Reposição de Estoque, citar URLs não abertas na rodada, coletar páginas irrelevantes (Walmart/Gmail) e duplicar texto raso entre Compras, Bancada e Direção.
 
 ## Pergunta a responder
 
-Qual biblioteca open source com licença conferida valida localmente XML de NF-e/NFS-e (ou resolve dor concreta de outro dos 5 produtos), quanto custa uma alternativa paga no Brasil e qual experimento com meta e limite coerentes comprova o ganho?
+Qual funcionalidade inédita e executável por uma pessoa sozinha melhora Reposição de Estoque no Brasil, qual alternativa paga comprova disposição a pagar e qual experimento com métrica, meta e limite de reprovação decide se ela entra no produto?
 
 ## Motivos do último veredito
 
-- Repete a ideia já descartada em O007 (script Python com validar.iti.gov.br para XML de NF-e/NFS-e) sem novidade verificável.
-- A única URL citada (validar.iti.gov.br) não foi aberta na rodada; as páginas abertas são irrelevantes (links do Instagram e repo alheio).
-- Etapa Compras ficou 'Não apurado', sem evidência de quem paga ou preços reais de concorrentes comerciais.
-- Nenhuma licença ou termo de uso técnico foi conferido, e a Bancada contradiz meta (100%) com número de sucesso (70%).
+- Produto alvo é Reposição de Estoque, mas propõe validação XML de NF-e sem relação com o produto.
+- Falta experimento com métrica, meta e limite de reprovação explícitos, descumprindo regra obrigatória da Oficina.
+- Alega extrair XSD de nfe.fazenda.gov.br sem abrir a fonte; páginas abertas são de Walmart e Gmail.
+- Compras, Bancada e Direção repetem texto idêntico sem evidência de quem paga, licença conferida ou decisão final.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

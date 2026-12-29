@@ -36,7 +36,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 19:15:34 | [017](../../juiz/vereditos/universidade-017-20261229T191534.md) | AJUSTAR | 6 | Artigo sem título nem autores e desalinhado entre cabeçalho (RAG local barato) e corpo (agentes e multiagentes). |
+| 2026-12-29 19:12:57 | [016](../../juiz/vereditos/universidade-016-20261229T191257.md) | AJUSTAR | 6 | Artigo novo, no tema de multiagentes e de fonte aberta na rodada, mas falta nome do benchmark, tamanho da amostra e valores absolutos. |
 | 2026-12-29 09:30:52 | [015](../../juiz/vereditos/universidade-015-20261229T093052.md) | APROVADO | 9 | Artigo aberto verificado na rodada, aderente ao tema modelos pequenos e provedores gratuitos, sem repetir achados anteriores. |
 | 2026-12-29 09:05:14 | [014](../../juiz/vereditos/universidade-014-20261229T090514.md) | REPROVAR | 0 | A URL citada (arxiv.org/abs/2408.07493) não foi aberta na rodada; a única página aberta trata de embeddings de proteínas, fora do refoco. |
 | 2026-12-29 09:00:31 | [013](../../juiz/vereditos/universidade-013-20261229T090031.md) | AJUSTAR | 5 | Resultado traz apenas ganho qualitativo na métrica de localização, sem números ou percentuais medidos no benchmark Who&When Pro. |
-| 2026-12-29 08:48:58 | [013](../../juiz/vereditos/universidade-013-20261229T084858.md) | REPROVAR | 3 | Não conferiu nem declarou a licença do método AFALens, do código ou do benchmark Who&When Pro. |
