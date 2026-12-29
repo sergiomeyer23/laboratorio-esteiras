@@ -155,5 +155,25 @@
    "agentes/garimpo/rodadas/017-20261229T2152Z.md"
   ],
   "quando": "2026-12-29 18:52:24"
+ },
+ {
+  "esteira": "laboratorio",
+  "entrega": "019",
+  "arquivos": [
+   "agentes/laboratorio-ideias/rodadas/019-1-cacador.md",
+   "agentes/laboratorio-ideias/rodadas/019-2-mercado.md",
+   "agentes/laboratorio-ideias/rodadas/019-3-viabilidade.md",
+   "agentes/laboratorio-ideias/rodadas/019-4-critico.md",
+   "agentes/laboratorio-ideias/rodadas/019-5-editor.md"
+  ],
+  "quando": "2026-12-29 20:48:25"
+ },
+ {
+  "esteira": "universidade",
+  "entrega": "018",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/018-20261229T2348Z.md"
+  ],
+  "quando": "2026-12-29 20:48:28"
  }
 ]

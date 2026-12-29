@@ -126,6 +126,15 @@
   "rodada": "018"
  },
  {
+  "ideia": "clanker-mind",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "PMEs que buscam automações simples sem custos de API",
+  "semanas": "0",
+  "risco": "risco médio de hardware insuficiente para ajustes finos extensivos",
+  "rodada": "019"
+ },
+ {
   "ideia": "openamer/openamer",
   "nota": 7.0,
   "licenca": "Apache-2.0",
@@ -168,15 +177,6 @@
   "quem_paga": "Profissionais de vendas WhatsApp (self-hosted)",
   "semanas": "não informado",
   "risco": "precisão de IA em pipelines sem supervisão",
-  "rodada": "010"
- },
- {
-  "ideia": "Zacharon/fixloop",
-  "nota": 7.0,
-  "licenca": "MIT",
-  "quem_paga": "Desenvolvedores (manutenção de serviços)",
-  "semanas": "não informado",
-  "risco": "niche pequeno de teste e correção",
   "rodada": "010"
  }
 ]

@@ -60,3 +60,6 @@
 - habanada/BadgerPilot | 8 | empresa/ferramenta de dev | 8 | configuração complexa de pipelines | rodada 018
 - N4N1T0/nano-factory | 5 | equipe GitHub | 8 | custo de SaaS equivalente no Brasil | rodada 018
 - imerioSp/openbot-scripts | 7 | startup/PME | 8 | dependência de tokens de IA | rodada 018
+- clanker-mind | 8 | PMEs que buscam automações simples sem custos de API | 0 | risco médio de hardware insuficiente para ajustes finos extensivos | rodada 019
+- SLM (TimoKruth) | 3 | pesquisadores e startups que desejam criar modelos otimizados sem pagar serviços de nuvem | 1 | risco forte: licença GPL-3.0 impede uso comercial fechado sem liberar alterações | rodada 019
+- SLM (wellmanifest) | 4 | não apurado | 1 | risco forte: licença não declarada limita uso comercial seguro | rodada 019

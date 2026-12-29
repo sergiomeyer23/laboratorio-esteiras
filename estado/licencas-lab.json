@@ -120,5 +120,10 @@
  "openbot-scripts": "Apache-2.0",
  "Memory-Layered-Agent-Core": "SEM LICENÇA DECLARADA",
  "Rokket-Orchestra": "SEM LICENÇA DECLARADA",
- "orchestra-ctl": "SEM LICENÇA DECLARADA"
+ "orchestra-ctl": "SEM LICENÇA DECLARADA",
+ "clanker-mind": "MIT",
+ "llm-tutorial": "SEM LICENÇA DECLARADA",
+ "mindlab-brain": "SEM LICENÇA DECLARADA",
+ "SLM": "GPL-3.0",
+ "slm": "SEM LICENÇA DECLARADA"
 }

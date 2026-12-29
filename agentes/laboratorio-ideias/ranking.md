@@ -18,12 +18,12 @@ Licença conferida na API do GitHub na revisão do Engenheiro. Ideia sem licenç
 | 12 | lektohq/lekto | 8 | GPL-3.0 | empresas de médio/grande porte que exigem compliance e auto-hospedagem | 4 | curva de implantação exige conhecimento técnico interno | 015 |
 | 13 | metadist/synaplan | 8 | Apache-2.0 | PME que quer canal próprio no WhatsApp sem taxa mensal | 5 | Orquestração de contexto consistente across WhatsApp e e-mail usando modelos locais; risco de vazamento de dados sensíveis | 017 |
 | 14 | habanada/BadgerPilot | 8 | MIT | empresa/ferramenta de dev | 8 | configuração complexa de pipelines | 018 |
-| 15 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
-| 16 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |
-| 17 | sentinel-rag | 7 | MIT | empresa (multinacional/grandes firmas) | 3 | complexidade de sincronização de políticas | 009 |
-| 18 | mstieblov/oxium | 7 | Apache-2.0 | Desenvolvedores e startups (Android de entrada) | não informado | estabilidade de agentes em dispositivos variados | 010 |
-| 19 | s-actom/arcanexcrm | 7 | MIT | Profissionais de vendas WhatsApp (self-hosted) | não informado | precisão de IA em pipelines sem supervisão | 010 |
-| 20 | Zacharon/fixloop | 7 | MIT | Desenvolvedores (manutenção de serviços) | não informado | niche pequeno de teste e correção | 010 |
+| 15 | clanker-mind | 8 | MIT | PMEs que buscam automações simples sem custos de API | 0 | risco médio de hardware insuficiente para ajustes finos extensivos | 019 |
+| 16 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
+| 17 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |
+| 18 | sentinel-rag | 7 | MIT | empresa (multinacional/grandes firmas) | 3 | complexidade de sincronização de políticas | 009 |
+| 19 | mstieblov/oxium | 7 | Apache-2.0 | Desenvolvedores e startups (Android de entrada) | não informado | estabilidade de agentes em dispositivos variados | 010 |
+| 20 | s-actom/arcanexcrm | 7 | MIT | Profissionais de vendas WhatsApp (self-hosted) | não informado | precisão de IA em pipelines sem supervisão | 010 |
 
 ## Fora do ranking por falta de licença declarada
 

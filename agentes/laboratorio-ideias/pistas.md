@@ -1,8 +1,8 @@
 # Pistas
 
-- [ ] https://github.com/lektohq/lekto - compliance e auto-hospedagem para medium/large porte
-- [ ] https://github.com/metadist/synaplan - orquestração de contexto consistente across WhatsApp e e-mail usando modelos locais
-- [ ] https://github.com/hoso-jpn/knowledge-memory-oss - memória local-first para agentes de IA usar documentos próprios sem enviar dados para a nuvem
-- [ ] https://github.com/codercops/chatcops - chatbot com base de conhecimento local, dependência de APIs externas
-- [ ] https://github.com/vallewillian-source/pop-harness - PMEs brasileiras que já usam WhatsApp para atendimento, licença AGPL-3.0
-- [ ] https://github.com/imerioSp/openbot-scripts - scripts Python reutilizáveis para assistentes locais sem royalties
+- [ ] testar clanker-mind em computador comum com 8GB RAM para validar execução local sem API paga
+- [ ] validar execução local sem API paga e qualidade em português para chatcops
+- [ ] analisar impacto da licença AGPL-3.0 em projetos de chatbot comercial
+- [ ] testar hoso-jpn/knowledge-memory-oss com foco em integração para MEI
+- [ ] testar lschaffer/tealkit em hardware brasileiro variando CPU e GPU
+- [ ] verificar compatibilidade de openbot-scripts com hardware comum no Brasil

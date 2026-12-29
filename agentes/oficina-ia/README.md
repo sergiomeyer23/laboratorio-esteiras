@@ -17,7 +17,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: PAUSADA pelo juiz. Última execução: 2026-12-29 18:51:50, rodada fechada (O014 Reposição de Estoque).
+Situação: PAUSADA pelo juiz. Última execução: 2026-12-29 20:48:25, pausada pelo juiz (aguardando nova diretriz).
 
 ## Régua aplicada pelo juiz
 

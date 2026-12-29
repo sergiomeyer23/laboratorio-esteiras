@@ -17,7 +17,7 @@ Selecionar artigos científicos abertos nos três temas do refoco (agentes e mul
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 18:52:17, rodada gravada (017 RAG local barato).
+Situação: ativa. Última execução: 2026-12-29 20:48:28, rodada gravada (018 modelos pequenos e provedores gratuitos).
 
 ## Régua aplicada pelo juiz
 
@@ -29,7 +29,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 9 entrega(s)
+- [rodadas/](rodadas/): 10 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 
 ## Últimos vereditos do juiz

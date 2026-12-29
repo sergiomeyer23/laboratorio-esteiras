@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 18:52:20 (Brasília)
+Injetado em: 2026-12-29 20:48:31 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-29 08:50:20 (Brasília), após julgar a entrega 014: REPROVAR (nota 4/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-29 19:16:19 (Brasília), após julgar a entrega 017: AJUSTAR (nota 7/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositórios públicos pouco visíveis (<500 estrelas) de RAG local barato que rodem offline em computador comum com licença permissiva (MIT/Apache-2.0), citando URLs no corpo e indicando cliente pagante no Brasil.
+Garimpar repositórios pouco visíveis de RAG local barato, modelos pequenos ou agentes com licença permissiva, detalhando aplicação no Brasil e cliente pagante.
 
 ## O que evitar
 
-Entregar apenas descartes, deixar campos Feito/Pendente/Próxima tarefa sem preenchimento, ignorar repositórios abertos na rodada ou avaliar ferramentas dependentes de API paga.
+Entregar apenas ficha técnica sem indicar quem pagaria no Brasil, qual dor paga resolve ou qual alternativa paga existe.
 
 ## Pergunta a responder
 
-Qual repositório público pouco visível de RAG local roda 100% offline em PC comum sem API paga, com licença clara e uso vendável para pequenos negócios brasileiros?
+Qual perfil de pequeno negócio brasileiro pagaria por busca semântica offline com kiara-site-search (ou repositório similar) e qual solução paga isso substituiria?
 
 ## Motivos do último veredito
 
-- Campos Feito, Pendente e Próxima tarefa vieram como 'não detalhado pelo modelo', sem próximo passo verificável.
-- Único repositório analisado foi descartado por depender de APIs externas; o segundo repo aberto (Langchain-Chatchat) foi ignorado.
-- Ausência total de aplicabilidade ao Brasil para uma pessoa sozinha e de evidência de quem pagaria.
-- Nenhuma URL foi citada no corpo do texto, apenas listada nas páginas abertas.
+- Aderente ao refoco de RAG local barato, com repositório pouco visível, licença MIT conferida e URL verificada na rodada.
+- Não indica quem pagaria pelo uso da ferramenta nem cita alternativa paga ou sinal de gasto, impedindo aprovação.
+- Atende execução offline em PC comum sem GPU, mas falta explicitar aplicação concreta para o contexto brasileiro.
+- Traz próximo passo verificável sobre PDFs escaneados, porém o repositório tem apenas 1 estrela e pouca validação prática.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===
