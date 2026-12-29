@@ -17,7 +17,7 @@ Selecionar artigos científicos abertos nos três temas do refoco (agentes e mul
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 01:05:22, rodada gravada (013 agentes e multiagentes).
+Situação: ativa. Última execução: 2026-12-29 09:05:14, rodada gravada (014 RAG local barato).
 
 ## Régua aplicada pelo juiz
 
@@ -29,12 +29,13 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 5 entrega(s)
+- [rodadas/](rodadas/): 6 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 
 ## Últimos vereditos do juiz
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 09:05:14 | [014](../../juiz/vereditos/universidade-014-20261229T090514.md) | REPROVAR | 0 | A URL citada (arxiv.org/abs/2408.07493) não foi aberta na rodada; a única página aberta trata de embeddings de proteínas, fora do refoco. |
 | 2026-12-29 09:00:31 | [013](../../juiz/vereditos/universidade-013-20261229T090031.md) | AJUSTAR | 5 | Resultado traz apenas ganho qualitativo na métrica de localização, sem números ou percentuais medidos no benchmark Who&When Pro. |
 | 2026-12-29 08:48:58 | [013](../../juiz/vereditos/universidade-013-20261229T084858.md) | REPROVAR | 3 | Não conferiu nem declarou a licença do método AFALens, do código ou do benchmark Who&When Pro. |

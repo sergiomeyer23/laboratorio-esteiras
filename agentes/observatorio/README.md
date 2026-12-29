@@ -18,7 +18,7 @@ Acompanhar sinais e tendências nos três temas do refoco e avaliar se fazem sen
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 01:20:18, rodada gravada (012 modelos pequenos e provedores gratuitos).
+Situação: ativa. Última execução: 2026-12-29 09:20:23, rodada gravada (013 agentes e multiagentes).
 
 ## Régua aplicada pelo juiz
 
@@ -30,7 +30,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 7 entrega(s)
+- [rodadas/](rodadas/): 8 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 - [descartes/](descartes/): testes iniciais descartados, fora do histórico válido
 
@@ -38,4 +38,5 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 09:20:23 | [013](../../juiz/vereditos/observatorio-013-20261229T092023.md) | AJUSTAR | 5 | Aderente ao refoco de agentes e multiagentes, com duas fontes do arXiv efetivamente abertas e verificadas na rodada. |
 | 2026-12-29 08:48:44 | [012](../../juiz/vereditos/observatorio-012-20261229T084844.md) | REPROVAR | 0 | Entrega vazia: Sinais, Série e Ponte trazem apenas 'Nada apurado', sem nenhum achado concreto. |
