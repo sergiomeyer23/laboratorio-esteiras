@@ -18,7 +18,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: PAUSADA pelo juiz. Última execução: 2026-12-29 21:35:08, pausada pelo juiz (aguardando nova diretriz).
+Situação: ativa. Última execução: 2026-12-29 21:35:08, pausada pelo juiz (aguardando nova diretriz).
 
 ## Régua aplicada pelo juiz
 

@@ -16,7 +16,7 @@ Comparar a entrega mais recente do Laboratório de Ideias com a da Oficina de IA
 
 4 vezes por dia, logo após a Oficina, horário de Brasília.
 
-Situação: PAUSADA pelo juiz. Última execução: 2026-12-29 21:35:08, pausada pelo juiz (aguardando nova diretriz).
+Situação: ativa. Última execução: 2026-12-29 21:35:08, pausada pelo juiz (aguardando nova diretriz).
 
 ## Régua aplicada pelo juiz
 

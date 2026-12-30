@@ -1,6 +1,6 @@
 # Painel do Laboratório
 
-Atualizado em: 2026-12-29 23:38:59 (Brasília)
+Atualizado em: 2026-12-29 23:39:04 (Brasília)
 
 As esteiras rodam no GitHub Actions com o FreeAI (beam-contributor, com glyph-cluster de reserva). Ciclos diários às 08h17, 12h17, 16h17 e 20h17 (Brasília).
 Uso estimado do Actions em 2026-12: 15 de 1400 minutos reservados.
@@ -9,16 +9,11 @@ Uso estimado do Actions em 2026-12: 15 de 1400 minutos reservados.
 |---|---|---|---|---|---|---|---|---|
 | [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-29 21:35:08 | rodada fechada | rodada 020, tema extração de dados de notas fiscais e boletos com IA aberta | 20 | 020 REPROVAR | 3/10 | 0 |
 | [Lab Dores BR](agentes/lab-dores-br/) | ativa | 2026-12-29 21:35:45 | sem novidade | pequena construtora obra | 1 | 009 AJUSTAR | 6/10 | 0 |
-| [Oficina de IA](agentes/oficina-ia/) | PAUSADA pelo juiz | 2026-12-29 21:35:08 | pausada pelo juiz | aguardando nova diretriz | 14 | O014 REPROVAR | 1/10 | 0 |
-| [Árbitro de IA](agentes/arbitro-ia/) | PAUSADA pelo juiz | 2026-12-29 21:35:08 | pausada pelo juiz | aguardando nova diretriz | 13 | L018-O014 REPROVAR | 3/10 | 0 |
+| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-29 21:35:08 | pausada pelo juiz | aguardando nova diretriz | 14 | O014 REPROVAR | 1/10 | 0 |
+| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-29 21:35:08 | pausada pelo juiz | aguardando nova diretriz | 13 | L018-O014 REPROVAR | 3/10 | 0 |
 | [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-29 21:35:15 | sem novidade | tema agentes e multiagentes | 10 | 018 REPROVAR | 0/10 | 0 |
 | [Observatório](agentes/observatorio/) | ativa | 2026-12-29 21:35:29 | rodada gravada | 018 modelos pequenos e provedores gratuitos | 11 | 018 AJUSTAR | 5/10 | 0 |
 | [Garimpo](agentes/garimpo/) | ativa | 2026-12-29 21:35:34 | rodada gravada | 019 agentes e multiagentes | 11 | 019 AJUSTAR | 5/10 | 0 |
-
-## Alertas
-
-- **Oficina de IA pausada** após 4 reprovações seguidas. Para retomar, edite [agentes/oficina-ia/diretriz.md](agentes/oficina-ia/diretriz.md).
-- **Árbitro de IA pausada** após 3 reprovações seguidas. Para retomar, edite [agentes/arbitro-ia/diretriz.md](agentes/arbitro-ia/diretriz.md).
 
 ## Motivo do último veredito
 

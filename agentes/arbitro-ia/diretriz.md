@@ -3,9 +3,6 @@
 Atualizado em: 2026-12-29 19:15:34 (Brasília), após julgar a entrega L018-O014: REPROVAR (nota 3/10)
 Reprovações seguidas: 3
 
-## ESTEIRA PAUSADA PELO CONTROLE
-
-Três ou mais REPROVAR seguidos. Para retomar, registre aqui uma nova diretriz ou rode: python3 codigo/juiz.py --retomar arbitro
 
 ## TROCA OBRIGATÓRIA DE TEMA OU ESTRATÉGIA
 
@@ -33,3 +30,7 @@ Com as fontes reais das duas entregas efetivamente abertas e a licença da peça
 - Atribui licença MIT à biblioteca lxml sem fonte aberta na rodada que comprove a licença ou o experimento avaliado.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
+
+## Retomada
+
+Retomada registrada em 2026-12-29 23:39:02 (Brasília).

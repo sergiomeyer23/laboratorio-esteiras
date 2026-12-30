@@ -18,9 +18,9 @@
    }
   },
   "oficina": {
-   "reprovacoes_seguidas": 4,
-   "pausada": true,
-   "pausa_hash": "d31c4b3bf48ac991",
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
    "julgamentos": 4,
    "aprovadas": 0,
    "ajustes": 0,
@@ -86,9 +86,9 @@
    }
   },
   "arbitro": {
-   "reprovacoes_seguidas": 3,
-   "pausada": true,
-   "pausa_hash": "639c4e403f34ae06",
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
    "julgamentos": 4,
    "aprovadas": 0,
    "ajustes": 1,

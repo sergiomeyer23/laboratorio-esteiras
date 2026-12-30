@@ -3,9 +3,6 @@
 Atualizado em: 2026-12-29 19:15:13 (Brasília), após julgar a entrega O014: REPROVAR (nota 1/10)
 Reprovações seguidas: 4
 
-## ESTEIRA PAUSADA PELO CONTROLE
-
-Três ou mais REPROVAR seguidos. Para retomar, registre aqui uma nova diretriz ou rode: python3 codigo/juiz.py --retomar oficina
 
 ## TROCA OBRIGATÓRIA DE TEMA OU ESTRATÉGIA
 
@@ -33,3 +30,7 @@ Qual funcionalidade inédita e executável por uma pessoa sozinha melhora Reposi
 - Compras, Bancada e Direção repetem texto idêntico sem evidência de quem paga, licença conferida ou decisão final.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
+
+## Retomada
+
+Retomada registrada em 2026-12-29 23:39:02 (Brasília).
