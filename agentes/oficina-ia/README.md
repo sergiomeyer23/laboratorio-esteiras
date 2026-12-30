@@ -8,10 +8,11 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 ## Etapas
 
-1. Radar: problema e funcionalidade proposta.
-2. Compras: evidência de gasto e custo de adoção.
-3. Bancada: implementação e experimento com métrica.
-4. Direção: recomenda teste, deixa pendente ou descarta.
+1. Triagem pelo código: repositórios com licença e no tema do produto.
+2. Problema e funcionalidade proposta.
+3. Evidência de gasto e vantagem.
+4. Implementação e experimento com métrica, meta e limite.
+5. Decisão: recomendar teste, pendente ou descartar.
 
 ## Cadência
 

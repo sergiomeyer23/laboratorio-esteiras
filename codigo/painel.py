@@ -23,12 +23,12 @@ INFO = {
         regua=GERAL, extras=[]),
     "oficina": dict(
         missao="Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fácil MEI, Validador Fiscal NF-e/NFS-e, Ditado Técnico, Reposição de Estoque e Mercavel.",
-        etapas=["Radar: problema e funcionalidade proposta.", "Compras: evidência de gasto e custo de adoção.", "Bancada: implementação e experimento com métrica.", "Direção: recomenda teste, deixa pendente ou descarta."],
+        etapas=["Triagem pelo código: repositórios com licença e no tema do produto.", "Problema e funcionalidade proposta.", "Evidência de gasto e vantagem.", "Implementação e experimento com métrica, meta e limite.", "Decisão: recomendar teste, pendente ou descartar."],
         regua=GERAL + " Além disso: ligação a um dos 5 produtos e experimento com métrica, meta e limite de reprovação.",
         extras=[("vistas.md", "funcionalidades já propostas"), ("resumos/", "histórico de resumos")]),
     "arbitro": dict(
         missao="Comparar a entrega mais recente do Laboratório de Ideias com a da Oficina de IA, pela mesma régua de 0 a 5.",
-        etapas=["Confere se os dois lados têm entrega nova.", "Reabre parte das fontes citadas.", "Dá nota ponto a ponto e atualiza o placar."],
+        etapas=["Confere se os dois lados têm entrega nova.", "Reabre parte das fontes citadas.", "Dá nota ponto a ponto; o código soma e atualiza o placar."],
         regua=GERAL + " Além disso: mesma régua para os dois lados, justificativa ponto a ponto e resultado coerente com as notas.",
         extras=[("placar.md", "placar da disputa")]),
     "universidade": dict(
@@ -92,7 +92,7 @@ def atualizar():
     mes = juiz.now().strftime("%Y-%m")
     uso = juiz.jload(os.path.join(BASE, "estado", "uso-actions.json"), {}).get(mes, 0)
     L = ["# Painel do Laboratório", "", f"Atualizado em: {juiz.ts()} (Brasília)", "",
-         f"As esteiras rodam no GitHub Actions com o FreeAI (auto/coding:free). Ciclos diários às {HORARIOS} (Brasília).",
+         f"As esteiras rodam no GitHub Actions com o FreeAI (beam-contributor, com glyph-cluster de reserva). Ciclos diários às {HORARIOS} (Brasília).",
          f"Uso estimado do Actions em {mes}: {uso} de {LIMITE_MINUTOS} minutos reservados.", "",
          "| Esteira | Situação | Última execução | Resultado | Detalhe | Entregas | Último veredito | Nota | Na fila do juiz |",
          "|---|---|---|---|---|---|---|---|---|"]

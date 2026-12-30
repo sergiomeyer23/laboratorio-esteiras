@@ -10,7 +10,7 @@ Comparar a entrega mais recente do Laboratório de Ideias com a da Oficina de IA
 
 1. Confere se os dois lados têm entrega nova.
 2. Reabre parte das fontes citadas.
-3. Dá nota ponto a ponto e atualiza o placar.
+3. Dá nota ponto a ponto; o código soma e atualiza o placar.
 
 ## Cadência
 
