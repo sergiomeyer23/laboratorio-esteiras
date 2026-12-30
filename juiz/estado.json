@@ -1,20 +1,20 @@
 {
  "esteiras": {
   "laboratorio": {
-   "reprovacoes_seguidas": 0,
+   "reprovacoes_seguidas": 1,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 5,
+   "julgamentos": 6,
    "aprovadas": 0,
    "ajustes": 5,
-   "reprovadas": 0,
+   "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "019",
-    "veredito": "AJUSTAR",
-    "nota": 5,
-    "quando": "2026-12-29 20:57:53",
-    "motivo": "Sem evidência de quem paga: não há concorrentes reais, preços publicados nem sinal de gasto, apenas menção genérica a PMEs."
+    "entrega": "020",
+    "veredito": "REPROVAR",
+    "nota": 3,
+    "quando": "2026-12-29 21:39:13",
+    "motivo": "Todas as peças GitHub e a melhor ideia da rodada têm licença não declarada, inviabilizando uso comercial."
    }
   },
   "oficina": {
@@ -38,34 +38,34 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 4,
+   "julgamentos": 5,
    "aprovadas": 0,
-   "ajustes": 3,
+   "ajustes": 4,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "017",
+    "entrega": "019",
     "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2026-12-29 19:16:19",
-    "motivo": "Aderente ao refoco de RAG local barato, com repositório pouco visível, licença MIT conferida e URL verificada na rodada."
+    "nota": 5,
+    "quando": "2026-12-29 21:39:55",
+    "motivo": "Sem indicação de quem pagaria ou alternativa paga; pela régua, a entrega não passa de AJUSTAR."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 4,
+   "julgamentos": 5,
    "aprovadas": 0,
-   "ajustes": 2,
+   "ajustes": 3,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "015",
+    "entrega": "018",
     "veredito": "AJUSTAR",
     "nota": 5,
-    "quando": "2026-12-29 19:13:44",
-    "motivo": "Nenhuma URL das páginas abertas foi citada no corpo do texto; a referência [1] não identifica qual paper sustenta os dados."
+    "quando": "2026-12-29 21:39:35",
+    "motivo": "Ausência total de evidência de quem paga: não identifica cliente, caso de uso comercial nem alternativa paga."
    }
   },
   "universidade": {
@@ -126,7 +126,8 @@
    "016",
    "017",
    "018",
-   "019"
+   "019",
+   "020"
   ],
   "oficina": [
    "O011",
@@ -138,13 +139,15 @@
    "013",
    "014",
    "016",
-   "017"
+   "017",
+   "019"
   ],
   "observatorio": [
    "012",
    "013",
    "014",
-   "015"
+   "015",
+   "018"
   ],
   "universidade": [
    "013",

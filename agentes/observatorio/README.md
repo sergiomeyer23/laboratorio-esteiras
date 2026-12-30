@@ -38,6 +38,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 21:39:13 | [018](../../juiz/vereditos/observatorio-018-20261229T213913.md) | AJUSTAR | 5 | Ausência total de evidência de quem paga: não identifica cliente, caso de uso comercial nem alternativa paga. |
 | 2026-12-29 19:13:26 | [015](../../juiz/vereditos/observatorio-015-20261229T191326.md) | AJUSTAR | 5 | Nenhuma URL das páginas abertas foi citada no corpo do texto; a referência [1] não identifica qual paper sustenta os dados. |
 | 2026-12-29 09:31:22 | [014](../../juiz/vereditos/observatorio-014-20261229T093122.md) | REPROVAR | 4 | Nenhuma URL foi citada no corpo do texto para vincular as métricas de latência e o router lexical às páginas abertas. |
 | 2026-12-29 09:20:23 | [013](../../juiz/vereditos/observatorio-013-20261229T092023.md) | AJUSTAR | 5 | Aderente ao refoco de agentes e multiagentes, com duas fontes do arXiv efetivamente abertas e verificadas na rodada. |

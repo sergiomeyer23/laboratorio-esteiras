@@ -44,8 +44,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 21:38:53 | [020](../../juiz/vereditos/laboratorio-020-20261229T213853.md) | REPROVAR | 3 | Todas as peças GitHub e a melhor ideia da rodada têm licença não declarada, inviabilizando uso comercial. |
 | 2026-12-29 20:57:28 | [019](../../juiz/vereditos/laboratorio-019-20261229T205728.md) | AJUSTAR | 5 | Sem evidência de quem paga: não há concorrentes reais, preços publicados nem sinal de gasto, apenas menção genérica a PMEs. |
 | 2026-12-29 19:14:31 | [018](../../juiz/vereditos/laboratorio-018-20261229T191431.md) | AJUSTAR | 5 | Falta evidência real de quem paga e preços de concorrentes no Brasil; o próprio Crítico admite que ninguém paga por BadgerPilot ou openbot-scripts. |
 | 2026-12-29 19:11:55 | [017](../../juiz/vereditos/laboratorio-017-20261229T191155.md) | AJUSTAR | 6 | Falta evidência de quem paga: nenhum preço de concorrente foi levantado e os clientes citados buscam solução sem assinatura ou custo zero. |
 | 2026-12-29 09:29:37 | [016](../../juiz/vereditos/laboratorio-016-20261229T092937.md) | AJUSTAR | 6 | As duas URLs técnicas foram abertas e têm licenças conferidas (MIT e AGPL-3.0), mas nenhum achado comprova execução 100% local sem API paga. |
-| 2026-12-29 08:47:18 | [015](../../juiz/vereditos/laboratorio-015-20261229T084718.md) | AJUSTAR | 5 | Vencedor lekto mira bancos e seguradoras e exige TI interna, fugindo do perfil de produto executável por uma pessoa sozinha no Brasil. |
