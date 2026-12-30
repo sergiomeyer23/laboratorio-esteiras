@@ -4,6 +4,40 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
+   "julgamentos": 9,
+   "aprovadas": 2,
+   "ajustes": 6,
+   "reprovadas": 1,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "023",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-30 15:59:04",
+    "motivo": "Preço citado do AgilDoc GED não consta na fonte aberta, comprometendo a evidência de quem paga e exigindo correção prévia."
+   }
+  },
+  "oficina": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 7,
+   "aprovadas": 2,
+   "ajustes": 1,
+   "reprovadas": 4,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "O017",
+    "veredito": "APROVADO",
+    "nota": 9,
+    "quando": "2026-12-30 15:59:30",
+    "motivo": "Funcionalidade inédita para produto existente, com execução local offline e experimento claro contendo métrica, meta e limite de reprovação."
+   }
+  },
+  "garimpo": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
    "julgamentos": 8,
    "aprovadas": 2,
    "ajustes": 5,
@@ -11,112 +45,78 @@
    "nao_julgadas": 0,
    "ultimo": {
     "entrega": "022",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 00:38:25",
-    "motivo": "Aderente ao tema de reposição de estoque, com licença MIT conferida, fontes verificadas e experimento claro com métrica MAPE e limite de reprovação."
-   }
-  },
-  "oficina": {
-   "reprovacoes_seguidas": 0,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 6,
-   "aprovadas": 1,
-   "ajustes": 1,
-   "reprovadas": 4,
-   "nao_julgadas": 0,
-   "ultimo": {
-    "entrega": "O016",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 00:38:51",
-    "motivo": "Funcionalidade única e bem ligada ao Caixa Fácil MEI, viável para uma pessoa rodar localmente no navegador sem API paga."
-   }
-  },
-  "garimpo": {
-   "reprovacoes_seguidas": 0,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 7,
-   "aprovadas": 2,
-   "ajustes": 4,
-   "reprovadas": 1,
-   "nao_julgadas": 0,
-   "ultimo": {
-    "entrega": "021",
-    "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2026-12-30 00:40:26",
-    "motivo": "Repositório pouco visível (221 estrelas), aderente ao tema de modelos pequenos, com licença Apache-2.0 conferida e sem repetição."
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2026-12-30 16:01:14",
+    "motivo": "Repositório aderente ao refoco de multiagentes, com licença MIT conferida na API do GitHub e duas fontes abertas verificadas na rodada."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 7,
+   "julgamentos": 8,
    "aprovadas": 1,
-   "ajustes": 4,
+   "ajustes": 5,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "020",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 00:39:54",
-    "motivo": "Aderente ao refoco em RAG local barato, com todas as 3 fontes abertas na rodada, trechos verificados e sem repetição de rodadas anteriores."
+    "entrega": "021",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-30 16:00:44",
+    "motivo": "Sinal tem incoerência numérica ao afirmar ganho de 15,4 pontos percentuais de 6,8% para 63,6% (diferença real de 56,8 pp)."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 8,
-   "aprovadas": 3,
+   "julgamentos": 9,
+   "aprovadas": 4,
    "ajustes": 3,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "021",
+    "entrega": "022",
     "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 00:39:29",
-    "motivo": "Artigo recente no tema de modelos pequenos em CPU, de fonte aberta na rodada, sem repetição e com trecho principal conferido."
+    "nota": 7,
+    "quando": "2026-12-30 16:00:15",
+    "motivo": "Artigo recente em agentes e multiagentes, com fonte arXiv aberta e verificada na rodada e resultados numéricos claros sobre o gate causal."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 6,
-   "aprovadas": 1,
+   "julgamentos": 7,
+   "aprovadas": 2,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L022-O016",
+    "entrega": "L023-O017",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-30 00:39:07",
-    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados com justificativas ponto a ponto e resultado coerente (3 contra 4)."
+    "quando": "2026-12-30 15:59:53",
+    "motivo": "Aplicou a régua de 0 a 5 com critérios idênticos aos dois lados, justificou ponto a ponto e somou placar coerente (3 x 4)."
    }
   },
   "dores": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 2,
+   "julgamentos": 3,
    "aprovadas": 1,
-   "ajustes": 1,
+   "ajustes": 2,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "011",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-29 23:47:41",
-    "motivo": "Dor concreta e repetitiva de pequenos escritórios contábeis brasileiros, com fontes reais abertas na rodada e sem repetição."
+    "entrega": "012",
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2026-12-30 16:01:56",
+    "motivo": "Contradição interna: 'Quem paga' cita preço da LojaVirtual, mas 'Decisão' afirma que o preço não foi apurado e manda verificá-lo."
    }
   }
  },
@@ -129,7 +129,8 @@
    "019",
    "020",
    "021",
-   "022"
+   "022",
+   "023"
   ],
   "oficina": [
    "O011",
@@ -137,7 +138,8 @@
    "O013",
    "O014",
    "O015",
-   "O016"
+   "O016",
+   "O017"
   ],
   "garimpo": [
    "013",
@@ -146,7 +148,8 @@
    "017",
    "019",
    "020",
-   "021"
+   "021",
+   "022"
   ],
   "observatorio": [
    "012",
@@ -155,7 +158,8 @@
    "015",
    "018",
    "019",
-   "020"
+   "020",
+   "021"
   ],
   "universidade": [
    "013",
@@ -165,7 +169,8 @@
    "017",
    "018",
    "020",
-   "021"
+   "021",
+   "022"
   ],
   "arbitro": [
    "L013-O011",
@@ -173,11 +178,13 @@
    "L017-O013",
    "L018-O014",
    "L021-O015",
-   "L022-O016"
+   "L022-O016",
+   "L023-O017"
   ],
   "dores": [
    "009",
-   "011"
+   "011",
+   "012"
   ]
  }
 }

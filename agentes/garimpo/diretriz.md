@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-30 00:40:26 (Brasília), após julgar a entrega 021: APROVADO (nota 9/10)
+Atualizado em: 2026-12-30 16:01:14 (Brasília), após julgar a entrega 022: AJUSTAR (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar repositórios pouco visíveis nos temas do refoco comprovando alternativa paga equivalente com preço real publicado para o problema resolvido.
+Garimpar repositórios pouco visíveis de RAG local barato ou modelos pequenos/provedores gratuitos com execução local real comprovada na documentação.
 
 ## O que evitar
 
-Usar páginas genéricas de nuvem ou créditos promocionais gratuitos como substituto de preço publicado de concorrente direto.
+Afirmar execução local sem API paga quando o repositório exige provedor externo, usar métricas de SLA de calendário em dados sintéticos e citar concorrentes genéricos.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível com licença permissiva substitui uma ferramenta paga de preço público claro e demanda concreta no Brasil?
+Qual repositório pouco visível com licença aberta roda de fato localmente sem API paga e resolve uma dor brasileira com alternativa paga diretamente comparável?
 
 ## Motivos do último veredito
 
-- Repositório pouco visível (221 estrelas), aderente ao tema de modelos pequenos, com licença Apache-2.0 conferida e sem repetição.
-- Todas as URLs citadas foram abertas na rodada e o experimento define métrica, meta e limite claros para PII brasileiro.
-- Execução local leve (2,6 a 15,5 MB) em WebAssembly ou Python viabiliza implementação por uma pessoa sozinha em PC comum.
-- Evidência de quem paga é parcial: citou créditos promocionais genéricos do Google Cloud em vez de preço real de serviço de PII.
+- Repositório aderente ao refoco de multiagentes, com licença MIT conferida na API do GitHub e duas fontes abertas verificadas na rodada.
+- Contradição interna: promete LLM local sem API paga na vantagem, mas a viabilidade admite dependência de provedor externo não especificado.
+- Experimento mal calibrado: medir SLA de 30 dias da SUSEP em sinistros sintéticos com faker não valida acurácia nem operação real.
+- Alternativa paga citada (Tolky) é genérica de atendimento WhatsApp, distante de sinistros, e a regra da SUSEP não traz fonte aberta.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

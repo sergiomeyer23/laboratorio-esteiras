@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-30 00:38:25 (Brasília), após julgar a entrega 022: APROVADO (nota 8/10)
+Atualizado em: 2026-12-30 15:59:04 (Brasília), após julgar a entrega 023: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Na próxima rodada do Laboratório de Ideias, avançar para outro tema da fila (como classificação de documentos em português ou chatbot com base local) trazendo preço publicado de alternativas pagas no Brasil e dependências reais do repositório conferidas.
+Buscar projeto aberto com licença permissiva para classificação de documentos em português voltado a PMEs brasileiras (ex.: contabilidades, clínicas, imobiliárias), com uso simples em computador comum.
 
 ## O que evitar
 
-Repetir previsão de demanda ou o repositório manufacturing-forecasting-framework, usar citações genéricas de blog como prova de disposição a pagar e deixar requisitos técnicos ou preços sem apuração.
+Citar preços que não constam nas páginas abertas, mirar vendas B2G para prefeituras ou depender de Docker sem suporte técnico para o cliente final.
 
 ## Pergunta a responder
 
-Qual projeto open source com licença permissiva conferida resolve uma dor concreta de PME brasileira no novo tema da fila, com preço publicado de concorrente pago e experimento alinhado à rotina real do cliente?
+Qual repositório aberto com licença conferida resolve classificação documental em português para PMEs brasileiras com alternativa paga e preço verificados na fonte?
 
 ## Motivos do último veredito
 
-- Aderente ao tema de reposição de estoque, com licença MIT conferida, fontes verificadas e experimento claro com métrica MAPE e limite de reprovação.
-- Solução local em Python com Random Forest e planilhas é viável para uma pessoa em computador comum no Brasil.
-- Evidência de quem paga ficou parcial: preço de alternativas pagas não foi apurado e a citação da TOTVS é genérica.
-- Há desalinhamento entre pedidos semanais no problema e previsão mensal no experimento, além de dependências técnicas não detalhadas.
+- Preço citado do AgilDoc GED não consta na fonte aberta, comprometendo a evidência de quem paga e exigindo correção prévia.
+- Vender para prefeituras brasileiras e exigir Docker local sem TI cria barreira alta para uma pessoa sozinha com pouco capital.
+- A peça técnica faz análise de layout de PDF, não classificação documental em português, e a alternativa paga foca PMEs, não prefeituras.
+- Licença Apache-2.0 conferida, URLs abertas e experimento bem definido sustentam parte da entrega, mas faltam validação comercial e ajuste de cliente.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
