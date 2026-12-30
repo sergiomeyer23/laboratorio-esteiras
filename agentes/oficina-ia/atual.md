@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 017
-Atualizado em: 2026-12-30 15:27:07 (Brasília)
+Última rodada examinada: 018
+Atualizado em: 2026-12-30 18:24:29 (Brasília)
 
-Rodada O017
-Produto alvo: Validador Fiscal NF-e/NFS-e
+Rodada O018
+Produto alvo: Ditado Técnico
 
-Funcionalidade proposta: Validação offline em lote de XML de NF-e/NFS-e contra regras de IBS/CBS da Reforma 2026 usando as tabelas offline do servidor MCP fiscal brasileiro, retornando status por nota sem chamada externa.
+Funcionalidade proposta: Lista de vocabulário técnico por especialidade (ex.: radiologia), lida pelo Whisper/Parakeet durante a transcrição local para reduzir erros em termos como 'atelectasia' e 'consolidação'.
 
 ## Problema
-- Problema: Contadores de escritórios contábeis recebem lotes de XML de NF-e/NFS-e de clientes e precisam checar conformidade com IBS/CBS antes de escriturar, mas soluções pagas exigem cadastro/API e envio de dados para terceiros.
-- Fonte: https://github.com/DeHor-Labs/mcp-fiscal-brasil — trecho conferido pelo código: "O único servidor MCP com suporte nativo a NF-e, NFS-e, SPED, eSocial, Simples Nacional e Reforma Tributária 2026 (IBS/CBS) - sem conta, sem chave e sem configuração."
+- Problema: Radiologistas e peritos médicos no Brasil perdem tempo corrigindo transcrições com termos técnicos em português, e ditados errados em laudos podem causar retrabalho ou risco clínico.
+- Fonte: https://github.com/anomalyco/hex — trecho conferido pelo código: "Vocabulary is one list of names Hex should know; Whisper and Qwen3-ASR read it while transcribing"
 
 ## Quem paga
-- Quem paga: Escritórios contábeis que recebem lotes de XML de NF-e/NFS-e de clientes para checar conformidade com IBS/CBS antes de escriturar
-- Por que pagaria (hipótese): Porque validação fiscal automatizada em lote contra NT 2025.002/LC 214/2025 evita rejeições da SEFAZ e autuações, dispensando checagem nota a nota
-- Alternativa paga: TribControl (validação fiscal de NF-e em lote) e Systax (validação tributária de NF-e)
-- Preço publicado: não apurado
-- Fonte: https://tribcontrol.com.br/funcionalidades/validacao-nfe — trecho conferido pelo código: "Envie os arquivos XML das suas NF-e e o TribControl valida todas as notas em lote contra a LC 214/2025"
+- Quem paga: Radiologistas e peritos médicos que ditam laudos técnicos em clínicas privadas brasileiras
+- Por que pagaria (hipótese): Eles já pagam por ferramentas de ditado por voz para reduzir digitação e ganhar tempo em laudos.
+- Alternativa paga: SnailText Pro (ditado por voz com modelos locais avançados)
+- Preço publicado: SnailText Pro: $7.49 / mês
+- Fonte: https://snailtext.app/pt/pricing — trecho conferido pelo código: "Pro $7.49 / mês cobrança mensal · cancele quando quiser"
 
 ## Vantagem
-- Alternativa simples: Hoje o contador valida cada nota manualmente no portal da SEFAZ ou exporta para validadores pagos com cadastro e envio de XML para terceiros.
-- Vantagem concreta: O script valida em lote offline usando as tabelas embutidas do mcp-fiscal-brasil, sem chave de API nem envio de dados, retornando status por nota.
-- Maior risco: A principal limitação é depender da atualização das tabelas offline do repositório para acompanhar mudanças da Reforma 2026.
+- Alternativa simples: Hoje radiologistas e peritos digitam ou ditam em editores genéricos e corrigem manualmente termos técnicos como 'atelectasia' e 'consolidação' em cada laudo.
+- Vantagem concreta: A lista de vocabulário por especialidade é lida pelo Whisper/Parakeet durante a transcrição local, reduzindo erros em termos técnicos sem enviar áudio ou texto para fora da máquina.
+- Maior risco: O ganho depende da curadoria e cobertura da lista por especialidade e do download inicial do modelo de fala, podendo não cobrir variantes regionais ou abreviações não cadastradas.
 
 ## Viabilidade
-- Peça técnica: DeHor-Labs/mcp-fiscal-brasil (https://github.com/DeHor-Labs/mcp-fiscal-brasil)
+- Peça técnica: anomalyco/hex (https://github.com/anomalyco/hex)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-30, 481 estrelas
+- Atividade: último envio em 2026-12-30, 12601 estrelas
 - Execução: local
-- Requisitos: Python, uvx/uv e o pacote mcp-fiscal-brasil (tabelas offline embutidas; sem chave/API)
-- Menor versão para uma pessoa: Script Python que executa o servidor MCP fiscal brasileiro localmente via uvx e chama a ferramenta offline de validação de NF-e/NFS-e com IBS/CBS em lote, retornando status por nota sem chamada externa.
-- Prazo (estimativa): 2 semana(s)
+- Requisitos: computador comum com Mac, Windows ou Linux; modelo de fala baixado no primeiro run; nada de API paga
+- Menor versão para uma pessoa: A menor versão mantém uma lista de termos técnicos por especialidade e a injeta no Whisper ou Parakeet local durante a transcrição
+- Prazo (estimativa): 3 semana(s)
 
 ## Experimento
-- Entrada: 50 XML de NF-e sintéticos (30 conformes com IBS/CBS e 20 com erro de IBS/CBS), com gabarito por nota
-- Saída esperada: status por nota (conforme/rejeitado) e código de rejeição quando aplicável
-- Métrica: taxa de acerto da classificação em lote comparada ao gabarito
-- Meta de sucesso: acerto >= 95% das 50 notas
-- Limite de reprovação: acerto < 80% das 50 notas
+- Entrada: 100 áudios sintéticos em português com frases de laudo radiológico contendo 20 termos técnicos (atelectasia, consolidação, derrame pleural, entre outros), gerados por TTS local.
+- Saída esperada: Transcrição gerada pelo Whisper ou Parakeet com a lista de vocabulário por especialidade habilitada e desabilitada, em duas execuções comparáveis.
+- Métrica: Taxa de acerto dos termos técnicos nas transcrições, comparando execução com vocabulário habilitado versus desabilitado.
+- Meta de sucesso: Acerto de termos técnicos >= 90% com o vocabulário habilitado.
+- Limite de reprovação: Acerto de termos técnicos < 75% com o vocabulário habilitado.
 
 ## Decisão
-Decisão: PENDENTE
+Decisão: RECOMENDAR TESTE
 
-- Motivo: A funcionalidade tem nicho concreto (escritórios contábeis), execução local sem API paga e experimento mensurável com meta de 95% de acerto. (Rebaixado pelo código: sem preço publicado que comprove gasto.)
-- Próximo passo verificável: Implementar o script Python com uvx/mcp-fiscal-brasil, executar sobre os 50 XML sintéticos com gabarito e calcular a taxa de acerto; considerar aprovado se atingir 95%.
+- Motivo: A funcionalidade ataca uma dor concreta de radiologistas e peritos brasileiros, tem alternativa paga com preço publicado e pode ser validada localmente sem custo de API.
+- Próximo passo verificável: Implementar MVP com lista de 20 termos técnicos de radiologia e rodar o experimento com 100 áudios sintéticos em português, medindo acerto com e sem vocabulário habilitado; conclusão quando a taxa for >=90%.
 
-Feito: análise para Validador Fiscal NF-e/NFS-e
+Feito: análise para Ditado Técnico
 Pendente: executar o próximo passo.
-Próxima tarefa: Implementar o script Python com uvx/mcp-fiscal-brasil, executar sobre os 50 XML sintéticos com gabarito e calcular a taxa de acerto; considerar aprovado se atingir 95%.
+Próxima tarefa: Implementar MVP com lista de 20 termos técnicos de radiologia e rodar o experimento com 100 áudios sintéticos em português, medindo acerto com e sem vocabulário habilitado; conclusão quando a taxa for >=90%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/ZUGFeRD/mustangproject (GitHub, 2026-12-27)
-- https://github.com/DeHor-Labs/mcp-fiscal-brasil (GitHub, 2026-12-30)
-- https://github.com/jasy-pdf/jasy (GitHub, 2026-12-22)
-- https://github.com/itplr-kosit/xrechnung-testsuite (GitHub, 2026-12-23)
-- https://tribcontrol.com.br/funcionalidades/validacao-nfe (Página web, sem data)
-- https://blog.xsoftware.com.br/xml-da-nota-fiscal-como-consultar-validar-e-importar (Página web, sem data)
-- https://www.systax.com.br/validacao-tributaria-de-nf-e (Página web, sem data)
+- https://github.com/anomalyco/hex (GitHub, 2026-12-30)
+- https://github.com/OpenWhispr/openwhispr (GitHub, 2026-12-30)
+- https://github.com/peteonrails/voxtype (GitHub, 2026-12-30)
+- https://github.com/amicalhq/amical (GitHub, 2026-12-30)
+- https://snailtext.app/pt/pricing (Página web, sem data)
+- https://echoink.io/pt/pricing (Página web, sem data)
+- https://speechify.com/pt/pricing (Página web, sem data)

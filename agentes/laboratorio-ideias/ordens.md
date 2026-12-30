@@ -1,17 +1,17 @@
-Gerado em: 2026-12-30 15:26:28 (Brasília)
+Gerado em: 2026-12-30 18:23:58 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 024
+Vale a partir da rodada 025
 
-## Ideia da rodada 023: huridocs/pdf-document-layout-analysis (CONSERTAR)
+## Ideia da rodada 024: vicharanashala/cp1 (CONSERTAR)
 
 Decisão: CONSERTAR
 
-- Motivo: O preço publicado do AgilDoc GED não consta nas fontes fornecidas, então o campo de preço deve ser corrigido para 'não apurado' antes de validar a viabilidade comercial.
-- Próximo passo verificável: Substituir o valor 'R$ 2.800,00 / R$ 5.400,00' por 'não apurado' na análise e verificar se existe fonte com preço publicado para a alternativa paga; se não houver, manter 'não apurado'.
+- Motivo: A análise não informa a licença do código e depende de instalação local, o que afeta viabilidade e conformidade.
+- Próximo passo verificável: Verificar a licença do repositório e executar as 30 perguntas em modo mock offline para medir a acurácia.
 
 ## Reconferência na API do GitHub
-- Peça técnica: huridocs/pdf-document-layout-analysis (https://github.com/huridocs/pdf-document-layout-analysis)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-29, 1371 estrelas
+- Peça técnica: vicharanashala/cp1 (https://github.com/vicharanashala/cp1)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-06-04, 13 estrelas

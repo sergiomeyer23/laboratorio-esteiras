@@ -1,56 +1,57 @@
-# Garimpo · rodada 022
+# Garimpo · rodada 023
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-30 15:28:57 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-30 18:26:04 (Brasília)
 
-Descoberta: Framework Rust para workflows stateful multi-agent com persistência de sessão, roteamento condicional e pausas human-in-the-loop; serve para estudar automação de intake e aprovação de sinistros de seguros com LLM rodando localmente.
+Descoberta: Servidor RAG local que indexa PDF, DOCX, Markdown e texto com busca semantica e por palavras-chave, sem API paga; serve para estudar RAG privado e offline em maquina unica.
 
 ## Problema
-- Problema: Seguradoras e corretoras brasileiras processam sinistros manualmente, com SLA de 30 dias exigido pela SUSEP, gerando backlog e custo operacional elevado.
-- Fonte: https://github.com/a-agmon/rs-graph-llm — trecho conferido pelo código: "Production-style HTTP service: LLM-driven claim intake, conditional routing, human-in-the-loop approval"
+- Problema: Escritorios de advocacia no Brasil acumulam contratos e processos em PDF e precisam localizar clausulas sem enviar dados a APIs externas, evitando custo e risco de LGPD.
+- Fonte: https://github.com/shinpr/mcp-local-rag — trecho conferido pelo código: "No API key, Docker, Python, or external database is required."
 
 ## Quem paga
-- Quem paga: Corretoras de seguros brasileiras com alto volume de sinistros
-- Por que pagaria (hipótese): para reduzir backlog e cumprir o SLA de 30 dias da SUSEP sem ampliar equipe
-- Alternativa paga: Tolky Starter ou Professional para atendimento automatizado
-- Preço publicado: Starter R$ 500/mês; Professional R$ 2.500/mês
-- Fonte: https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 — trecho conferido pelo código: "Starter R$ 500/mês 500/mês R$ 1,00 2 usuários, WhatsApp incluso"
+- Quem paga: Escritórios de advocacia brasileiros que precisam localizar cláusulas em PDFs sem enviar dados para APIs externas, por risco de LGPD
+- Por que pagaria (hipótese): Evitam custo recorrente de SaaS por documento e mantêm segredo profissional, já que o índice roda offline na máquina do escritório
+- Alternativa paga: MonoChat, plataforma SaaS de base de conhecimento com IA que processa PDFs e gera embeddings em VectorDB
+- Preço publicado: US$ 150 de crédito para o primeiro mês de Growth
+- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
 
 ## Vantagem
-- Alternativa simples: Hoje as corretoras processam sinistros manualmente, com backlog e risco de estourar o SLA de 30 dias exigido pela SUSEP, sem persistência de estado nem pausas para aprovação humana rastreáveis.
-- Vantagem concreta: O framework Rust roda localmente sem API paga, combinando intake com LLM, roteamento condicional e human-in-the-loop com persistência de sessão, permitindo medir redução de backlog e cumprimento do SLA de 30 dias em sinistros de alto volume.
-- Maior risco: Maior risco é a adoção de Rust em equipes acostumadas a Python e a dependência de integração com LLM local e manutenção de um projeto com 398 estrelas e licença MIT.
+- Alternativa simples: Hoje a busca costuma ser manual em PDFs com Ctrl+F ou leitura dos contratos, limitada a termos exatos e sem retorno de trecho com página.
+- Vantagem concreta: O repositório combina busca semântica com palavras-chave e retorna trechos com página ou linha, mantendo os documentos no computador sem API paga; frente ao MonoChat, evita envio a SaaS e custo recorrente.
+- Maior risco: Exige Node.js 22.20+, download inicial do modelo com internet e indexação local; os resultados ainda dependem da qualidade do texto extraído do PDF e podem exigir validação humana.
 
 ## Viabilidade
-- Peça técnica: a-agmon/rs-graph-llm (https://github.com/a-agmon/rs-graph-llm)
+- Peça técnica: shinpr/mcp-local-rag (https://github.com/shinpr/mcp-local-rag)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-21, 398 estrelas
-- Execução: misto
-- Requisitos: Rust toolchain e crates do repositório; feature opcional rig para integração LLM; serviço HTTP de sinistros e persistência de sessão em banco conforme esquema citado; provedor LLM externo não especificado no conteúdo
-- Menor versão para uma pessoa: A menor versão roda o framework Rust localmente com exemplos progressivos e orquestração de grafo, enquanto o intake com LLM usa a integração opcional rig e depende de um serviço/modelo externo
-- Prazo (estimativa): 4 semana(s)
+- Atividade: último envio em 2026-12-25, 454 estrelas
+- Execução: local
+- Requisitos: Node.js 22.20 ou posterior; internet no primeiro uso para baixar o pacote npm e o modelo de embedding; diretório de documentos definido em BASE_DIR; caminhos absolutos para DB_PATH e CACHE_DIR recomendados.
+- Menor versão para uma pessoa: A menor versão indexa PDF, DOCX, Markdown e texto em uma máquina única e permite busca semântica e por palavras-chave via MCP ou CLI, usando modelo de embedding local em ONNX sem chave de API.
+- Prazo (estimativa): 1 semana(s)
 
 ## Experimento
-- Entrada: 500 sinistros sintéticos (apólice, descrição do evento, documentos anexos) gerados com faker e templates públicos de seguros, sem dados reais de clientes
-- Saída esperada: classificação do sinistro (aprovar/rejeitar/encaminhar) com roteamento condicional e registro de pausa human-in-the-loop quando aplicável
-- Métrica: percentual de sinistros processados dentro do SLA de 30 dias exigido pela SUSEP
-- Meta de sucesso: >= 80% dos 500 sinistros resolvidos em até 30 dias
-- Limite de reprovação: < 60% dos 500 sinistros resolvidos em até 30 dias reprova a proposta
+- Entrada: 50 documentos públicos (contratos e decisões judiciais em PDF/DOCX/MD) com 20 perguntas sobre cláusulas específicas, todas com resposta conhecida no corpus
+- Saída esperada: trechos retornados com página ou linha de origem para cada pergunta
+- Métrica: recall@5 — fração das perguntas cuja cláusula-alvo aparece nos 5 primeiros resultados
+- Meta de sucesso: recall@5 >= 80%
+- Limite de reprovação: recall@5 < 60%
 
 ## Decisão
 Decisão: APTO
 
-- Motivo: Proposta ancora em nicho concreto (corretoras de seguros brasileiras com alto volume de sinistros), cita alternativa paga com preço publicado (Tolky Starter R$ 500/mês; Professional R$ 2.500/mês), define execução mista com requisitos explícitos e experimento mensurável com meta >= 80% dos 500 sinistros resolvidos em até 30 dias.
-- Próximo passo verificável: Implementar a menor versão do framework Rust localmente com os exemplos progressivos e orquestração de grafo, gerar os 500 sinistros sintéticos com faker e templates públicos de seguros, executar o intake com LLM via integração opcional rig e medir o percentual de sinistros resolvidos dentro do SLA de 30 dias; conclusão quando o relatório mostrar >= 80% dentro do prazo ou < 60% reprovando a proposta.
+- Motivo: A proposta atende a um nicho concreto de escritórios de advocacia, mantém indexação e busca offline sem API paga e possui experimento com métrica e meta definidas.
+- Próximo passo verificável: Montar o corpus de 50 documentos públicos e as 20 perguntas com respostas conhecidas, executar as buscas e calcular o recall@5 para verificar se atinge ao menos 80%.
 
-Feito: rodada 022 de Garimpo
+Feito: rodada 023 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Implementar a menor versão do framework Rust localmente com os exemplos progressivos e orquestração de grafo, gerar os 500 sinistros sintéticos com faker e templates públicos de seguros, executar o intake com LLM via integração opcional rig e medir o percentual de sinistros resolvidos dentro do SLA de 30 dias; conclusão quando o relatório mostrar >= 80% dentro do prazo ou < 60% reprovando a proposta.
+Próxima tarefa: Montar o corpus de 50 documentos públicos e as 20 perguntas com respostas conhecidas, executar as buscas e calcular o recall@5 para verificar se atinge ao menos 80%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/ZJU-LLMs/OpenStory (GitHub, 2026-08-19)
-- https://github.com/a-agmon/rs-graph-llm (GitHub, 2026-10-21)
-- https://github.com/autogluon/autogluon-assistant (GitHub, 2026-09-01)
-- https://github.com/nlpodyssey/openai-agents-go (GitHub, 2026-11-28)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 (Página web, sem data)
+- https://github.com/shinpr/mcp-local-rag (GitHub, 2026-12-25)
+- https://github.com/veyliss/ai-localbase (GitHub, 2026-11-29)
+- https://github.com/software-mansion-labs/react-native-rag (GitHub, 2026-11-19)
+- https://github.com/amscotti/local-LLM-with-RAG (GitHub, 2026-07-11)
+- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
+- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
+- https://www.jotform.com/pt/ai/agents/chatbot-base-de-conhecimento (Página web, sem data)

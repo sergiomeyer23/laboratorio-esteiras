@@ -134,5 +134,6 @@
  "Invoice-OCR-Extraction": "SEM LICENÇA DECLARADA",
  "transcribe-anything": "MIT",
  "manufacturing-forecasting-framework": "MIT",
- "pdf-document-layout-analysis": "Apache-2.0"
+ "pdf-document-layout-analysis": "Apache-2.0",
+ "cp1": "MIT"
 }

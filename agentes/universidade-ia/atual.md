@@ -1,37 +1,37 @@
-# Universidade IA · rodada 022
+# Universidade IA · rodada 023
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-30 15:27:47 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-30 18:25:03 (Brasília)
 
 ## Triagem
-- Artigo: From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation (preprint arXiv, 2026-12-28)
-- Proposta: CAUSA é um sistema multiagente que transforma uma pergunta em linguagem natural em relatório causal com pontuação de credibilidade e se recusa a estimar quando os dados não suportam identificação.
-- Fonte: https://arxiv.org/abs/2612.45560 — trecho conferido pelo código: "the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate"
+- Artigo: FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research (preprint arXiv, 2026-12-26)
+- Proposta: O artigo propõe FlowBD-R1, um sistema RAG que combina grafo de conhecimento guiado por ontologia com recuperação híbrida de texto e triagem baseada em regras para pesquisa de baterias de fluxo redox.
+- Fonte: https://arxiv.org/abs/2612.42468 — trecho conferido pelo código: "Automated rubric-based pass rates were 168/180 (93.3%), 155/180 (86.1%) and 152/180 (84.4%), respectively."
 
 ## Método
-- Conjunto de teste: não informado no resumo (628 labeled datasets, mas sem nome de benchmark)
-- Métrica: acurácia da decisão do gate (proceed/refuse)
-- Resultado: gate decide corretamente 94.3% das vezes com 1.0% de false-proceed rate; acurácia geral de 52.5% para 90.5%; CAUSA 97.2% vs oci-agent 76.6%; recupera as nove estimativas canônicas publicadas dentro dos intervalos de confiança
-- Referência: oci-agent
-- Risco de contaminação: não informado no resumo; risco provável moderado se os 628 datasets rotulados forem públicos e usados para calibração, mas o resumo não descreve split ou isolamento
+- Conjunto de teste: 70 questões usadas no desenvolvimento e 20 questões adversariais reservadas (held-out), com duas respostas por questão e configuração.
+- Métrica: Taxa de aprovação por rubrica automatizada e notas de especialistas em precisão científica, completude e utilidade prática.
+- Resultado: FlowBD-R1 168/180 (93,3%), RAG híbrido apenas texto 155/180 (86,1%), modelo sozinho 152/180 (84,4%); held-out 36/40 e 30/40; médias dos especialistas 3,89, 4,44 e 3,96 de 5.
+- Referência: RAG híbrido apenas texto e modelo de linguagem sozinho.
+- Risco de contaminação: Risco provável: as 70 questões de desenvolvimento podem ter vazado para o ajuste do sistema; subconjunto held-out pequeno (20) e p=0,125 não significativo.
 
 ## Aplicação
-- Tarefa no Brasil: Usar CAUSA para responder se uma intervenção local teve efeito causal, gerando relatório com score de credibilidade e recusando estimar quando a identificação não for suportada.
-- Recurso: Dados observacionais com variáveis de confusão/identificação, código determinístico para decisões estatísticas e um revisor independente; o artigo avalia a gate em 628 bases rotuladas.
-- Quando o ganho some: O ganho desaparece quando os dados não suportam as hipóteses de identificação ou a gate indica recusa; perturbações de hiperparâmetros mudam no máximo 6% das decisões.
-- Alternativa simples: Aplicar um checklist manual de suposições causais e estimar apenas desenhos simples, como diferença em diferenças, sem agente multiagente.
+- Tarefa no Brasil: Triar literatura de baterias de fluxo redox com RAG híbrido e grafo ontológico, respondendo perguntas técnicas com referências recuperadas.
+- Recurso: Base local de artigos, grafo de conhecimento fonte-ligado e recuperação híbrida de texto com triagem baseada em regras.
+- Quando o ganho some: O ganho deixa de ser claramente demonstrado em perguntas adversariais reservadas, onde a comparação foi 36/40 versus 30/40 com p=0.125.
+- Alternativa simples: Usar RAG híbrido somente textual, que obteve 155/180 respostas aprovadas no benchmark descrito.
 
 ## Parecer
 APTO (confiança média)
 
-- Próximo passo verificável: Selecionar uma base observacional local, rodar a gate de credibilidade e registrar se ela procede ou recusa; conclusão quando houver decisão reproduzível em ao menos uma base.
+- Próximo passo verificável: Reproduzir a triagem em 20 perguntas reservadas e comparar a taxa de aprovação com a referência antes de orientar decisões experimentais.
 
-Feito: rodada 022 de Universidade IA
+Feito: rodada 023 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: Selecionar uma base observacional local, rodar a gate de credibilidade e registrar se ela procede ou recusa; conclusão quando houver decisão reproduzível em ao menos uma base.
+Próxima tarefa: Reproduzir a triagem em 20 perguntas reservadas e comparar a taxa de aprovação com a referência antes de orientar decisões experimentais.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.46302 (arXiv, 2026-12-29)
-- https://arxiv.org/abs/2612.45560 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.38990 (arXiv, 2026-12-23)
-- https://arxiv.org/abs/2612.37607 (arXiv, 2026-12-22)
+- https://arxiv.org/abs/2612.42468 (arXiv, 2026-12-26)
+- https://arxiv.org/abs/2612.38955 (arXiv, 2026-12-23)
+- https://arxiv.org/abs/2612.37492 (arXiv, 2026-12-22)
+- https://arxiv.org/abs/2612.37066 (arXiv, 2026-12-22)

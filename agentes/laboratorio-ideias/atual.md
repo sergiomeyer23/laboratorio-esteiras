@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 023
-Atualizado em: 2026-12-30 15:26:28 (Brasília)
+Rodadas cobertas: até 024
+Atualizado em: 2026-12-30 18:23:58 (Brasília)
 
-## Última rodada (023): classificação de documentos em português com modelos abertos
+## Última rodada (024): chatbot de atendimento com base de conhecimento local
 
-Proposta: Ferramenta local de análise de layout de PDF para classificar automaticamente páginas de processos administrativos em prefeituras brasileiras conforme o plano de classificação arquivística.
+Proposta: Chatbot de atendimento para clínicas veterinárias brasileiras, respondendo dúvidas frequentes (vacinas, horários, preços) a partir de uma base de conhecimento local, sem mensalidade de SaaS.
 
 ### Problema
-- Problema: Servidores públicos de prefeituras brasileiras precisam classificar manualmente documentos digitalizados em PDF segundo o plano de classificação arquivística, exigência legal que consome tempo e gera erros de indexação.
-- Fonte: https://github.com/huridocs/pdf-document-layout-analysis — trecho conferido pelo código: "segmentation and classification of different parts of PDF pages"
+- Problema: Clínicas veterinárias pequenas recebem dezenas de mensagens repetidas por dia no WhatsApp sobre vacinas, preços e horários, e pagam R$ 297 a R$ 1.399 por mês por chatbots SaaS com implantação cara, algo inviável para uma pessoa sozinha e com pouco capital.
+- Fonte: https://github.com/vicharanashala/cp1 — trecho conferido pelo código: "Curio — a knowledge base that improves itself. Curated FAQ + grounded AI chatbot, a quality-gated Q&A forum, and reputation-based governance."
 
 ### Quem paga
-- Quem paga: Prefeituras brasileiras que precisam cumprir exigência legal de classificação arquivística de documentos digitalizados
-- Por que pagaria (hipótese): A classificação adequada de registros é exigência legal em órgãos públicos e impacta eficiência, segurança da informação e atendimento à população
-- Alternativa paga: AgilDoc GED (serviço de gerenciamento eletrônico de documentos para pequenas empresas)
-- Preço publicado: R$ 2.800,00 (GED BASIC) ou R$ 5.400,00 (GED PLUS)
-- Fonte: https://agildoc.com.br/planos-de-gestao-documental/planos-de-ged-gerenciamento-eletronico-de-documentos — trecho conferido pelo código: "AGILDOC GED BASIC - GED + Armazenamento Digital de até 100.000 páginas"
+- Quem paga: Clínicas veterinárias brasileiras pequenas que recebem dezenas de mensagens repetidas por dia no WhatsApp
+- Por que pagaria (hipótese): Para automatizar respostas frequentes sobre vacinas, horários e preços sem depender de mensalidade SaaS cara
+- Alternativa paga: ChatBanana, chatbot com IA para atendimento via WhatsApp
+- Preço publicado: R$ 297 a R$ 897 por mês
+- Fonte: https://chatbanana.com.br/precos — trecho conferido pelo código: "A assinatura do ChatBanana custa de R$ 297 a R$ 897 por mês"
 
 ### Vantagem
-- Alternativa simples: Hoje servidores públicos leem cada página digitalizada e atribuem manualmente o código do plano de classificação arquivística, o que consome tempo e gera erros de indexação.
-- Vantagem concreta: A ferramenta analisa localmente o layout das páginas (títulos, tabelas, texto) para sugerir a classe arquivística, reduzindo triagem manual sem depender de API paga, ao contrário do AgilDoc GED que é um serviço comercial.
-- Maior risco: A maior risco é a precisão em documentos digitalizados de baixa qualidade e a adoção por servidores sem suporte técnico para operar Docker localmente.
+- Alternativa simples: Responder manualmente no WhatsApp copiando textos de uma lista de perguntas frequentes, ou contratar chatbot SaaS com mensalidade e implantação cara.
+- Vantagem concreta: Base local com FAQ curada e busca híbrida keyword + semântica, rodando em mock mode offline sem chamadas de IA ao vivo, eliminando mensalidade de SaaS.
+- Maior risco: Exige instalar Node.js e MongoDB localmente e, para busca semântica real, configurar chaves de API rotacionadas; adoção pode ser limitada por falta de suporte técnico na clínica.
 
 ### Viabilidade
-- Peça técnica: huridocs/pdf-document-layout-analysis (https://github.com/huridocs/pdf-document-layout-analysis)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-29, 1371 estrelas
-- Execução: local
-- Requisitos: Docker (com suporte a GPU opcional), Tesseract OCR (150+ idiomas), Ollama para tradução opcional; interface Gradio e API REST incluídas no container
-- Menor versão para uma pessoa: Implantar o container Docker, enviar PDFs via Gradio ou API REST para obter análise de layout, OCR e ordem de leitura, e aplicar regras do plano de classificação arquivística para rotular cada página
+- Peça técnica: vicharanashala/cp1 (https://github.com/vicharanashala/cp1)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-06-04, 13 estrelas
+- Execução: misto
+- Requisitos: Node.js >= 20 e MongoDB local ou via Docker Compose; chaves de API opcionais para embeddings/IA, com rotação round-robin.
+- Menor versão para uma pessoa: A menor versão usa FAQ curada, busca híbrida por palavra-chave e semântica, chatbot RAG e modo mock offline, sobre Node.js e MongoDB local.
 - Prazo (estimativa): 4 semana(s)
 
 ### Experimento
-- Entrada: 50 PDFs sintéticos (5 por classe) gerados com layouts variados de títulos, tabelas e texto representando 10 classes do plano de classificação arquivística, com gabarito anotado
-- Saída esperada: classe arquivística sugerida para cada página do PDF
-- Métrica: acurácia de classificação de página em relação ao gabarito anotado
-- Meta de sucesso: acurácia >= 80% das páginas classificadas corretamente
-- Limite de reprovação: acurácia < 60% das páginas classificadas corretamente
+- Entrada: 30 perguntas sintéticas típicas de clínica veterinária (vacinas, horários, preços), cada uma com resposta esperada extraída da FAQ curada
+- Saída esperada: resposta textual do chatbot contendo a informação correta da FAQ ou indicação de não saber
+- Métrica: acurácia de resposta, percentual de perguntas respondidas corretamente sem API paga em modo mock offline
+- Meta de sucesso: acurácia >= 85%
+- Limite de reprovação: acurácia < 70%
 
 ### Decisão
 Decisão: CONSERTAR
 
-- Motivo: O preço publicado do AgilDoc GED não consta nas fontes fornecidas, então o campo de preço deve ser corrigido para 'não apurado' antes de validar a viabilidade comercial.
-- Próximo passo verificável: Substituir o valor 'R$ 2.800,00 / R$ 5.400,00' por 'não apurado' na análise e verificar se existe fonte com preço publicado para a alternativa paga; se não houver, manter 'não apurado'.
+- Motivo: A análise não informa a licença do código e depende de instalação local, o que afeta viabilidade e conformidade.
+- Próximo passo verificável: Verificar a licença do repositório e executar as 30 perguntas em modo mock offline para medir a acurácia.
 
 ## Ranking
 
@@ -69,5 +69,5 @@ Licença conferida na API do GitHub antes da análise. Ideia sem licença declar
 | 16 | clanker-mind | 8 | MIT | PMEs que buscam automações simples sem custos de API | 0 | risco médio de hardware insuficiente para ajustes finos extensivos | 019 |
 | 17 | Yu-ChangCheng/manufacturing-forecasting-framework | 8 | MIT | Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais. | 4 | A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares. | 022 |
 | 18 | huridocs/pdf-document-layout-analysis | 8 | Apache-2.0 | Prefeituras brasileiras que precisam cumprir exigência legal de classificação arquivística de documentos digitalizados | 4 | A maior risco é a precisão em documentos digitalizados de baixa qualidade e a adoção por servidores sem suporte técnico para operar Docker localmente. | 023 |
-| 19 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
-| 20 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |
+| 19 | vicharanashala/cp1 | 8 | MIT | Clínicas veterinárias brasileiras pequenas que recebem dezenas de mensagens repetidas por dia no WhatsApp | 4 | Exige instalar Node.js e MongoDB localmente e, para busca semântica real, configurar chaves de API rotacionadas; adoção pode ser limitada por falta de suporte técnico na clínica. | 024 |
+| 20 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |

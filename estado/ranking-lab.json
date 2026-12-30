@@ -162,6 +162,15 @@
   "rodada": "023"
  },
  {
+  "ideia": "vicharanashala/cp1",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Clínicas veterinárias brasileiras pequenas que recebem dezenas de mensagens repetidas por dia no WhatsApp",
+  "semanas": "4",
+  "risco": "Exige instalar Node.js e MongoDB localmente e, para busca semântica real, configurar chaves de API rotacionadas; adoção pode ser limitada por falta de suporte técnico na clínica.",
+  "rodada": "024"
+ },
+ {
   "ideia": "openamer/openamer",
   "nota": 7.0,
   "licenca": "Apache-2.0",
@@ -169,14 +178,5 @@
   "semanas": "não apurado",
   "risco": "performance de queries vetoriais em hardware de entrada sob carga",
   "rodada": "002"
- },
- {
-  "ideia": "patrick-john02/Document-Intelligence-MCP",
-  "nota": 7.0,
-  "licenca": "MIT",
-  "quem_paga": "Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais",
-  "semanas": "4 semanas",
-  "risco": "Precisão de OCR em documentos fiscais brasileiros",
-  "rodada": "007"
  }
 ]

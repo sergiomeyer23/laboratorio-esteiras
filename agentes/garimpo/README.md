@@ -18,7 +18,7 @@ Descobrir repositórios públicos pouco visíveis (menos de 500 estrelas) nos tr
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-30 15:28:57, rodada gravada (022 agentes e multiagentes).
+Situação: ativa. Última execução: 2026-12-30 18:26:04, rodada gravada (023 RAG local barato).
 
 ## Régua aplicada pelo juiz
 
@@ -30,15 +30,15 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 14 entrega(s)
+- [rodadas/](rodadas/): 15 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 
 ## Últimos vereditos do juiz
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-30 16:00:44 | [022](../../juiz/vereditos/garimpo-022-20261230T160044.md) | AJUSTAR | 7 | Repositório aderente ao refoco de multiagentes, com licença MIT conferida na API do GitHub e duas fontes abertas verificadas na rodada. |
 | 2026-12-30 00:39:54 | [021](../../juiz/vereditos/garimpo-021-20261230T003954.md) | APROVADO | 9 | Repositório pouco visível (221 estrelas), aderente ao tema de modelos pequenos, com licença Apache-2.0 conferida e sem repetição. |
 | 2026-12-29 23:47:05 | [020](../../juiz/vereditos/garimpo-020-20261229T234705.md) | APROVADO | 9 | Repositório pouco visível (320 estrelas) totalmente aderente ao refoco de RAG local barato, com licença MIT conferida e execução offline em Python. |
 | 2026-12-29 21:39:35 | [019](../../juiz/vereditos/garimpo-019-20261229T213935.md) | AJUSTAR | 5 | Sem indicação de quem pagaria ou alternativa paga; pela régua, a entrega não passa de AJUSTAR. |
 | 2026-12-29 19:15:59 | [017](../../juiz/vereditos/garimpo-017-20261229T191559.md) | AJUSTAR | 7 | Aderente ao refoco de RAG local barato, com repositório pouco visível, licença MIT conferida e URL verificada na rodada. |
-| 2026-12-29 19:13:44 | [016](../../juiz/vereditos/garimpo-016-20261229T191344.md) | AJUSTAR | 5 | Conferiu licença AGPL-3.0 e descartou corretamente ftooling/fcode usando fontes reais abertas na rodada. |

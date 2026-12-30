@@ -19,7 +19,7 @@ Encontrar projetos de IA que uma pessoa sozinha, com pouco dinheiro e computador
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-30 15:26:28, rodada fechada (rodada 023, tema classificação de documentos em português com modelos abertos).
+Situação: ativa. Última execução: 2026-12-30 18:23:58, rodada fechada (rodada 024, tema chatbot de atendimento com base de conhecimento local).
 
 ## Régua aplicada pelo juiz
 
@@ -31,7 +31,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 23 entrega(s)
+- [rodadas/](rodadas/): 24 entrega(s)
 - [ranking.md](ranking.md): ranking das ideias
 - [ordens.md](ordens.md): ordem vigente do Engenheiro
 - [ordens/](ordens/): histórico de ordens
@@ -44,8 +44,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-30 15:58:32 | [023](../../juiz/vereditos/laboratorio-023-20261230T155832.md) | AJUSTAR | 6 | Preço citado do AgilDoc GED não consta na fonte aberta, comprometendo a evidência de quem paga e exigindo correção prévia. |
 | 2026-12-30 00:37:56 | [022](../../juiz/vereditos/laboratorio-022-20261230T003756.md) | APROVADO | 8 | Aderente ao tema de reposição de estoque, com licença MIT conferida, fontes verificadas e experimento claro com métrica MAPE e limite de reprovação. |
 | 2026-12-29 23:45:05 | [021](../../juiz/vereditos/laboratorio-021-20261229T234505.md) | APROVADO | 8 | Aderente ao tema de transcrição em português, com licença MIT conferida e todas as URLs citadas abertas na rodada. |
 | 2026-12-29 21:38:53 | [020](../../juiz/vereditos/laboratorio-020-20261229T213853.md) | REPROVAR | 3 | Todas as peças GitHub e a melhor ideia da rodada têm licença não declarada, inviabilizando uso comercial. |
 | 2026-12-29 20:57:28 | [019](../../juiz/vereditos/laboratorio-019-20261229T205728.md) | AJUSTAR | 5 | Sem evidência de quem paga: não há concorrentes reais, preços publicados nem sinal de gasto, apenas menção genérica a PMEs. |
-| 2026-12-29 19:14:31 | [018](../../juiz/vereditos/laboratorio-018-20261229T191431.md) | AJUSTAR | 5 | Falta evidência real de quem paga e preços de concorrentes no Brasil; o próprio Crítico admite que ninguém paga por BadgerPilot ou openbot-scripts. |

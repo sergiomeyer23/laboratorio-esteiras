@@ -1,30 +1,30 @@
-Injetado em: 2026-12-30 15:26:28 (Brasília)
+Injetado em: 2026-12-30 18:23:58 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-30 00:38:51 (Brasília), após julgar a entrega O016: APROVADO (nota 8/10)
+Atualizado em: 2026-12-30 15:59:30 (Brasília), após julgar a entrega O017: APROVADO (nota 9/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Propor funcionalidade para outro dos 5 produtos com experimento que meça ganho concreto sobre planilha ou processo manual em cenários brasileiros.
+Propor funcionalidade testável para outro produto da lista (ex.: Ditado Técnico ou Mercavel), incluindo preço publicado de concorrente e verificação das funções reais da biblioteca.
 
 ## O que evitar
 
-Usar repositório genérico em inglês como fonte da dor brasileira e definir métricas triviais de tempo de cálculo ou aritmética básica.
+Deixar preço de alternativas pagas sem apuração ou prometer escopo (como NFS-e) não coberto pelo conjunto de teste do experimento.
 
 ## Pergunta a responder
 
-Qual funcionalidade testável em um dos 5 produtos comprova ganho mensurável sobre a alternativa manual com fonte brasileira para a dor?
+Qual funcionalidade testável em outro dos 5 produtos tem concorrente com preço público comprovado e experimento cobrindo todo o escopo prometido?
 
 ## Motivos do último veredito
 
-- Funcionalidade única e bem ligada ao Caixa Fácil MEI, viável para uma pessoa rodar localmente no navegador sem API paga.
-- Licença MIT conferida, URLs abertas na rodada e alternativa paga brasileira com preço publicado (R$ 39,90/mês) validam quem paga.
-- A fonte citada no problema é genérica em inglês e não comprova diretamente atrasos no DAS ou multas de MEIs.
-- Métrica do experimento (recálculo <=1s e erro <=0,1%) é trivial para aritmética local e não valida vantagem sobre planilha.
+- Funcionalidade inédita para produto existente, com execução local offline e experimento claro contendo métrica, meta e limite de reprovação.
+- Todas as fontes citadas foram abertas na rodada e a licença MIT do repositório foi conferida na API do GitHub.
+- Cliente e alternativa paga estão identificados, mas faltou preço publicado para comprovar faixa de gasto em validação em lote.
+- Experimento testa apenas XML de NF-e sintético, deixando NFS-e de fora e sem detalhar a ferramenta exata do servidor MCP.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===
