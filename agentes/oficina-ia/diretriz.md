@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-29 23:45:50 (Brasília), após julgar a entrega O015: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-30 00:38:51 (Brasília), após julgar a entrega O016: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Alinhar quem paga e alternativa paga ao perfil B2B do Mercavel (pequenos comércios/mercadinhos) e validar fonte brasileira real de preços de atacadistas ou notas de compra.
+Propor funcionalidade para outro dos 5 produtos com experimento que meça ganho concreto sobre planilha ou processo manual em cenários brasileiros.
 
 ## O que evitar
 
-Misturar evidência de pagamento B2C em funcionalidade B2B, usar ferramentas sem suporte ao Brasil sem adaptador comprovado, ou propor experimentos puramente aritméticos.
+Usar repositório genérico em inglês como fonte da dor brasileira e definir métricas triviais de tempo de cálculo ou aritmética básica.
 
 ## Pergunta a responder
 
-Qual alternativa paga B2B no Brasil comprova gasto de pequenos comércios com monitoramento de preços de fornecedores e qual fonte real permite testar a extração?
+Qual funcionalidade testável em um dos 5 produtos comprova ganho mensurável sobre a alternativa manual com fonte brasileira para a dor?
 
 ## Motivos do último veredito
 
-- Desalinhamento B2B/B2C: funcionalidade mira donos de mercadinhos, mas quem paga e a alternativa paga (AíPerto Pro) são de consumidores finais.
-- A peça técnica grocery-cli não possui adaptadores para atacadistas ou supermercados brasileiros, deixando a aplicabilidade local sem comprovação.
-- O experimento sintético testa apenas cálculo aritmético de variação acima de 15%, sem validar coleta real ou pareamento de itens.
-- Fontes abertas, licença MIT conferida e decisão PENDENTE honesta com próximo passo verificável sustentam a base da entrega.
+- Funcionalidade única e bem ligada ao Caixa Fácil MEI, viável para uma pessoa rodar localmente no navegador sem API paga.
+- Licença MIT conferida, URLs abertas na rodada e alternativa paga brasileira com preço publicado (R$ 39,90/mês) validam quem paga.
+- A fonte citada no problema é genérica em inglês e não comprova diretamente atrasos no DAS ou multas de MEIs.
+- Métrica do experimento (recálculo <=1s e erro <=0,1%) é trivial para aritmética local e não valida vantagem sobre planilha.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

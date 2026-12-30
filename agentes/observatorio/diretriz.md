@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-29 23:47:05 (Brasília), após julgar a entrega 019: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-30 00:39:54 (Brasília), após julgar a entrega 020: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Priorizar sinais de agentes e multiagentes (ou outro tema do refoco) que já tenham repositório aberto, licença permissiva conferida e execução local reproduzível.
+Buscar sinais dos três temas do refoco que já tenham repositório próprio com licença permissiva conferida e alinhar o mesmo nicho brasileiro entre ponte e alternativa paga.
 
 ## O que evitar
 
-Evitar acoplar repositório genérico desconectado do sinal principal, contradizer o descarte no próximo passo ou usar ChatGPT Plus como única prova de pagamento.
+Propor reprodução de artigo sem confirmar código e licença próprios, ou usar nichos diferentes na ponte para o Brasil e na evidência de quem paga.
 
 ## Pergunta a responder
 
-Qual framework ou padrão de agentes e multiagentes com código aberto e licença permissiva já resolve uma dor paga concreta no Brasil rodando localmente?
+Qual técnica recente de RAG local barato, agentes ou modelos pequenos já tem código aberto com licença conferida e pagante direto no mesmo nicho brasileiro?
 
 ## Motivos do último veredito
 
-- Todas as 3 fontes foram abertas e verificadas na rodada, mas o sinal principal (CAUSA) não tem código público para teste local.
-- Há desconexão e contradição: a entrega descarta o teste local, mas propõe testar o open-multi-agent, que não implementa o CAUSA.
-- A evidência de quem paga apoia-se em alternativa genérica (ChatGPT Plus), sem sinal concreto de gasto específico em agentes ou análise causal.
-- A aplicabilidade a uma pessoa só no Brasil fica limitada por ser achado acadêmico sem implementação aberta reproduzível em máquina comum.
+- Aderente ao refoco em RAG local barato, com todas as 3 fontes abertas na rodada, trechos verificados e sem repetição de rodadas anteriores.
+- Apresenta evidência concreta de quem paga no Brasil (Ansora Pro a R$ 349/mês) e próximo passo verificável com métricas claras em 50 processos.
+- Propõe reproduzir o E-LongRAG sem confirmar código público ou licença do próprio método, conferindo licença apenas do AutoRAG (Apache-2.0).
+- Leve desalinhamento de nicho: a ponte foca em escritórios jurídicos de SP, enquanto a alternativa paga cita pequenos times genéricos.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

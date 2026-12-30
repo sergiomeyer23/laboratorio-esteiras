@@ -35,8 +35,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-30 00:38:51 | [L022-O016](../../juiz/vereditos/arbitro-L022-O016-20261230T003851.md) | APROVADO | 9 | Aplicou a mesma régua de 0 a 5 aos dois lados com justificativas ponto a ponto e resultado coerente (3 contra 4). |
 | 2026-12-29 23:45:50 | [L021-O015](../../juiz/vereditos/arbitro-L021-O015-20261229T234550.md) | AJUSTAR | 7 | Critério de fonte brasileira aplicado com dois pesos: L021 levou 0 por fonte estrangeira, mas O015 levou 1 mesmo com fonte internacional. |
 | 2026-12-29 19:15:13 | [L018-O014](../../juiz/vereditos/arbitro-L018-O014-20261229T191513.md) | REPROVAR | 3 | Declara https://www.nfe.fazenda.gov.br/ como aberta no critério 1, contradizendo a verificação automática; as 6 páginas reabertas não são usadas no duelo. |
 | 2026-12-29 19:12:36 | [L017-O013](../../juiz/vereditos/arbitro-L017-O013-20261229T191236.md) | REPROVAR | 2 | Todos os dez critérios foram preenchidos com 'Não apurado' genérico, sem descrever nem analisar o conteúdo real das propostas L017 e O013. |
 | 2026-12-29 09:30:24 | [L016-O012](../../juiz/vereditos/arbitro-L016-O012-20261229T093024.md) | REPROVAR | 3 | Soma das notas incoerente com o julgamento ponto a ponto: L016 soma 0,0 (declarado 1,0) e O012 soma 2,0 (declarado 3,0). |
-| 2026-12-29 08:49:18 | [L013-O011](../../juiz/vereditos/arbitro-L013-O011-20261229T084918.md) | AJUSTAR | 6 | Aplicou a régua de 0 a 5 igualmente aos dois lados com justificativa ponto a ponto e resultado coerente (0 a 0, empate). |

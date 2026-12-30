@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-29 23:45:30 (Brasília), após julgar a entrega 021: APROVADO (nota 8/10)
+Atualizado em: 2026-12-30 00:38:25 (Brasília), após julgar a entrega 022: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Avançar na fila de temas do Laboratório de Ideias com soluções que rodem em CPU comum sem GPU, tenham licença permissiva conferida e entreguem interface simples para o cliente final.
+Na próxima rodada do Laboratório de Ideias, avançar para outro tema da fila (como classificação de documentos em português ou chatbot com base local) trazendo preço publicado de alternativas pagas no Brasil e dependências reais do repositório conferidas.
 
 ## O que evitar
 
-Propor modelos pesados (como Whisper large-v3) ou entrega apenas em CLI para público não técnico, e desenhar experimentos com datasets inadequados à métrica escolhida.
+Repetir previsão de demanda ou o repositório manufacturing-forecasting-framework, usar citações genéricas de blog como prova de disposição a pagar e deixar requisitos técnicos ou preços sem apuração.
 
 ## Pergunta a responder
 
-Qual projeto com licença permissiva conferida roda rápido em computador comum sem GPU, exige pouca configuração para pequenos negócios brasileiros e possui evidência direta de pagamento?
+Qual projeto open source com licença permissiva conferida resolve uma dor concreta de PME brasileira no novo tema da fila, com preço publicado de concorrente pago e experimento alinhado à rotina real do cliente?
 
 ## Motivos do último veredito
 
-- Aderente ao tema de transcrição em português, com licença MIT conferida e todas as URLs citadas abertas na rodada.
-- Define cliente concreto (advogados brasileiros) e traz preços públicos em reais de alternativas pagas, embora a disposição a pagar por sigilo ainda seja hipótese.
-- Próximo passo usa Whisper large-v3, pesado demais para computador comum sem GPU, e propõe CLI pouco acessível para advogados não técnicos.
-- Experimento prevê testar diarização no Common Voice PT-BR, mas esse dataset contém falas isoladas de um locutor, não diálogos multi-falante.
+- Aderente ao tema de reposição de estoque, com licença MIT conferida, fontes verificadas e experimento claro com métrica MAPE e limite de reprovação.
+- Solução local em Python com Random Forest e planilhas é viável para uma pessoa em computador comum no Brasil.
+- Evidência de quem paga ficou parcial: preço de alternativas pagas não foi apurado e a citação da TOTVS é genérica.
+- Há desalinhamento entre pedidos semanais no problema e previsão mensal no experimento, além de dependências técnicas não detalhadas.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
