@@ -18,6 +18,15 @@
   "rodada": "012"
  },
  {
+  "ideia": "zackees/transcribe-anything",
+  "nota": 9.0,
+  "licenca": "MIT",
+  "quem_paga": "Advogados brasileiros que transcrevem audiências e depoimentos para petições",
+  "semanas": "3",
+  "risco": "Em computador comum sem GPU a transcrição pode ser lenta, e a instalação exige backends isolados com dependências próprias.",
+  "rodada": "021"
+ },
+ {
   "ideia": "vinta/hal-9000",
   "nota": 8.0,
   "licenca": "MIT",
@@ -168,15 +177,6 @@
   "quem_paga": "Desenvolvedores e startups (Android de entrada)",
   "semanas": "não informado",
   "risco": "estabilidade de agentes em dispositivos variados",
-  "rodada": "010"
- },
- {
-  "ideia": "s-actom/arcanexcrm",
-  "nota": 7.0,
-  "licenca": "MIT",
-  "quem_paga": "Profissionais de vendas WhatsApp (self-hosted)",
-  "semanas": "não informado",
-  "risco": "precisão de IA em pipelines sem supervisão",
   "rodada": "010"
  }
 ]

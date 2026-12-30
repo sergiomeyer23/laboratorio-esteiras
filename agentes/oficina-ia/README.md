@@ -18,7 +18,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 21:35:08, pausada pelo juiz (aguardando nova diretriz).
+Situação: ativa. Última execução: 2026-12-29 23:40:37, rodada fechada (O015 Mercavel).
 
 ## Régua aplicada pelo juiz
 
@@ -30,7 +30,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 14 entrega(s)
+- [rodadas/](rodadas/): 15 entrega(s)
 - [vistas.md](vistas.md): funcionalidades já propostas
 - [resumos/](resumos/): histórico de resumos
 

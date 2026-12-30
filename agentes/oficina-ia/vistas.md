@@ -13,3 +13,4 @@
 - O012 | Validador Fiscal NF-e/NFS-e | Script Python que valida XML de NF-e/NFS-e pelo endpoint https://validar.iti.gov.br, parseando JSON para listar todos os códigos de rejeição em lote, permitindo | DESCARTAR
 - O013 | Ditado Técnico | Algoritmo de sugestão de correção automática usando modelo de linguagem treinado com histórico de ditados anteriores para reduzir erros de digitação em 40% em t | PENDENTE
 - O014 | Reposição de Estoque | Utilizar biblioteca Python open-source lxml para validação de schema XSD oficial da SEFAZ, permitindo checagem de estrutura antes do envio, com licença MIT (liv | sem decisão explícita
+- O015 | Mercavel | Rastreamento agendado de preços de itens recorrentes por fornecedor, com alerta de variação percentual em relação ao histórico, para pequenos mercadinhos. | PENDENTE

@@ -16,7 +16,7 @@ Levantar dores pagas e concretas de pequenos negócios brasileiros: tarefas manu
 
 2 vezes por dia (08h17 e 16h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 21:35:45, sem novidade (pequena construtora obra).
+Situação: ativa. Última execução: 2026-12-29 23:42:48, entrega gravada (escritório de contabilidade).
 
 ## Régua aplicada pelo juiz
 
@@ -28,7 +28,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 1 entrega(s)
+- [rodadas/](rodadas/): 2 entrega(s)
 - [descartes/](descartes/): testes iniciais descartados, fora do histórico válido
 
 ## Últimos vereditos do juiz

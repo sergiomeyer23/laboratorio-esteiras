@@ -72,3 +72,4 @@
 - The Cost of Forgetting: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
 - When Context Changes the Reading: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
 - Back to the Future: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
+- zackees/transcribe-anything | 9 | Advogados brasileiros que transcrevem audiências e depoimentos para petições | 3 | Em computador comum sem GPU a transcrição pode ser lenta, e a instalação exige backends isolados com dependências próprias. | rodada 021

@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 21:35:15 (Brasília)
+Injetado em: 2026-12-29 23:41:14 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-29 19:13:44 (Brasília), após julgar a entrega 015: AJUSTAR (nota 5/10)
+Atualizado em: 2026-12-29 21:39:35 (Brasília), após julgar a entrega 018: AJUSTAR (nota 5/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Analisar modelos pequenos ou provedores gratuitos com licença conferida, citando URLs abertas no corpo e identificando perfil pagante no Brasil.
+Investigar modelos pequenos em português e provedores gratuitos abrindo e citando no corpo as URLs de repositório, licença e tabela de limites gratuitos, com evidência de cliente pagante no Brasil.
 
 ## O que evitar
 
-Usar referências soltas como [1] sem URL no texto, omitir licença real do modelo ou focar apenas em pesquisa acadêmica sem cliente pagante.
+Citar Hugging Face, GitHub, arXiv, outros projetos ou provedores gratuitos sem abrir as páginas na rodada, omitir URLs no texto e adiar o mapeamento comercial.
 
 ## Pergunta a responder
 
-Qual modelo pequeno ou provedor gratuito com licença aberta verificada resolve uma demanda comercial real no Brasil com evidência de quem paga?
+Qual modelo pequeno com licença conferida no repositório e qual provedor gratuito atendem uma demanda real de PMEs brasileiras hoje, e qual custo ou ferramenta paga eles substituem?
 
 ## Motivos do último veredito
 
-- Nenhuma URL das páginas abertas foi citada no corpo do texto; a referência [1] não identifica qual paper sustenta os dados.
-- Não há indicação de quem pagaria nem sinal de gasto ou alternativa paga, limitando o texto ao público de pesquisadores.
-- Licenças do estudo PACA, do Gemma 2 2B e do citado SLMesh não foram conferidas nem declaradas.
-- Aplicabilidade ao Brasil e a uma pessoa sozinha ficou superficial, focada em benchmark em inglês e sem caso prático local.
+- Ausência total de evidência de quem paga: não identifica cliente, caso de uso comercial nem alternativa paga.
+- Nenhuma URL citada no corpo e apenas uma página sem data aberta; menciona GitHub, arXiv, Hugging Face e SLMesh sem abri-los.
+- Licença Apache 2.0 atribuída a metadados do Hugging Face não abertos na rodada e provedor gratuito afirmado sem fonte verificada.
+- Análise para o Brasil superficial e contraditória ao apontar barreiras de idioma em um modelo treinado em português.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

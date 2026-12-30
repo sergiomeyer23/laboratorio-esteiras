@@ -1,24 +1,49 @@
-# Observatório · rodada 018
+# Observatório · rodada 019
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2026-12-29 21:35:29 (Brasília)
-Fontes novas fora do refoco ou do critério, descartadas na triagem: 0
+Tema do refoco: agentes e multiagentes
+Gerado em: 2026-12-29 23:41:34 (Brasília)
 
-Sinais → Série → Ponte → Contraprova → Direção
+## Sinal
+- Acurácia de decisão do credibility gate do CAUSA: 94,3% de decisões corretas com taxa de falso-prosseguir de 1,0%, elevando a acurácia geral de 52,5% para 90,5% em 628 datasets rotulados
+- Fonte: https://arxiv.org/abs/2612.45560 — trecho conferido pelo código: "the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate"
 
-Sinais: Avanço contínuo de arquiteturas leves para português; TeenyTinyLlama v1 e v2 treinados com recursos comprometidos há 2 anos mostram queda gradual de perda em séries de 300M e 1B parâmetros, segundo evolução publicada no GitHub e arXiv, sem correlação com anúncios recentes.
+## Consistência
+Consistente: perturbações de hiperparâmetros alteram no máximo 6% das decisões e as decisões são idênticas em três backbones de LLM diferentes
 
-Série: A tendência é consistente de redução de tamanho e aumento de eficiência, impulsionada por permissiva licença Apache 2.0 que viabiliza uso comercial e acadêmico sem restrições de custo, conforme metadados do Hugging Face.
+## Ponte para o Brasil
+Adoção no Brasil depende de dados rotulados em português e infraestrutura local de pesquisa; o sinal é acadêmico e não há código público do CAUSA para validar.
 
-Ponte: Condições de adoção no Brasil dependem de suporte a idioma e custos zero; modelo pequeno com 1B parâmetros roda em GPUs de entrada e integrações via API gratuita, mas barreiras de idioma e falta de infraestrutura local limitam escala sem parcerias de provedores regionais.
+## Quem paga
+- Quem paga: analistas de dados em consultorias brasileiras de avaliação de impacto e políticas públicas
+- Por que pagaria (hipótese): precisam decidir com segurança se os dados permitem estimar impacto causal antes de entregar relatório ao cliente
+- Alternativa paga: ChatGPT Plus ou Claude Pro usados como assistente de análise
+- Preço publicado: ChatGPT Plus: R$ 99,90 por mês
+- Fonte: https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia — trecho conferido pelo código: "ChatGPT Plus: R$ 99,90 por mês, segundo a ."
 
-Contraprova: No mercado brasileiro, equivalentes gratuitos com licença aberta são raros; projetos como SLMesh e PACA citam ausência de evidência de uso em produção, e o TeenyTinyLlama permanece como referência única com código público e demo ativa.
+## Peça aberta para teste local
+- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-24, 7207 estrelas
 
-Direção: APTO para teste local; pergunta verificável: o modelo de 1B parâmetros consegue manter coerência em tarefas de classificação de sentimento em português usando apenas CPU consumer sem ajuste fino?
+## Contraprova
+Não há evidência de uso de credibility gate em análises causais no Brasil; pesquisadores locais costumam usar pacotes estatísticos tradicionais em R ou Python.
 
-Feito: Identificação de modelo pequeno com licença Apache 2.0 e perfil de provedor gratuito confirmado.
-Pendente: Validação de desempenho em hardware brasileiro e mapeamento de casos de uso comercial real.
-Próxima tarefa: Testar inferência local do TeenyTinyLlama 1B em ambiente de CPU e medir latência em português do Brasil.
+## Direção
+DESCARTADO para teste local
+
+- Pergunta verificável: É possível replicar o credibility gate do CAUSA com dados de programas sociais municipais brasileiros em hardware local sem API paga?
+- Próximo passo verificável: Rodar o demo local do open-multi-agent sem chave de API e verificar se o runtime conclui offline; critério de conclusão: demo finaliza sem erro em máquina local.
+
+Feito: rodada 019 de Observatório
+Pendente: executar o próximo passo.
+Próxima tarefa: Rodar o demo local do open-multi-agent sem chave de API e verificar se o runtime conclui offline; critério de conclusão: demo finaliza sem erro em máquina local.
 
 ## Páginas abertas nesta rodada
-- https://nkluge-correa.github.io/TeenyTinyLlama (Página web, sem data)
+- https://arxiv.org/abs/2612.45560 (arXiv, 2026-12-28)
+- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
+- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
+- https://arxiv.org/abs/2612.41467 (arXiv, 2026-12-24)
+- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
+- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
+- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2026-12-24)
+- https://github.com/LazyAGI/LazyLLM (GitHub, 2026-12-21)
