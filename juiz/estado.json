@@ -4,6 +4,40 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
+   "julgamentos": 10,
+   "aprovadas": 2,
+   "ajustes": 7,
+   "reprovadas": 1,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "024",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-30 18:59:23",
+    "motivo": "Contradição interna: Viabilidade informa licença MIT conferida na API do GitHub, mas Decisão afirma que a licença não foi informada."
+   }
+  },
+  "oficina": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 8,
+   "aprovadas": 3,
+   "ajustes": 1,
+   "reprovadas": 4,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "O018",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-30 18:59:49",
+    "motivo": "Funcionalidade concreta para Ditado Técnico, com licença MIT conferida, execução local viável para uma pessoa e experimento com métrica, meta e limite claros."
+   }
+  },
+  "garimpo": {
+   "reprovacoes_seguidas": 0,
+   "pausada": false,
+   "pausa_hash": null,
    "julgamentos": 9,
    "aprovadas": 2,
    "ajustes": 6,
@@ -13,93 +47,59 @@
     "entrega": "023",
     "veredito": "AJUSTAR",
     "nota": 6,
-    "quando": "2026-12-30 15:59:04",
-    "motivo": "Preço citado do AgilDoc GED não consta na fonte aberta, comprometendo a evidência de quem paga e exigindo correção prévia."
-   }
-  },
-  "oficina": {
-   "reprovacoes_seguidas": 0,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 7,
-   "aprovadas": 2,
-   "ajustes": 1,
-   "reprovadas": 4,
-   "nao_julgadas": 0,
-   "ultimo": {
-    "entrega": "O017",
-    "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2026-12-30 15:59:30",
-    "motivo": "Funcionalidade inédita para produto existente, com execução local offline e experimento claro contendo métrica, meta e limite de reprovação."
-   }
-  },
-  "garimpo": {
-   "reprovacoes_seguidas": 0,
-   "pausada": false,
-   "pausa_hash": null,
-   "julgamentos": 8,
-   "aprovadas": 2,
-   "ajustes": 5,
-   "reprovadas": 1,
-   "nao_julgadas": 0,
-   "ultimo": {
-    "entrega": "022",
-    "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2026-12-30 16:01:14",
-    "motivo": "Repositório aderente ao refoco de multiagentes, com licença MIT conferida na API do GitHub e duas fontes abertas verificadas na rodada."
+    "quando": "2026-12-30 19:01:46",
+    "motivo": "Repete quase integralmente o caso de uso, nicho jurídico, argumento de LGPD e concorrente MonoChat da rodada 020 sem diferenciar do achado anterior."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 8,
+   "julgamentos": 9,
    "aprovadas": 1,
-   "ajustes": 5,
+   "ajustes": 6,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "021",
+    "entrega": "022",
     "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-30 16:00:44",
-    "motivo": "Sinal tem incoerência numérica ao afirmar ganho de 15,4 pontos percentuais de 6,8% para 63,6% (diferença real de 56,8 pp)."
+    "nota": 7,
+    "quando": "2026-12-30 19:01:18",
+    "motivo": "Dentro do refoco de agentes, com todas as 3 fontes abertas na rodada, peça MIT conferida e próximo passo local verificável."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 9,
-   "aprovadas": 4,
+   "julgamentos": 10,
+   "aprovadas": 5,
    "ajustes": 3,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "022",
+    "entrega": "023",
     "veredito": "APROVADO",
-    "nota": 7,
-    "quando": "2026-12-30 16:00:15",
-    "motivo": "Artigo recente em agentes e multiagentes, com fonte arXiv aberta e verificada na rodada e resultados numéricos claros sobre o gate causal."
+    "nota": 8,
+    "quando": "2026-12-30 19:00:48",
+    "motivo": "Artigo inédito de RAG identificado com clareza, com fonte aberta verificada na rodada e resultados numéricos conferidos contra duas referências."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 7,
-   "aprovadas": 2,
+   "julgamentos": 8,
+   "aprovadas": 3,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L023-O017",
+    "entrega": "L024-O018",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-30 15:59:53",
-    "motivo": "Aplicou a régua de 0 a 5 com critérios idênticos aos dois lados, justificou ponto a ponto e somou placar coerente (3 x 4)."
+    "quando": "2026-12-30 19:00:15",
+    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, com justificativa ponto a ponto e resultado EMPATE (4×4) coerente com as notas."
    }
   },
   "dores": {
@@ -130,7 +130,8 @@
    "020",
    "021",
    "022",
-   "023"
+   "023",
+   "024"
   ],
   "oficina": [
    "O011",
@@ -139,7 +140,8 @@
    "O014",
    "O015",
    "O016",
-   "O017"
+   "O017",
+   "O018"
   ],
   "garimpo": [
    "013",
@@ -149,7 +151,8 @@
    "019",
    "020",
    "021",
-   "022"
+   "022",
+   "023"
   ],
   "observatorio": [
    "012",
@@ -159,7 +162,8 @@
    "018",
    "019",
    "020",
-   "021"
+   "021",
+   "022"
   ],
   "universidade": [
    "013",
@@ -170,7 +174,8 @@
    "018",
    "020",
    "021",
-   "022"
+   "022",
+   "023"
   ],
   "arbitro": [
    "L013-O011",
@@ -179,7 +184,8 @@
    "L018-O014",
    "L021-O015",
    "L022-O016",
-   "L023-O017"
+   "L023-O017",
+   "L024-O018"
   ],
   "dores": [
    "009",

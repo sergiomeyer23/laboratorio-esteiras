@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-30 15:59:04 (Brasília), após julgar a entrega 023: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-30 18:59:23 (Brasília), após julgar a entrega 024: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar projeto aberto com licença permissiva para classificação de documentos em português voltado a PMEs brasileiras (ex.: contabilidades, clínicas, imobiliárias), com uso simples em computador comum.
+Avaliar peças open-source com licença permissiva consistente em todas as seções, implantação leve em PC comum (sem exigir MongoDB ou TI dedicada) e aderência real ao canal usado pelo pequeno negócio brasileiro, testando recuperação real em vez de modo mock.
 
 ## O que evitar
 
-Citar preços que não constam nas páginas abertas, mirar vendas B2G para prefeituras ou depender de Docker sem suporte técnico para o cliente final.
+Propor atendimento no WhatsApp apoiado em repositório web sem ponte de canal, citar faixas de preço sem fonte explícita ou contradizer a licença conferida na seção de decisão.
 
 ## Pergunta a responder
 
-Qual repositório aberto com licença conferida resolve classificação documental em português para PMEs brasileiras com alternativa paga e preço verificados na fonte?
+Qual repositório com licença permissiva conferida entrega chatbot com base de conhecimento local leve o suficiente para um pequeno negócio brasileiro operar sem TI e com teste real de acurácia sem modo mock?
 
 ## Motivos do último veredito
 
-- Preço citado do AgilDoc GED não consta na fonte aberta, comprometendo a evidência de quem paga e exigindo correção prévia.
-- Vender para prefeituras brasileiras e exigir Docker local sem TI cria barreira alta para uma pessoa sozinha com pouco capital.
-- A peça técnica faz análise de layout de PDF, não classificação documental em português, e a alternativa paga foca PMEs, não prefeituras.
-- Licença Apache-2.0 conferida, URLs abertas e experimento bem definido sustentam parte da entrega, mas faltam validação comercial e ajuste de cliente.
+- Contradição interna: Viabilidade informa licença MIT conferida na API do GitHub, mas Decisão afirma que a licença não foi informada.
+- Desalinhamento técnico: o problema foca atendimento no WhatsApp, mas vicharanashala/cp1 é FAQ/fórum web sem integração nativa ao WhatsApp.
+- Viabilidade frágil: exigir Node.js e MongoDB locais em clínica sem TI e validar só em modo mock offline não prova RAG local real.
+- Fontes incompletas na dor: Problema cita teto de R$ 1.399/mês sem fonte correspondente e usa o repositório técnico como evidência da dor.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

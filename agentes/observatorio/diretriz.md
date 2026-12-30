@@ -1,25 +1,24 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-30 16:00:44 (Brasília), após julgar a entrega 021: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-30 19:01:18 (Brasília), após julgar a entrega 022: AJUSTAR (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar sinais de modelos pequenos (até 7B) ou provedores gratuitos com caso de uso prático em português para PMEs ou autônomos brasileiros, trazendo preço real de alternativa paga.
+Alinhar sinal técnico, peça aberta e pagador no mesmo domínio brasileiro, comprovando gasto ou alternativa paga para o mesmo cliente do experimento.
 
 ## O que evitar
 
-Usar créditos promocionais gratuitos como preço publicado, misturar métricas inconsistentes do paper, indicar peça genérica desconexa do sinal ou propor próximo passo contraditório ao descarte.
+Usar preços genéricos de bots de WhatsApp para justificar casos de uso diferentes e assumir que um runtime reproduz o algoritmo do paper sem conferir.
 
 ## Pergunta a responder
 
-Qual modelo pequeno (até 7B) ou provedor gratuito reduz de forma mensurável o custo de uma tarefa recorrente em português que PMEs brasileiras já pagam para resolver?
+Qual sinal aberto dos três temas do refoco tem peça licenciada compatível com o método do artigo e evidência de pagamento no mesmo nicho brasileiro?
 
 ## Motivos do último veredito
 
-- Sinal tem incoerência numérica ao afirmar ganho de 15,4 pontos percentuais de 6,8% para 63,6% (diferença real de 56,8 pp).
-- Evidência de quem paga falha ao usar crédito gratuito de US$ 300 do Google Cloud como preço, sem valor real de SAST ou API.
-- Ponte para o Brasil foca times de segurança em C/C++ de fintechs, distante do que uma pessoa sozinha consegue vender e operar.
-- Contraprova honesta e licença MIT conferida, mas o próximo passo (prospectar 10 empresas em 30 dias) contradiz a decisão de descartar.
+- Dentro do refoco de agentes, com todas as 3 fontes abertas na rodada, peça MIT conferida e próximo passo local verificável.
+- Desalinhamento em Quem paga: citou preço de agente de WhatsApp para PMEs, enquanto a ponte e o teste focam escritórios contábeis (SPED/eSocial).
+- Não ficou comprovado se o repositório open-multi-agent implementa o mecanismo de hipergrafo dependência-aware do artigo citado no sinal.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
