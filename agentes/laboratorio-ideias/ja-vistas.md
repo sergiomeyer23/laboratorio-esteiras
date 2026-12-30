@@ -73,3 +73,4 @@
 - When Context Changes the Reading: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
 - Back to the Future: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
 - zackees/transcribe-anything | 9 | Advogados brasileiros que transcrevem audiências e depoimentos para petições | 3 | Em computador comum sem GPU a transcrição pode ser lenta, e a instalação exige backends isolados com dependências próprias. | rodada 021
+- Yu-ChangCheng/manufacturing-forecasting-framework | 8 | Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais. | 4 | A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares. | rodada 022

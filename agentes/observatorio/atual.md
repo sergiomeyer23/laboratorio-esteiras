@@ -1,49 +1,50 @@
-# Observatório · rodada 019
+# Observatório · rodada 020
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-29 23:41:34 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-30 00:34:11 (Brasília)
 
 ## Sinal
-- Acurácia de decisão do credibility gate do CAUSA: 94,3% de decisões corretas com taxa de falso-prosseguir de 1,0%, elevando a acurácia geral de 52,5% para 90,5% em 628 datasets rotulados
-- Fonte: https://arxiv.org/abs/2612.45560 — trecho conferido pelo código: "the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate"
+- Redução de custo de inferência local: corte de 70% no tamanho do prompt e latência GPU 1.8x menor, preservando Exact Match em 46,0% e elevando Answer Token F1 de 25,0% para 34,0%.
+- Fonte: https://arxiv.org/abs/2612.39410 — trecho conferido pelo código: "E-LongRAG cuts prompt length by 70%, lowers end-to-end GPU latency by 1.8x"
 
 ## Consistência
-Consistente: perturbações de hiperparâmetros alteram no máximo 6% das decisões e as decisões são idênticas em três backbones de LLM diferentes
+Consistente nas 200 queries HotpotQA testadas, mas pontual por ser um benchmark acadêmico; a explicação mais provável é o filtrado pós-recuperação com threshold adaptativo e deduplicação, não a troca do modelo base.
 
 ## Ponte para o Brasil
-Adoção no Brasil depende de dados rotulados em português e infraestrutura local de pesquisa; o sinal é acadêmico e não há código público do CAUSA para validar.
+Escritórios de advocacia de contencioso cível em São Paulo já processam petições e acórdãos longos com RAG local; GPU modesta roda Qwen2.5-1.5B, mas o sinal foi medido em inglês (HotpotQA) e não em português jurídico.
 
 ## Quem paga
-- Quem paga: analistas de dados em consultorias brasileiras de avaliação de impacto e políticas públicas
-- Por que pagaria (hipótese): precisam decidir com segurança se os dados permitem estimar impacto causal antes de entregar relatório ao cliente
-- Alternativa paga: ChatGPT Plus ou Claude Pro usados como assistente de análise
-- Preço publicado: ChatGPT Plus: R$ 99,90 por mês
-- Fonte: https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia — trecho conferido pelo código: "ChatGPT Plus: R$ 99,90 por mês, segundo a ."
+- Quem paga: Pequenos times brasileiros que contratam chatbot de documentos na Ansora
+- Por que pagaria (hipótese): Pagam por um assistente que responde com base em documentos cadastrados, com citação obrigatória de fontes e conformidade com LGPD.
+- Alternativa paga: Ansora Pro
+- Preço publicado: R$ 349 /mês
+- Fonte: https://ansora.com.br — trecho conferido pelo código: "Pro Mais escolhido R$ 349 /mês Para pequenos times com mais volume de mensagens."
 
 ## Peça aberta para teste local
-- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-24, 7207 estrelas
+- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-29, 6343 estrelas
 
 ## Contraprova
-Não há evidência de uso de credibility gate em análises causais no Brasil; pesquisadores locais costumam usar pacotes estatísticos tradicionais em R ou Python.
+No Brasil já existem RAGs locais como AutoRAG (Apache-2.0) e Neo Chat (MIT), além de alternativa paga Ansora Pro a R$ 349/mês; não há evidência publicada de E-LongRAG em português ou em documentos jurídicos brasileiros.
 
 ## Direção
-DESCARTADO para teste local
+APTO para teste local
 
-- Pergunta verificável: É possível replicar o credibility gate do CAUSA com dados de programas sociais municipais brasileiros em hardware local sem API paga?
-- Próximo passo verificável: Rodar o demo local do open-multi-agent sem chave de API e verificar se o runtime conclui offline; critério de conclusão: demo finaliza sem erro em máquina local.
+- Pergunta verificável: Em 50 processos do TJSP, o pipeline E-LongRAG com Qwen2.5-1.5B reduz o comprimento do prompt em pelo menos 50% mantendo Answer Token F1 não inferior a 0,28 em perguntas multi-hop?
+- Próximo passo verificável: Reproduzir o pipeline em 50 documentos jurídicos em português, medindo tokens de prompt e F1 contra LongRAG baseline; concluído quando houver redução ≥50% e F1 ≥0,28.
 
-Feito: rodada 019 de Observatório
+Feito: rodada 020 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar o demo local do open-multi-agent sem chave de API e verificar se o runtime conclui offline; critério de conclusão: demo finaliza sem erro em máquina local.
+Próxima tarefa: Reproduzir o pipeline em 50 documentos jurídicos em português, medindo tokens de prompt e F1 contra LongRAG baseline; concluído quando houver redução ≥50% e F1 ≥0,28.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.45560 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
-- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
-- https://arxiv.org/abs/2612.41467 (arXiv, 2026-12-24)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
-- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2026-12-24)
-- https://github.com/LazyAGI/LazyLLM (GitHub, 2026-12-21)
+- https://arxiv.org/abs/2612.43880 (arXiv, 2026-12-27)
+- https://arxiv.org/abs/2612.42468 (arXiv, 2026-12-26)
+- https://arxiv.org/abs/2612.39410 (arXiv, 2026-12-23)
+- https://arxiv.org/abs/2612.39217 (arXiv, 2026-12-23)
+- https://ansora.com.br (Página web, sem data)
+- https://pt.fastbots.ai/knowledge-base-chatbot (Página web, sem data)
+- https://docsbot.ai/pt (Página web, sem data)
+- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2026-12-29)
+- https://github.com/u14app/neo-chat (GitHub, 2026-12-20)

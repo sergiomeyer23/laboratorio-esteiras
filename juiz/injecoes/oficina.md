@@ -1,41 +1,30 @@
-Injetado em: 2026-12-29 23:39:58 (Brasília)
+Injetado em: 2026-12-30 00:32:17 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-29 19:15:13 (Brasília), após julgar a entrega O014: REPROVAR (nota 1/10)
-Reprovações seguidas: 4
-
-
-## TROCA OBRIGATÓRIA DE TEMA OU ESTRATÉGIA
-
-Houve 4 REPROVAR seguidos. A próxima rodada deve mudar de tema ou de estratégia.
-Opções de troca: Validador Fiscal NF-e/NFS-e; Reposição de Estoque; Ditado Técnico.
-Estratégia: usar só fontes abertas na rodada, conferir licença e trazer evidência de quem paga.
+Atualizado em: 2026-12-29 23:45:50 (Brasília), após julgar a entrega O015: AJUSTAR (nota 6/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Definir UMA funcionalidade testável de fato pertencente ao produto alvo escolhido (ex.: Reposição de Estoque), abrir fontes reais de mercado brasileiro e repositório com licença conferida, e entregar experimento completo com métrica, meta e limite de reprovação.
+Alinhar quem paga e alternativa paga ao perfil B2B do Mercavel (pequenos comércios/mercadinhos) e validar fonte brasileira real de preços de atacadistas ou notas de compra.
 
 ## O que evitar
 
-Propor funcionalidade de NF-e sob o rótulo de Reposição de Estoque, citar URLs não abertas na rodada, coletar páginas irrelevantes (Walmart/Gmail) e duplicar texto raso entre Compras, Bancada e Direção.
+Misturar evidência de pagamento B2C em funcionalidade B2B, usar ferramentas sem suporte ao Brasil sem adaptador comprovado, ou propor experimentos puramente aritméticos.
 
 ## Pergunta a responder
 
-Qual funcionalidade inédita e executável por uma pessoa sozinha melhora Reposição de Estoque no Brasil, qual alternativa paga comprova disposição a pagar e qual experimento com métrica, meta e limite de reprovação decide se ela entra no produto?
+Qual alternativa paga B2B no Brasil comprova gasto de pequenos comércios com monitoramento de preços de fornecedores e qual fonte real permite testar a extração?
 
 ## Motivos do último veredito
 
-- Produto alvo é Reposição de Estoque, mas propõe validação XML de NF-e sem relação com o produto.
-- Falta experimento com métrica, meta e limite de reprovação explícitos, descumprindo regra obrigatória da Oficina.
-- Alega extrair XSD de nfe.fazenda.gov.br sem abrir a fonte; páginas abertas são de Walmart e Gmail.
-- Compras, Bancada e Direção repetem texto idêntico sem evidência de quem paga, licença conferida ou decisão final.
+- Desalinhamento B2B/B2C: funcionalidade mira donos de mercadinhos, mas quem paga e a alternativa paga (AíPerto Pro) são de consumidores finais.
+- A peça técnica grocery-cli não possui adaptadores para atacadistas ou supermercados brasileiros, deixando a aplicabilidade local sem comprovação.
+- O experimento sintético testa apenas cálculo aritmético de variação acima de 15%, sem validar coleta real ou pareamento de itens.
+- Fontes abertas, licença MIT conferida e decisão PENDENTE honesta com próximo passo verificável sustentam a base da entrega.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
-
-## Retomada
-
-Retomada registrada em 2026-12-29 23:39:02 (Brasília).
 === FIM DA DIRETRIZ DO JUIZ ===

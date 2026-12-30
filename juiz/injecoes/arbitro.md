@@ -1,41 +1,29 @@
-Injetado em: 2026-12-29 23:40:37 (Brasília)
+Injetado em: 2026-12-30 00:33:01 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Árbitro de IA
 
-Atualizado em: 2026-12-29 19:15:34 (Brasília), após julgar a entrega L018-O014: REPROVAR (nota 3/10)
-Reprovações seguidas: 3
-
-
-## TROCA OBRIGATÓRIA DE TEMA OU ESTRATÉGIA
-
-Houve 3 REPROVAR seguidos. A próxima rodada deve mudar de tema ou de estratégia.
-Opções de troca: reaplicar a régua de 0 a 5 ponto a ponto, citando a evidência de cada ponto.
-Estratégia: usar só fontes abertas na rodada, conferir licença e trazer evidência de quem paga.
+Atualizado em: 2026-12-29 23:46:18 (Brasília), após julgar a entrega L021-O015: AJUSTAR (nota 7/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Rejulgar o duelo abrindo e conferindo diretamente as URLs reais das entregas (SEFAZ/NF-e e repositório/documentação da peça técnica), atribuindo nota explícita de 0 a 5 em todos os cinco critérios e conferindo a soma.
+Aplicar exatamente o mesmo rigor nos cinco critérios aos dois lados do duelo, conferindo coerência antes de fechar o placar.
 
 ## O que evitar
 
-Marcar URL como '(aberta)' sem abri-la na rodada, listar páginas reabertas desconexas, omitir notas individuais em empates, errar a soma final ou declarar licença sem verificar na fonte.
+Conceder ponto em 'problema específico com fonte brasileira' quando a própria justificativa admite que a fonte citada é internacional.
 
 ## Pergunta a responder
 
-Com as fontes reais das duas entregas efetivamente abertas e a licença da peça técnica conferida, qual a pontuação correta (0 a 5 por critério) e a soma exata de cada lado?
+Em cada critério da régua de 0 a 5, a pontuação dada a Laboratório e Oficina permanece justa e idêntica ao comparar as justificativas lado a lado?
 
 ## Motivos do último veredito
 
-- Declara https://www.nfe.fazenda.gov.br/ como aberta no critério 1, contradizendo a verificação automática; as 6 páginas reabertas não são usadas no duelo.
-- Erro aritmético na régua do Árbitro: soma da Oficina listada como 0+0+5+5+5 resulta em 15, não em 20 como declarado.
-- Critérios 1 e 2 omitem notas individuais de 0 a 5, registrando apenas empate antes de contabilizá-los como zero na soma final.
-- Atribui licença MIT à biblioteca lxml sem fonte aberta na rodada que comprove a licença ou o experimento avaliado.
+- Critério de fonte brasileira aplicado com dois pesos: L021 levou 0 por fonte estrangeira, mas O015 levou 1 mesmo com fonte internacional.
+- Essa incoerência distorceu o placar para empate (4x4), violando a regra do Árbitro de usar a mesma régua nos dois lados.
+- Todas as quatro URLs citadas foram reabertas na rodada, com licenças MIT conferidas e análise coerente de comprador e alternativa paga.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
-
-## Retomada
-
-Retomada registrada em 2026-12-29 23:39:02 (Brasília).
 === FIM DA DIRETRIZ DO JUIZ ===

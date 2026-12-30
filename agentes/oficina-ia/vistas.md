@@ -14,3 +14,4 @@
 - O013 | Ditado Técnico | Algoritmo de sugestão de correção automática usando modelo de linguagem treinado com histórico de ditados anteriores para reduzir erros de digitação em 40% em t | PENDENTE
 - O014 | Reposição de Estoque | Utilizar biblioteca Python open-source lxml para validação de schema XSD oficial da SEFAZ, permitindo checagem de estrutura antes do envio, com licença MIT (liv | sem decisão explícita
 - O015 | Mercavel | Rastreamento agendado de preços de itens recorrentes por fornecedor, com alerta de variação percentual em relação ao histórico, para pequenos mercadinhos. | PENDENTE
+- O016 | Caixa Fácil MEI | Projeção de saldo de caixa para os próximos 90 dias com cenários what-if (atraso de recebimento de NF-e, aumento de despesa fixa) executada localmente no navega | RECOMENDAR TESTE

@@ -1,17 +1,17 @@
-Gerado em: 2026-12-29 23:39:58 (Brasília)
+Gerado em: 2026-12-30 00:32:16 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 022
+Vale a partir da rodada 023
 
-## Ideia da rodada 021: zackees/transcribe-anything (SEGUIR)
+## Ideia da rodada 022: Yu-ChangCheng/manufacturing-forecasting-framework (SEGUIR)
 
 Decisão: SEGUIR
 
-- Motivo: Nicho concreto de advogados brasileiros com dor documentada de sigilo profissional, preço público de concorrentes (R$0,075/min IA; R$8-12/min humano) e execução local viável com Whisper.
-- Próximo passo verificável: Rodar Whisper large-v3 em 3 arquivos PT-BR do Common Voice, medir WER contra referência; prosseguir apenas se WER <= 15%.
+- Motivo: Nichos de pequenas fábricas de embalagens descartáveis têm dor concreta de reposição e o experimento mede MAPE com meta realista usando histórico local.
+- Próximo passo verificável: Implementar app local em Python com Random Forest e replay cronológico nos 24 meses sintéticos de 3 SKUs, calcular MAPE do modelo e da regra do ano passado, concluindo quando o MAPE do modelo for <=15% e 20% menor que a regra.
 
 ## Reconferência na API do GitHub
-- Peça técnica: zackees/transcribe-anything (https://github.com/zackees/transcribe-anything)
+- Peça técnica: Yu-ChangCheng/manufacturing-forecasting-framework (https://github.com/Yu-ChangCheng/manufacturing-forecasting-framework)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-26, 1494 estrelas
+- Atividade: último envio em 2026-12-16, 78 estrelas

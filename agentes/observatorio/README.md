@@ -18,7 +18,7 @@ Acompanhar sinais e tendências nos três temas do refoco e avaliar se fazem sen
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 23:41:34, rodada gravada (019 agentes e multiagentes).
+Situação: ativa. Última execução: 2026-12-30 00:34:11, rodada gravada (020 RAG local barato).
 
 ## Régua aplicada pelo juiz
 
@@ -30,7 +30,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 12 entrega(s)
+- [rodadas/](rodadas/): 13 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 - [descartes/](descartes/): testes iniciais descartados, fora do histórico válido
 

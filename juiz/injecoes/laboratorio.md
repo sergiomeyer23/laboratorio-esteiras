@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 23:39:24 (Brasília)
+Injetado em: 2026-12-30 00:31:25 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-29 21:39:13 (Brasília), após julgar a entrega 020: REPROVAR (nota 3/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-29 23:45:30 (Brasília), após julgar a entrega 021: APROVADO (nota 8/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar repositórios de extração de NF-e, NFS-e e boletos com licença permissiva explícita (MIT, Apache-2.0 ou BSD) e avaliar viabilidade técnica real em PC comum.
+Avançar na fila de temas do Laboratório de Ideias com soluções que rodem em CPU comum sem GPU, tenham licença permissiva conferida e entreguem interface simples para o cliente final.
 
 ## O que evitar
 
-Selecionar repositórios sem licença declarada, papers sem código pronto e repetir o texto de Mercado na etapa de Viabilidade.
+Propor modelos pesados (como Whisper large-v3) ou entrega apenas em CLI para público não técnico, e desenhar experimentos com datasets inadequados à métrica escolhida.
 
 ## Pergunta a responder
 
-Qual repositório com licença MIT ou Apache-2.0 extrai dados de NF-e ou boletos em PC comum e resolve uma dor paga comprovada de PMEs ou contabilidades no Brasil?
+Qual projeto com licença permissiva conferida roda rápido em computador comum sem GPU, exige pouca configuração para pequenos negócios brasileiros e possui evidência direta de pagamento?
 
 ## Motivos do último veredito
 
-- Todas as peças GitHub e a melhor ideia da rodada têm licença não declarada, inviabilizando uso comercial.
-- Sem evidência de quem paga ou alternativas pagas; campos de mercado ficaram como não apurado.
-- Viabilidade copiou o texto de Mercado sem avaliar hardware comum, custo ou execução por uma pessoa só.
-- Entrega termina sem ideia aproveitável e com texto do Editor truncado no final.
+- Aderente ao tema de transcrição em português, com licença MIT conferida e todas as URLs citadas abertas na rodada.
+- Define cliente concreto (advogados brasileiros) e traz preços públicos em reais de alternativas pagas, embora a disposição a pagar por sigilo ainda seja hipótese.
+- Próximo passo usa Whisper large-v3, pesado demais para computador comum sem GPU, e propõe CLI pouco acessível para advogados não técnicos.
+- Experimento prevê testar diarização no Common Voice PT-BR, mas esse dataset contém falas isoladas de um locutor, não diálogos multi-falante.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

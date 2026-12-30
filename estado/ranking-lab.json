@@ -144,6 +144,15 @@
   "rodada": "019"
  },
  {
+  "ideia": "Yu-ChangCheng/manufacturing-forecasting-framework",
+  "nota": 8.0,
+  "licenca": "MIT",
+  "quem_paga": "Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais.",
+  "semanas": "4",
+  "risco": "A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares.",
+  "rodada": "022"
+ },
+ {
   "ideia": "openamer/openamer",
   "nota": 7.0,
   "licenca": "Apache-2.0",
@@ -169,14 +178,5 @@
   "semanas": "3",
   "risco": "complexidade de sincronização de políticas",
   "rodada": "009"
- },
- {
-  "ideia": "mstieblov/oxium",
-  "nota": 7.0,
-  "licenca": "Apache-2.0",
-  "quem_paga": "Desenvolvedores e startups (Android de entrada)",
-  "semanas": "não informado",
-  "risco": "estabilidade de agentes em dispositivos variados",
-  "rodada": "010"
  }
 ]

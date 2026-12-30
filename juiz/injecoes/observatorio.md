@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 23:41:14 (Brasília)
+Injetado em: 2026-12-30 00:33:43 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-29 21:39:35 (Brasília), após julgar a entrega 018: AJUSTAR (nota 5/10)
+Atualizado em: 2026-12-29 23:47:05 (Brasília), após julgar a entrega 019: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Investigar modelos pequenos em português e provedores gratuitos abrindo e citando no corpo as URLs de repositório, licença e tabela de limites gratuitos, com evidência de cliente pagante no Brasil.
+Priorizar sinais de agentes e multiagentes (ou outro tema do refoco) que já tenham repositório aberto, licença permissiva conferida e execução local reproduzível.
 
 ## O que evitar
 
-Citar Hugging Face, GitHub, arXiv, outros projetos ou provedores gratuitos sem abrir as páginas na rodada, omitir URLs no texto e adiar o mapeamento comercial.
+Evitar acoplar repositório genérico desconectado do sinal principal, contradizer o descarte no próximo passo ou usar ChatGPT Plus como única prova de pagamento.
 
 ## Pergunta a responder
 
-Qual modelo pequeno com licença conferida no repositório e qual provedor gratuito atendem uma demanda real de PMEs brasileiras hoje, e qual custo ou ferramenta paga eles substituem?
+Qual framework ou padrão de agentes e multiagentes com código aberto e licença permissiva já resolve uma dor paga concreta no Brasil rodando localmente?
 
 ## Motivos do último veredito
 
-- Ausência total de evidência de quem paga: não identifica cliente, caso de uso comercial nem alternativa paga.
-- Nenhuma URL citada no corpo e apenas uma página sem data aberta; menciona GitHub, arXiv, Hugging Face e SLMesh sem abri-los.
-- Licença Apache 2.0 atribuída a metadados do Hugging Face não abertos na rodada e provedor gratuito afirmado sem fonte verificada.
-- Análise para o Brasil superficial e contraditória ao apontar barreiras de idioma em um modelo treinado em português.
+- Todas as 3 fontes foram abertas e verificadas na rodada, mas o sinal principal (CAUSA) não tem código público para teste local.
+- Há desconexão e contradição: a entrega descarta o teste local, mas propõe testar o open-multi-agent, que não implementa o CAUSA.
+- A evidência de quem paga apoia-se em alternativa genérica (ChatGPT Plus), sem sinal concreto de gasto específico em agentes ou análise causal.
+- A aplicabilidade a uma pessoa só no Brasil fica limitada por ser achado acadêmico sem implementação aberta reproduzível em máquina comum.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

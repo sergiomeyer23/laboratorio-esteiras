@@ -1,30 +1,30 @@
-Injetado em: 2026-12-29 23:40:48 (Brasília)
+Injetado em: 2026-12-30 00:33:17 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-29 20:58:06 (Brasília), após julgar a entrega 018: REPROVAR (nota 0/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-29 23:46:38 (Brasília), após julgar a entrega 020: APROVADO (nota 9/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Selecionar um artigo científico aberto (ex.: arXiv) no tema modelos pequenos e provedores gratuitos com experimento, métrica numérica, baseline, análise de contaminação e tarefa prática no Brasil.
+Priorizar artigos nos três temas do refoco que explicitem controle anti-vazamento ou dados pós-corte e detalhar um corpus brasileiro concreto na aplicação.
 
 ## O que evitar
 
-Usar apenas páginas de pesos no Hugging Face sem avaliação experimental, confundir o tema do refoco na triagem ou entregar rodada vazia.
+Repetir artigos já avaliados, selecionar fontes sem baseline numérico ou propor aplicações vagas sem especificar o tipo de documento local.
 
 ## Pergunta a responder
 
-Qual artigo científico aberto recente sobre modelos pequenos ou provedores gratuitos demonstra resultado mensurável reproduzível frente a um baseline e traduz-se em tarefa prática viável no Brasil?
+Qual método aberto dos temas do refoco comprova ganho numérico com controle explícito de contaminação e aplicação direta em um corpus brasileiro específico?
 
 ## Motivos do último veredito
 
-- Entrega vazia: nenhum artigo científico foi selecionado ou analisado, apenas listadas páginas de pesos de modelos sem avaliação.
-- Inconsistência de tema: o cabeçalho indica modelos pequenos e provedores gratuitos, mas o texto cobra artigos de RAG local barato.
-- Ausência total de resultado mensurável, conjunto de teste, métrica, baseline e discussão sobre risco de contaminação.
-- Nenhuma tarefa prática concreta aplicável no Brasil foi proposta a partir de um método científico.
+- Artigo novo de fonte aberta na rodada, aderente ao tema RAG local barato com modelo unificado de 4B.
+- Traz resultados numéricos claros: 94,85% de recall@10 no MuSiQue, ablações de 54,0% vs 50,0% e redução de 26% no tempo.
+- Informa benchmark, métricas e baselines com clareza, além de declarar honestamente a ausência de detalhes sobre contaminação no resumo.
+- Aplicação no Brasil é viável em GPU local de 16 GB e traz teste verificável, embora o corpus público citado seja genérico.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

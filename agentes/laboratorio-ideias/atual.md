@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 021
-Atualizado em: 2026-12-29 23:39:58 (Brasília)
+Rodadas cobertas: até 022
+Atualizado em: 2026-12-30 00:32:16 (Brasília)
 
-## Última rodada (021): transcrição e ditado em português com modelos abertos
+## Última rodada (022): previsão de demanda e reposição de estoque com código aberto
 
-Proposta: Ferramenta de transcrição privada em português para advogados brasileiros, sem envio de áudio para nuvem.
+Proposta: Ferramenta local de previsão de demanda e reposição para pequenas fábricas de embalagens descartáveis no Brasil
 
 ### Problema
-- Problema: Advogados brasileiros precisam transcrever audiências e depoimentos para petições, mas serviços pagos enviam áudio para servidores externos, violando sigilo profissional.
-- Fonte: https://github.com/zackees/transcribe-anything — trecho conferido pelo código: "Input a local file or url and this service will transcribe it using Whisper AI."
+- Problema: Compradores de embalagens decidem pedidos semanais pela regra do ano passado, gerando excesso de estoque ou falta em picos sazonais
+- Fonte: https://github.com/Yu-ChangCheng/manufacturing-forecasting-framework — trecho conferido pelo código: "Open a spreadsheet, choose a product, and see the forecasts you could have made before orders arrived."
 
 ### Quem paga
-- Quem paga: Advogados brasileiros que transcrevem audiências e depoimentos para petições
-- Por que pagaria (hipótese): Precisam manter o áudio local para não violar o sigilo profissional ao enviar gravações para servidores externos, e economizam frente ao custo humano jurídico.
-- Alternativa paga: VozParaTexto (transcrição por IA) ou transcritores humanos jurídicos/forenses
-- Preço publicado: R$ 0,075 por minuto em planos (IA); R$ 8,00 a R$ 12,00 por minuto (humano jurídico/forense)
-- Fonte: https://www.vozparatexto.com.br/blog/quanto-custa-uma-transcricao-de-audio-em-2026-guia-completo-de-precos-e-modelos — trecho conferido pelo código: "com valores partindo de apenas R$ 0,075 por minuto em planos"
+- Quem paga: Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais.
+- Por que pagaria (hipótese): Para reduzir excesso de estoque e falta em picos sazonais, testando pedidos com histórico local e sem depender de ERP caro.
+- Alternativa paga: ERP ou sistema de gestão com previsão de demanda, como a TOTVS citada nas fontes como aliado na gestão de estoque.
+- Preço publicado: não apurado
+- Fonte: https://www.totvs.com/blog/gestao-logistica/previsao-de-demanda — trecho conferido pelo código: "A previsão de demanda é uma ferramenta essencial para o planejamento estratégico"
 
 ### Vantagem
-- Alternativa simples: Hoje advogados enviam áudio de audiências e depoimentos para serviços pagos de transcrição em nuvem ou contratam transcritores humanos, expondo o sigilo profissional.
-- Vantagem concreta: A transcrição roda localmente com Whisper, sem envio de áudio para servidores externos, e gera speaker.json que particiona a conversa por quem está falando.
-- Maior risco: Em computador comum sem GPU a transcrição pode ser lenta, e a instalação exige backends isolados com dependências próprias.
+- Alternativa simples: Hoje o comprador decide o pedido semanal pela regra do ano passado, sem comparar com um modelo nem testar cenários de estoque e frete.
+- Vantagem concreta: A ferramenta permite replay cronológico com o histórico próprio, comparando a regra do ano passado com Random Forest e testando pedidos com estoque e frete antes de comprar, como no exemplo em que o modelo previu 120 cartons contra 90 do ano passado.
+- Maior risco: A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares.
 
 ### Viabilidade
-- Peça técnica: zackees/transcribe-anything (https://github.com/zackees/transcribe-anything)
+- Peça técnica: Yu-ChangCheng/manufacturing-forecasting-framework (https://github.com/Yu-ChangCheng/manufacturing-forecasting-framework)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-26, 1494 estrelas
+- Atividade: último envio em 2026-12-16, 78 estrelas
 - Execução: local
-- Requisitos: Python; backends Whisper isolados por ambiente; GPU opcional (CUDA/Intel Arc/Mac-arm); CPU suportada; entrada arquivo local ou URL
-- Menor versão para uma pessoa: CLI local que transcreve arquivo de áudio com Whisper em ambiente isolado, gerando speaker.json com diarização por falante
-- Prazo (estimativa): 3 semana(s)
+- Requisitos: Python e Random Forest; app local com planilha; 'não documentado' além disso no conteúdo
+- Menor versão para uma pessoa: A menor versão roda um app local em Python que lê uma planilha de histórico de vendas e gera previsão mensal de demanda com Random Forest e baselines transparentes.
+- Prazo (estimativa): 4 semana(s)
 
 ### Experimento
-- Entrada: 10 arquivos de áudio públicos em português brasileiro (ex.: trechos do Common Voice PT-BR) com transcrições de referência e rótulos de falante, totalizando 30 minutos
-- Saída esperada: transcrição em texto com speaker.json particionando falas por falante, gerada localmente sem envio de áudio à nuvem
-- Métrica: WER (word error rate) em português e acurácia de diarização (falante correto por segmento)
-- Meta de sucesso: WER <= 15% e acurácia de diarização >= 85% em comparação com a transcrição de referência
-- Limite de reprovação: WER > 30% ou acurácia de diarização < 60% reprova a proposta
+- Entrada: Histórico sintético de 24 meses de demanda mensal para 3 SKUs de embalagens descartáveis (copos, pratos, bandejas), totalizando 72 registros, com sazonalidade e picos simulados
+- Saída esperada: Previsão do mês seguinte para cada SKU, comparando a regra 'mesmo mês do ano passado' com o Random Forest, mais erro absoluto de cada abordagem
+- Métrica: MAPE (erro percentual absoluto médio) da previsão mensal por SKU
+- Meta de sucesso: MAPE do modelo <= 15% e redução de pelo menos 20% em relação ao MAPE da regra do ano passado
+- Limite de reprovação: MAPE do modelo >= MAPE da regra do ano passado ou MAPE do modelo > 30%
 
 ### Decisão
 Decisão: SEGUIR
 
-- Motivo: Nicho concreto de advogados brasileiros com dor documentada de sigilo profissional, preço público de concorrentes (R$0,075/min IA; R$8-12/min humano) e execução local viável com Whisper.
-- Próximo passo verificável: Rodar Whisper large-v3 em 3 arquivos PT-BR do Common Voice, medir WER contra referência; prosseguir apenas se WER <= 15%.
+- Motivo: Nichos de pequenas fábricas de embalagens descartáveis têm dor concreta de reposição e o experimento mede MAPE com meta realista usando histórico local.
+- Próximo passo verificável: Implementar app local em Python com Random Forest e replay cronológico nos 24 meses sintéticos de 3 SKUs, calcular MAPE do modelo e da regra do ano passado, concluindo quando o MAPE do modelo for <=15% e 20% menor que a regra.
 
 ## Ranking
 
@@ -67,7 +67,7 @@ Licença conferida na API do GitHub antes da análise. Ideia sem licença declar
 | 14 | metadist/synaplan | 8 | Apache-2.0 | PME que quer canal próprio no WhatsApp sem taxa mensal | 5 | Orquestração de contexto consistente across WhatsApp e e-mail usando modelos locais; risco de vazamento de dados sensíveis | 017 |
 | 15 | habanada/BadgerPilot | 8 | MIT | empresa/ferramenta de dev | 8 | configuração complexa de pipelines | 018 |
 | 16 | clanker-mind | 8 | MIT | PMEs que buscam automações simples sem custos de API | 0 | risco médio de hardware insuficiente para ajustes finos extensivos | 019 |
-| 17 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
-| 18 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |
-| 19 | sentinel-rag | 7 | MIT | empresa (multinacional/grandes firmas) | 3 | complexidade de sincronização de políticas | 009 |
-| 20 | mstieblov/oxium | 7 | Apache-2.0 | Desenvolvedores e startups (Android de entrada) | não informado | estabilidade de agentes em dispositivos variados | 010 |
+| 17 | Yu-ChangCheng/manufacturing-forecasting-framework | 8 | MIT | Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais. | 4 | A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares. | 022 |
+| 18 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
+| 19 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |
+| 20 | sentinel-rag | 7 | MIT | empresa (multinacional/grandes firmas) | 3 | complexidade de sincronização de políticas | 009 |

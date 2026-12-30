@@ -1,19 +1,19 @@
 # Painel do Laboratório
 
-Atualizado em: 2026-12-29 23:47:43 (Brasília)
+Atualizado em: 2026-12-30 00:34:51 (Brasília)
 
 As esteiras rodam no GitHub Actions com o FreeAI (beam-contributor, com glyph-cluster de reserva). Ciclos diários às 08h17, 12h17, 16h17 e 20h17 (Brasília).
-Uso estimado do Actions em 2026-12: 19 de 1400 minutos reservados.
+Uso estimado do Actions em 2026-12: 23 de 1400 minutos reservados.
 
 | Esteira | Situação | Última execução | Resultado | Detalhe | Entregas | Último veredito | Nota | Na fila do juiz |
 |---|---|---|---|---|---|---|---|---|
-| [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-29 23:39:58 | rodada fechada | rodada 021, tema transcrição e ditado em português com modelos abertos | 21 | 021 APROVADO | 8/10 | 0 |
+| [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-30 00:32:17 | rodada fechada | rodada 022, tema previsão de demanda e reposição de estoque com código aberto | 22 | 021 APROVADO | 8/10 | 1 |
 | [Lab Dores BR](agentes/lab-dores-br/) | ativa | 2026-12-29 23:42:48 | entrega gravada | escritório de contabilidade | 2 | 011 APROVADO | 8/10 | 0 |
-| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-29 23:40:37 | rodada fechada | O015 Mercavel | 15 | O015 AJUSTAR | 6/10 | 0 |
-| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-29 23:40:48 | duelo julgado | L021-O015: EMPATE | 14 | L021-O015 AJUSTAR | 7/10 | 0 |
-| [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-29 23:41:14 | rodada gravada | 020 RAG local barato | 11 | 020 APROVADO | 9/10 | 0 |
-| [Observatório](agentes/observatorio/) | ativa | 2026-12-29 23:41:34 | rodada gravada | 019 agentes e multiagentes | 12 | 019 AJUSTAR | 6/10 | 0 |
-| [Garimpo](agentes/garimpo/) | ativa | 2026-12-29 23:42:12 | rodada gravada | 020 RAG local barato | 12 | 020 APROVADO | 9/10 | 0 |
+| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-30 00:33:01 | rodada fechada | O016 Caixa Fácil MEI | 16 | O015 AJUSTAR | 6/10 | 1 |
+| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-30 00:33:17 | duelo julgado | L022-O016: OFICINA | 15 | L021-O015 AJUSTAR | 7/10 | 1 |
+| [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-30 00:33:43 | rodada gravada | 021 modelos pequenos e provedores gratuitos | 12 | 020 APROVADO | 9/10 | 1 |
+| [Observatório](agentes/observatorio/) | ativa | 2026-12-30 00:34:11 | rodada gravada | 020 RAG local barato | 13 | 019 AJUSTAR | 6/10 | 1 |
+| [Garimpo](agentes/garimpo/) | ativa | 2026-12-30 00:34:50 | rodada gravada | 021 modelos pequenos e provedores gratuitos | 13 | 020 APROVADO | 9/10 | 1 |
 
 ## Motivo do último veredito
 

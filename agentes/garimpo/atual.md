@@ -1,57 +1,55 @@
-# Garimpo · rodada 020
+# Garimpo · rodada 021
 
-Tema do refoco: RAG local barato
-Gerado em: 2026-12-29 23:42:12 (Brasília)
+Tema do refoco: modelos pequenos e provedores gratuitos
+Gerado em: 2026-12-30 00:34:50 (Brasília)
 
-Descoberta: Servidor RAG local com busca híbrida BM25+veto e reranking cross-encoder, 13 ferramentas MCP e 33 tipos de arquivo, rodando em um processo Python com ChromaDB e FastEmbed embutidos, sem Docker nem API paga; serve de estudo para montar busca semântica offline sobre documentos técnicos e jurídicos.
+Descoberta: O repositório oferece modelos pequenos (2.6 a 15.5 MB) para detectar e mascarar PII em 54 idiomas, executando localmente no navegador ou dispositivo, útil para estudar privacidade em pipelines de LLM.
 
 ## Problema
-- Problema: Escritórios de advocacia de médio porte em São Paulo perdem horas localizando cláusulas e jurisprudência em milhares de PDFs de processos; soluções SaaS de base de conhecimento (Fineguide, MonoChat) enviam documentos para servidores externos, criando risco de LGPD e custo recorrente sem preço público claro.
-- Fonte: https://github.com/lyonzin/knowledge-rag — trecho conferido pelo código: "Everything runs in one Python process with embedded ChromaDB and FastEmbed ONNX models"
+- Problema: Empresas brasileiras que usam APIs de LLM para atender clientes precisam evitar enviar CPF, nomes e endereços a provedores externos para cumprir a LGPD, e mascarar esses dados localmente reduz esse risco.
+- Fonte: https://github.com/newmean-ai/pii — trecho conferido pelo código: "Mask PII before it reaches OpenAI, Anthropic or any LLM"
 
 ## Quem paga
-- Quem paga: Escritórios de advocacia de médio porte em São Paulo que precisam localizar cláusulas e jurisprudência em milhares de PDFs de processos
-- Por que pagaria (hipótese): Para evitar enviar documentos sensíveis a servidores externos (risco LGPD) e eliminar custo recorrente sem preço público claro
-- Alternativa paga: MonoChat, base de conhecimento de IA que armazena dados em VectorDB escolhido pelo usuário
-- Preço publicado: US$ 150 de crédito para o primeiro mês de Growth, sem cartão de crédito
-- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
+- Quem paga: fintechs brasileiras que atendem clientes por chat usando APIs de LLM externas
+- Por que pagaria (hipótese): para evitar enviar CPF, nomes e endereços a provedores externos e reduzir risco de conformidade com a LGPD
+- Alternativa paga: APIs de IA do Google Cloud, como Gemini
+- Preço publicado: US$ 300 em créditos para clientes novos
+- Fonte: https://cloud.google.com/ai/apis?hl=pt-BR — trecho conferido pelo código: "Clientes novos ganham US$ 300 em créditos para executar, testar e implantar cargas de trabalho."
 
 ## Vantagem
-- Alternativa simples: Hoje o escritório busca cláusulas e jurisprudência manualmente em pastas de PDFs com Ctrl+F ou por meio de SaaS de base de conhecimento que enviam documentos para servidores externos.
-- Vantagem concreta: Busca híbrida BM25 + vetorial com reranking cross-encoder roda em um único processo Python com ChromaDB e FastEmbed embutidos, sem Docker, banco externo nem API paga, mantendo os PDFs no próprio servidor do escritório para reduzir risco de LGPD e custo recorrente.
-- Maior risco: O modelo de embedding padrão informado é o BAAI/bge-small-en-v1.5, otimizado para inglês, então a qualidade da busca semântica em português jurídico ainda precisa ser validada antes da adoção.
+- Alternativa simples: Hoje empresas enviam o texto do cliente diretamente para APIs de LLM externas sem mascaramento, ou usam serviços pagos de nuvem para detectar PII.
+- Vantagem concreta: O repositório roda modelos de 2,6 a 15,5 MB localmente no navegador ou dispositivo e mascara nomes, e-mails, telefones, endereços e IDs antes do envio, mantendo o texto original no dispositivo.
+- Maior risco: O modelo pode não capturar bem PII específico do Brasil como CPF, já que a camada de padrões (e-mail, URL, cartão, telefone) vem desligada por padrão e não há evidência de treinamento em dados brasileiros.
 
 ## Viabilidade
-- Peça técnica: lyonzin/knowledge-rag (https://github.com/lyonzin/knowledge-rag)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-29, 320 estrelas
+- Peça técnica: newmean-ai/pii (https://github.com/newmean-ai/pii)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-16, 221 estrelas
 - Execução: local
-- Requisitos: Python 3.11+ e Node.js 16+; modelos FastEmbed de cerca de 150 MB baixados na primeira execução; sem Docker, servidor de banco ou chave de API
-- Menor versão para uma pessoa: Servidor MCP em um processo Python que indexa documentos e código com ChromaDB e FastEmbed embutidos e expõe 13 ferramentas de busca híbrida BM25 mais vetor com reranking cross-encoder
+- Requisitos: WebAssembly no navegador ou dispositivo; Python 3.9+, iOS 15+, Android 7.0+, Flutter ou Rust conforme plataforma; onnxruntime-web opcional, motor próprio de ~13 KB por padrão
+- Menor versão para uma pessoa: O modelo nano de 2.6 MB detecta e mascara PII localmente via motor WebAssembly embutido, sem enviar texto a serviço externo
 - Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 100 documentos jurídicos públicos (jurisprudência STJ/STF) mais 50 perguntas com resposta conhecida, indexados localmente em um processo Python
-- Saída esperada: lista top-5 de documentos retornados pela busca híbrida BM25+vetor com reranking para cada pergunta
-- Métrica: Recall@5 (percentual de perguntas cujo documento correto aparece nos 5 primeiros resultados)
-- Meta de sucesso: Recall@5 >= 80% com reranking ativado
-- Limite de reprovação: Recall@5 < 60% com reranking ativado
+- Entrada: 500 mensagens sintéticas em português com CPF, nome completo, e-mail e endereço brasileiro embutidos
+- Saída esperada: texto mascarado com placeholders, sem CPF, nome, e-mail nem endereço originais
+- Métrica: recall de campos PII sintéticos detectados antes do envio à API externa
+- Meta de sucesso: recall >= 90% dos campos sintéticos detectados
+- Limite de reprovação: recall < 75% dos campos sintéticos detectados
 
 ## Decisão
 Decisão: APTO
 
-- Motivo: O protótipo é de baixo custo e testável localmente; o único risco bloqueante é a qualidade do embedding em português jurídico, que a própria análise já prevê validar com Recall@5 >= 80% antes de adotar.
-- Próximo passo verificável: Baixar 100 jurisprudências públicas do STJ/STF em PDF, indexá-las localmente com o servidor MCP e rodar as 50 perguntas de teste, medindo Recall@5 com e sem reranking; concluir se Recall@5 >= 80% com reranking ativado.
+- Motivo: O experimento já define métrica e meta verificáveis para o risco principal, que é a detecção de PII brasileiro.
+- Próximo passo verificável: Gerar as 500 mensagens sintéticas em português com CPF, nome completo, e-mail e endereço e rodar a medição de recall do modelo local, concluindo quando o relatório de recall for obtido.
 
-Feito: rodada 020 de Garimpo
+Feito: rodada 021 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Baixar 100 jurisprudências públicas do STJ/STF em PDF, indexá-las localmente com o servidor MCP e rodar as 50 perguntas de teste, medindo Recall@5 com e sem reranking; concluir se Recall@5 >= 80% com reranking ativado.
+Próxima tarefa: Gerar as 500 mensagens sintéticas em português com CPF, nome completo, e-mail e endereço e rodar a medição de recall do modelo local, concluindo quando o relatório de recall for obtido.
 
 ## Páginas abertas nesta rodada
-- https://github.com/shinpr/mcp-local-rag (GitHub, 2026-12-25)
-- https://github.com/veyliss/ai-localbase (GitHub, 2026-11-29)
-- https://github.com/software-mansion-labs/react-native-rag (GitHub, 2026-11-19)
-- https://github.com/lyonzin/knowledge-rag (GitHub, 2026-12-29)
-- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
-- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
-- https://bodity.vercel.app/blog/como-treinar-chatbot-com-documentos (Página web, sem data)
+- https://github.com/jrz97619761/test-model-thing (GitHub, 2026-12-27)
+- https://github.com/NandhaKishorM/vegaml (GitHub, 2026-12-25)
+- https://github.com/FairyFali/SLMs-Survey (GitHub, 2026-12-24)
+- https://github.com/newmean-ai/pii (GitHub, 2026-12-16)
+- https://cloud.google.com/ai/apis?hl=pt-BR (Página web, sem data)
