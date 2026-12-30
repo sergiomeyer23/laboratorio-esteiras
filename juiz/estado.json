@@ -1,122 +1,122 @@
 {
  "esteiras": {
   "laboratorio": {
-   "reprovacoes_seguidas": 1,
+   "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 6,
-   "aprovadas": 0,
+   "julgamentos": 7,
+   "aprovadas": 1,
    "ajustes": 5,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "020",
-    "veredito": "REPROVAR",
-    "nota": 3,
-    "quando": "2026-12-29 21:39:13",
-    "motivo": "Todas as peças GitHub e a melhor ideia da rodada têm licença não declarada, inviabilizando uso comercial."
+    "entrega": "021",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-29 23:45:30",
+    "motivo": "Aderente ao tema de transcrição em português, com licença MIT conferida e todas as URLs citadas abertas na rodada."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 4,
+   "julgamentos": 5,
    "aprovadas": 0,
-   "ajustes": 0,
+   "ajustes": 1,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O014",
-    "veredito": "REPROVAR",
-    "nota": 1,
-    "quando": "2026-12-29 19:15:13",
-    "motivo": "Produto alvo é Reposição de Estoque, mas propõe validação XML de NF-e sem relação com o produto."
+    "entrega": "O015",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-29 23:45:50",
+    "motivo": "Desalinhamento B2B/B2C: funcionalidade mira donos de mercadinhos, mas quem paga e a alternativa paga (AíPerto Pro) são de consumidores finais."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 5,
-   "aprovadas": 0,
+   "julgamentos": 6,
+   "aprovadas": 1,
    "ajustes": 4,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "019",
-    "veredito": "AJUSTAR",
-    "nota": 5,
-    "quando": "2026-12-29 21:39:55",
-    "motivo": "Sem indicação de quem pagaria ou alternativa paga; pela régua, a entrega não passa de AJUSTAR."
+    "entrega": "020",
+    "veredito": "APROVADO",
+    "nota": 9,
+    "quando": "2026-12-29 23:47:22",
+    "motivo": "Repositório pouco visível (320 estrelas) totalmente aderente ao refoco de RAG local barato, com licença MIT conferida e execução offline em Python."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 5,
+   "julgamentos": 6,
    "aprovadas": 0,
-   "ajustes": 3,
+   "ajustes": 4,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "018",
+    "entrega": "019",
     "veredito": "AJUSTAR",
-    "nota": 5,
-    "quando": "2026-12-29 21:39:35",
-    "motivo": "Ausência total de evidência de quem paga: não identifica cliente, caso de uso comercial nem alternativa paga."
+    "nota": 6,
+    "quando": "2026-12-29 23:47:05",
+    "motivo": "Todas as 3 fontes foram abertas e verificadas na rodada, mas o sinal principal (CAUSA) não tem código público para teste local."
    }
   },
   "universidade": {
-   "reprovacoes_seguidas": 1,
+   "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 6,
-   "aprovadas": 1,
+   "julgamentos": 7,
+   "aprovadas": 2,
    "ajustes": 3,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "018",
-    "veredito": "REPROVAR",
-    "nota": 0,
-    "quando": "2026-12-29 20:58:06",
-    "motivo": "Entrega vazia: nenhum artigo científico foi selecionado ou analisado, apenas listadas páginas de pesos de modelos sem avaliação."
+    "entrega": "020",
+    "veredito": "APROVADO",
+    "nota": 9,
+    "quando": "2026-12-29 23:46:38",
+    "motivo": "Artigo novo de fonte aberta na rodada, aderente ao tema RAG local barato com modelo unificado de 4B."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 4,
+   "julgamentos": 5,
    "aprovadas": 0,
-   "ajustes": 1,
+   "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L018-O014",
-    "veredito": "REPROVAR",
-    "nota": 3,
-    "quando": "2026-12-29 19:15:34",
-    "motivo": "Declara https://www.nfe.fazenda.gov.br/ como aberta no critério 1, contradizendo a verificação automática; as 6 páginas reabertas não são usadas no duelo."
+    "entrega": "L021-O015",
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2026-12-29 23:46:18",
+    "motivo": "Critério de fonte brasileira aplicado com dois pesos: L021 levou 0 por fonte estrangeira, mas O015 levou 1 mesmo com fonte internacional."
    }
   },
   "dores": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 1,
-   "aprovadas": 0,
+   "julgamentos": 2,
+   "aprovadas": 1,
    "ajustes": 1,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "009",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-29 19:14:31",
-    "motivo": "O valor de R$ 120/mês citado para assinatura de planilha não aparece comprovado no trecho extraído da fonte."
+    "entrega": "011",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-29 23:47:41",
+    "motivo": "Dor concreta e repetitiva de pequenos escritórios contábeis brasileiros, com fontes reais abertas na rodada e sem repetição."
    }
   }
  },
@@ -127,27 +127,31 @@
    "017",
    "018",
    "019",
-   "020"
+   "020",
+   "021"
   ],
   "oficina": [
    "O011",
    "O012",
    "O013",
-   "O014"
+   "O014",
+   "O015"
   ],
   "garimpo": [
    "013",
    "014",
    "016",
    "017",
-   "019"
+   "019",
+   "020"
   ],
   "observatorio": [
    "012",
    "013",
    "014",
    "015",
-   "018"
+   "018",
+   "019"
   ],
   "universidade": [
    "013",
@@ -155,16 +159,19 @@
    "015",
    "016",
    "017",
-   "018"
+   "018",
+   "020"
   ],
   "arbitro": [
    "L013-O011",
    "L016-O012",
    "L017-O013",
-   "L018-O014"
+   "L018-O014",
+   "L021-O015"
   ],
   "dores": [
-   "009"
+   "009",
+   "011"
   ]
  }
 }

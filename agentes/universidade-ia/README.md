@@ -36,8 +36,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 23:46:18 | [020](../../juiz/vereditos/universidade-020-20261229T234618.md) | APROVADO | 9 | Artigo novo de fonte aberta na rodada, aderente ao tema RAG local barato com modelo unificado de 4B. |
 | 2026-12-29 20:57:53 | [018](../../juiz/vereditos/universidade-018-20261229T205753.md) | REPROVAR | 0 | Entrega vazia: nenhum artigo científico foi selecionado ou analisado, apenas listadas páginas de pesos de modelos sem avaliação. |
 | 2026-12-29 19:15:34 | [017](../../juiz/vereditos/universidade-017-20261229T191534.md) | AJUSTAR | 6 | Artigo sem título nem autores e desalinhado entre cabeçalho (RAG local barato) e corpo (agentes e multiagentes). |
 | 2026-12-29 19:12:57 | [016](../../juiz/vereditos/universidade-016-20261229T191257.md) | AJUSTAR | 6 | Artigo novo, no tema de multiagentes e de fonte aberta na rodada, mas falta nome do benchmark, tamanho da amostra e valores absolutos. |
 | 2026-12-29 09:30:52 | [015](../../juiz/vereditos/universidade-015-20261229T093052.md) | APROVADO | 9 | Artigo aberto verificado na rodada, aderente ao tema modelos pequenos e provedores gratuitos, sem repetir achados anteriores. |
-| 2026-12-29 09:05:14 | [014](../../juiz/vereditos/universidade-014-20261229T090514.md) | REPROVAR | 0 | A URL citada (arxiv.org/abs/2408.07493) não foi aberta na rodada; a única página aberta trata de embeddings de proteínas, fora do refoco. |

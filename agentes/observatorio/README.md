@@ -38,8 +38,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 23:46:38 | [019](../../juiz/vereditos/observatorio-019-20261229T234638.md) | AJUSTAR | 6 | Todas as 3 fontes foram abertas e verificadas na rodada, mas o sinal principal (CAUSA) não tem código público para teste local. |
 | 2026-12-29 21:39:13 | [018](../../juiz/vereditos/observatorio-018-20261229T213913.md) | AJUSTAR | 5 | Ausência total de evidência de quem paga: não identifica cliente, caso de uso comercial nem alternativa paga. |
 | 2026-12-29 19:13:26 | [015](../../juiz/vereditos/observatorio-015-20261229T191326.md) | AJUSTAR | 5 | Nenhuma URL das páginas abertas foi citada no corpo do texto; a referência [1] não identifica qual paper sustenta os dados. |
 | 2026-12-29 09:31:22 | [014](../../juiz/vereditos/observatorio-014-20261229T093122.md) | REPROVAR | 4 | Nenhuma URL foi citada no corpo do texto para vincular as métricas de latência e o router lexical às páginas abertas. |
 | 2026-12-29 09:20:23 | [013](../../juiz/vereditos/observatorio-013-20261229T092023.md) | AJUSTAR | 5 | Aderente ao refoco de agentes e multiagentes, com duas fontes do arXiv efetivamente abertas e verificadas na rodada. |
-| 2026-12-29 08:48:44 | [012](../../juiz/vereditos/observatorio-012-20261229T084844.md) | REPROVAR | 0 | Entrega vazia: Sinais, Série e Ponte trazem apenas 'Nada apurado', sem nenhum achado concreto. |

@@ -37,8 +37,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-29 23:47:05 | [020](../../juiz/vereditos/garimpo-020-20261229T234705.md) | APROVADO | 9 | Repositório pouco visível (320 estrelas) totalmente aderente ao refoco de RAG local barato, com licença MIT conferida e execução offline em Python. |
 | 2026-12-29 21:39:35 | [019](../../juiz/vereditos/garimpo-019-20261229T213935.md) | AJUSTAR | 5 | Sem indicação de quem pagaria ou alternativa paga; pela régua, a entrega não passa de AJUSTAR. |
 | 2026-12-29 19:15:59 | [017](../../juiz/vereditos/garimpo-017-20261229T191559.md) | AJUSTAR | 7 | Aderente ao refoco de RAG local barato, com repositório pouco visível, licença MIT conferida e URL verificada na rodada. |
 | 2026-12-29 19:13:44 | [016](../../juiz/vereditos/garimpo-016-20261229T191344.md) | AJUSTAR | 5 | Conferiu licença AGPL-3.0 e descartou corretamente ftooling/fcode usando fontes reais abertas na rodada. |
 | 2026-12-29 08:50:01 | [014](../../juiz/vereditos/garimpo-014-20261229T085001.md) | REPROVAR | 4 | Campos Feito, Pendente e Próxima tarefa vieram como 'não detalhado pelo modelo', sem próximo passo verificável. |
-| 2026-12-29 08:48:08 | [013](../../juiz/vereditos/garimpo-013-20261229T084808.md) | AJUSTAR | 5 | Sem achado aproveitável: ambos os repositórios foram descartados superficialmente e a próxima tarefa apenas aguarda a rodada seguinte. |

@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-29 21:39:55 (Brasília), após julgar a entrega 019: AJUSTAR (nota 5/10)
+Atualizado em: 2026-12-29 23:47:22 (Brasília), após julgar a entrega 020: APROVADO (nota 9/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositórios pouco visíveis de agentes e multiagentes com licença permissiva (MIT/Apache-2.0), exemplos funcionais em PC comum sem GPU e uso claro para pequenos negócios no Brasil.
+Garimpar repositórios pouco visíveis (<500 estrelas) em modelos pequenos/provedores gratuitos ou agentes/multiagentes, priorizando suporte real a português e licença permissiva conferida.
 
 ## O que evitar
 
-Descartar repositórios apenas por terem poucas estrelas, misturar critérios de RAG na triagem de agentes e omitir quem pagaria pela solução.
+Usar crédito promocional em dólar de SaaS genérico como única evidência de quem paga ou depender de modelos padrão restritos ao inglês.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível de agentes com licença permissiva roda em PC comum sem GPU e resolve uma dor pela qual pequenos negócios brasileiros já pagam?
+Qual repositório público pouco visível, com licença permissiva e uso offline/barato em PC comum, resolve em português uma dor já paga por PMEs brasileiras?
 
 ## Motivos do último veredito
 
-- Sem indicação de quem pagaria ou alternativa paga; pela régua, a entrega não passa de AJUSTAR.
-- Curadoria confunde temas ao descartar repo de agentes por falta de exemplo de RAG local no Brasil.
-- Análise superficial: não explica o que o SDK faz, nem avalia o repositório foliagelabs/orch aberto na rodada.
-- Faltou validar requisitos reais de execução em PC comum e definir próximo passo técnico verificável.
+- Repositório pouco visível (320 estrelas) totalmente aderente ao refoco de RAG local barato, com licença MIT conferida e execução offline em Python.
+- Todas as URLs citadas foram abertas na rodada e sustentam as capacidades técnicas e a alternativa paga mencionada.
+- Aplicação clara ao Brasil (LGPD e jurisprudência STJ/STF), executável por uma pessoa em PC comum e com experimento objetivo de Recall@5.
+- Sinal de pagamento ainda indireto: usa crédito promocional em dólar de ferramenta genérica (MonoChat), sem evidência de gasto específico de escritórios brasileiros.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
