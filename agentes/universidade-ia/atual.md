@@ -1,37 +1,37 @@
-# Universidade IA · rodada 021
+# Universidade IA · rodada 022
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2026-12-30 00:33:43 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2026-12-30 15:27:47 (Brasília)
 
 ## Triagem
-- Artigo: Harness engineering as a capacity substitute for small language models on commodity hardware (preprint arXiv, 2026-12-15)
-- Proposta: Propõe o KEEL, arquitetura de seis camadas (contexto semântico, compilação de intent tipada, grounding temporal determinístico, contratos de cobertura, controle orçado e verificação sem modelo) como substituto de capacidade para pequenos modelos de linguagem em CPUs commodity.
-- Fonte: https://arxiv.org/abs/2612.27703 — trecho conferido pelo código: "Moving from raw text-to-SQL to the full harness raises accuracy from 17--37% to 75--85% for models of 0.8--2B parameters"
+- Artigo: From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation (preprint arXiv, 2026-12-28)
+- Proposta: CAUSA é um sistema multiagente que transforma uma pergunta em linguagem natural em relatório causal com pontuação de credibilidade e se recusa a estimar quando os dados não suportam identificação.
+- Fonte: https://arxiv.org/abs/2612.45560 — trecho conferido pelo código: "the gate decides correctly 94.3% of the time with a 1.0% false-proceed rate"
 
 ## Método
-- Conjunto de teste: Ablation em um warehouse sintético, sem benchmark público nomeado.
-- Métrica: Acurácia (e comparação de latência).
-- Resultado: De text-to-SQL bruto 17–37% para harness completo 75–85% em modelos de 0,8–2B; ganho de 16–17 pontos em 3–4B; modelo harnessed de 1B mais preciso que 4B bruto a ~um quarto da latência; temporal grounding isolado leva questões de data relativa a 100%.
-- Referência: Text-to-SQL bruto sem harness.
-- Risco de contaminação: Não informado no resumo; risco provavelmente baixo por esquema sintético/proprietário não visto pelos modelos, mas protocolo de divisão não é declarado.
+- Conjunto de teste: não informado no resumo (628 labeled datasets, mas sem nome de benchmark)
+- Métrica: acurácia da decisão do gate (proceed/refuse)
+- Resultado: gate decide corretamente 94.3% das vezes com 1.0% de false-proceed rate; acurácia geral de 52.5% para 90.5%; CAUSA 97.2% vs oci-agent 76.6%; recupera as nove estimativas canônicas publicadas dentro dos intervalos de confiança
+- Referência: oci-agent
+- Risco de contaminação: não informado no resumo; risco provável moderado se os 628 datasets rotulados forem públicos e usados para calibração, mas o resumo não descreve split ou isolamento
 
 ## Aplicação
-- Tarefa no Brasil: assistente de análise de dados para pequena empresa brasileira com modelo pequeno local, sem GPU
-- Recurso: CPU de 4 cores, modelo de 1B-2B parâmetros quantizado em 4 bits e dados proprietários com schema próprio
-- Quando o ganho some: o ganho cai para 16-17 pontos quando o modelo já tem 3-4B parâmetros; contexto rico sozinho aumenta alucinação
-- Alternativa simples: usar regras determinísticas e consultas SQL parametrizadas sem modelo de linguagem
+- Tarefa no Brasil: Usar CAUSA para responder se uma intervenção local teve efeito causal, gerando relatório com score de credibilidade e recusando estimar quando a identificação não for suportada.
+- Recurso: Dados observacionais com variáveis de confusão/identificação, código determinístico para decisões estatísticas e um revisor independente; o artigo avalia a gate em 628 bases rotuladas.
+- Quando o ganho some: O ganho desaparece quando os dados não suportam as hipóteses de identificação ou a gate indica recusa; perturbações de hiperparâmetros mudam no máximo 6% das decisões.
+- Alternativa simples: Aplicar um checklist manual de suposições causais e estimar apenas desenhos simples, como diferença em diferenças, sem agente multiagente.
 
 ## Parecer
-APTO (confiança alta)
+APTO (confiança média)
 
-- Próximo passo verificável: implementar harness mínimo com grounding temporal e compilação de intenção, medir accuracy em dataset sintético local com 50 perguntas e registrar ganho em pontos percentuais
+- Próximo passo verificável: Selecionar uma base observacional local, rodar a gate de credibilidade e registrar se ela procede ou recusa; conclusão quando houver decisão reproduzível em ao menos uma base.
 
-Feito: rodada 021 de Universidade IA
+Feito: rodada 022 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: implementar harness mínimo com grounding temporal e compilação de intenção, medir accuracy em dataset sintético local com 50 perguntas e registrar ganho em pontos percentuais
+Próxima tarefa: Selecionar uma base observacional local, rodar a gate de credibilidade e registrar se ela procede ou recusa; conclusão quando houver decisão reproduzível em ao menos uma base.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.33432 (arXiv, 2026-12-20)
-- https://arxiv.org/abs/2612.32045 (arXiv, 2026-12-19)
-- https://arxiv.org/abs/2612.29724 (arXiv, 2026-12-17)
-- https://arxiv.org/abs/2612.27703 (arXiv, 2026-12-15)
+- https://arxiv.org/abs/2612.46302 (arXiv, 2026-12-29)
+- https://arxiv.org/abs/2612.45560 (arXiv, 2026-12-28)
+- https://arxiv.org/abs/2612.38990 (arXiv, 2026-12-23)
+- https://arxiv.org/abs/2612.37607 (arXiv, 2026-12-22)

@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 022
-Atualizado em: 2026-12-30 00:32:16 (Brasília)
+Rodadas cobertas: até 023
+Atualizado em: 2026-12-30 15:26:28 (Brasília)
 
-## Última rodada (022): previsão de demanda e reposição de estoque com código aberto
+## Última rodada (023): classificação de documentos em português com modelos abertos
 
-Proposta: Ferramenta local de previsão de demanda e reposição para pequenas fábricas de embalagens descartáveis no Brasil
+Proposta: Ferramenta local de análise de layout de PDF para classificar automaticamente páginas de processos administrativos em prefeituras brasileiras conforme o plano de classificação arquivística.
 
 ### Problema
-- Problema: Compradores de embalagens decidem pedidos semanais pela regra do ano passado, gerando excesso de estoque ou falta em picos sazonais
-- Fonte: https://github.com/Yu-ChangCheng/manufacturing-forecasting-framework — trecho conferido pelo código: "Open a spreadsheet, choose a product, and see the forecasts you could have made before orders arrived."
+- Problema: Servidores públicos de prefeituras brasileiras precisam classificar manualmente documentos digitalizados em PDF segundo o plano de classificação arquivística, exigência legal que consome tempo e gera erros de indexação.
+- Fonte: https://github.com/huridocs/pdf-document-layout-analysis — trecho conferido pelo código: "segmentation and classification of different parts of PDF pages"
 
 ### Quem paga
-- Quem paga: Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais.
-- Por que pagaria (hipótese): Para reduzir excesso de estoque e falta em picos sazonais, testando pedidos com histórico local e sem depender de ERP caro.
-- Alternativa paga: ERP ou sistema de gestão com previsão de demanda, como a TOTVS citada nas fontes como aliado na gestão de estoque.
-- Preço publicado: não apurado
-- Fonte: https://www.totvs.com/blog/gestao-logistica/previsao-de-demanda — trecho conferido pelo código: "A previsão de demanda é uma ferramenta essencial para o planejamento estratégico"
+- Quem paga: Prefeituras brasileiras que precisam cumprir exigência legal de classificação arquivística de documentos digitalizados
+- Por que pagaria (hipótese): A classificação adequada de registros é exigência legal em órgãos públicos e impacta eficiência, segurança da informação e atendimento à população
+- Alternativa paga: AgilDoc GED (serviço de gerenciamento eletrônico de documentos para pequenas empresas)
+- Preço publicado: R$ 2.800,00 (GED BASIC) ou R$ 5.400,00 (GED PLUS)
+- Fonte: https://agildoc.com.br/planos-de-gestao-documental/planos-de-ged-gerenciamento-eletronico-de-documentos — trecho conferido pelo código: "AGILDOC GED BASIC - GED + Armazenamento Digital de até 100.000 páginas"
 
 ### Vantagem
-- Alternativa simples: Hoje o comprador decide o pedido semanal pela regra do ano passado, sem comparar com um modelo nem testar cenários de estoque e frete.
-- Vantagem concreta: A ferramenta permite replay cronológico com o histórico próprio, comparando a regra do ano passado com Random Forest e testando pedidos com estoque e frete antes de comprar, como no exemplo em que o modelo previu 120 cartons contra 90 do ano passado.
-- Maior risco: A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares.
+- Alternativa simples: Hoje servidores públicos leem cada página digitalizada e atribuem manualmente o código do plano de classificação arquivística, o que consome tempo e gera erros de indexação.
+- Vantagem concreta: A ferramenta analisa localmente o layout das páginas (títulos, tabelas, texto) para sugerir a classe arquivística, reduzindo triagem manual sem depender de API paga, ao contrário do AgilDoc GED que é um serviço comercial.
+- Maior risco: A maior risco é a precisão em documentos digitalizados de baixa qualidade e a adoção por servidores sem suporte técnico para operar Docker localmente.
 
 ### Viabilidade
-- Peça técnica: Yu-ChangCheng/manufacturing-forecasting-framework (https://github.com/Yu-ChangCheng/manufacturing-forecasting-framework)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-16, 78 estrelas
+- Peça técnica: huridocs/pdf-document-layout-analysis (https://github.com/huridocs/pdf-document-layout-analysis)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-10-29, 1371 estrelas
 - Execução: local
-- Requisitos: Python e Random Forest; app local com planilha; 'não documentado' além disso no conteúdo
-- Menor versão para uma pessoa: A menor versão roda um app local em Python que lê uma planilha de histórico de vendas e gera previsão mensal de demanda com Random Forest e baselines transparentes.
+- Requisitos: Docker (com suporte a GPU opcional), Tesseract OCR (150+ idiomas), Ollama para tradução opcional; interface Gradio e API REST incluídas no container
+- Menor versão para uma pessoa: Implantar o container Docker, enviar PDFs via Gradio ou API REST para obter análise de layout, OCR e ordem de leitura, e aplicar regras do plano de classificação arquivística para rotular cada página
 - Prazo (estimativa): 4 semana(s)
 
 ### Experimento
-- Entrada: Histórico sintético de 24 meses de demanda mensal para 3 SKUs de embalagens descartáveis (copos, pratos, bandejas), totalizando 72 registros, com sazonalidade e picos simulados
-- Saída esperada: Previsão do mês seguinte para cada SKU, comparando a regra 'mesmo mês do ano passado' com o Random Forest, mais erro absoluto de cada abordagem
-- Métrica: MAPE (erro percentual absoluto médio) da previsão mensal por SKU
-- Meta de sucesso: MAPE do modelo <= 15% e redução de pelo menos 20% em relação ao MAPE da regra do ano passado
-- Limite de reprovação: MAPE do modelo >= MAPE da regra do ano passado ou MAPE do modelo > 30%
+- Entrada: 50 PDFs sintéticos (5 por classe) gerados com layouts variados de títulos, tabelas e texto representando 10 classes do plano de classificação arquivística, com gabarito anotado
+- Saída esperada: classe arquivística sugerida para cada página do PDF
+- Métrica: acurácia de classificação de página em relação ao gabarito anotado
+- Meta de sucesso: acurácia >= 80% das páginas classificadas corretamente
+- Limite de reprovação: acurácia < 60% das páginas classificadas corretamente
 
 ### Decisão
-Decisão: SEGUIR
+Decisão: CONSERTAR
 
-- Motivo: Nichos de pequenas fábricas de embalagens descartáveis têm dor concreta de reposição e o experimento mede MAPE com meta realista usando histórico local.
-- Próximo passo verificável: Implementar app local em Python com Random Forest e replay cronológico nos 24 meses sintéticos de 3 SKUs, calcular MAPE do modelo e da regra do ano passado, concluindo quando o MAPE do modelo for <=15% e 20% menor que a regra.
+- Motivo: O preço publicado do AgilDoc GED não consta nas fontes fornecidas, então o campo de preço deve ser corrigido para 'não apurado' antes de validar a viabilidade comercial.
+- Próximo passo verificável: Substituir o valor 'R$ 2.800,00 / R$ 5.400,00' por 'não apurado' na análise e verificar se existe fonte com preço publicado para a alternativa paga; se não houver, manter 'não apurado'.
 
 ## Ranking
 
@@ -68,6 +68,6 @@ Licença conferida na API do GitHub antes da análise. Ideia sem licença declar
 | 15 | habanada/BadgerPilot | 8 | MIT | empresa/ferramenta de dev | 8 | configuração complexa de pipelines | 018 |
 | 16 | clanker-mind | 8 | MIT | PMEs que buscam automações simples sem custos de API | 0 | risco médio de hardware insuficiente para ajustes finos extensivos | 019 |
 | 17 | Yu-ChangCheng/manufacturing-forecasting-framework | 8 | MIT | Pequenas fábricas de embalagens descartáveis no Brasil, por meio do comprador ou gestor de estoque que decide pedidos semanais. | 4 | A maior risco é de adoção e dados: a fábrica pode não ter histórico limpo em planilha e o modelo pode não superar a regra do ano passado em séries curtas ou muito irregulares. | 022 |
-| 18 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
-| 19 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |
-| 20 | sentinel-rag | 7 | MIT | empresa (multinacional/grandes firmas) | 3 | complexidade de sincronização de políticas | 009 |
+| 18 | huridocs/pdf-document-layout-analysis | 8 | Apache-2.0 | Prefeituras brasileiras que precisam cumprir exigência legal de classificação arquivística de documentos digitalizados | 4 | A maior risco é a precisão em documentos digitalizados de baixa qualidade e a adoção por servidores sem suporte técnico para operar Docker localmente. | 023 |
+| 19 | openamer/openamer | 7 | Apache-2.0 | Pequenos varejos (análise de vendas/estoque) | não apurado | performance de queries vetoriais em hardware de entrada sob carga | 002 |
+| 20 | patrick-john02/Document-Intelligence-MCP | 7 | MIT | Desenvolvedores de sistemas de PDV e empresas que digitalizam notas fiscais | 4 semanas | Precisão de OCR em documentos fiscais brasileiros | 007 |

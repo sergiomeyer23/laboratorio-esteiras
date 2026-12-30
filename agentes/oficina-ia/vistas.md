@@ -15,3 +15,4 @@
 - O014 | Reposição de Estoque | Utilizar biblioteca Python open-source lxml para validação de schema XSD oficial da SEFAZ, permitindo checagem de estrutura antes do envio, com licença MIT (liv | sem decisão explícita
 - O015 | Mercavel | Rastreamento agendado de preços de itens recorrentes por fornecedor, com alerta de variação percentual em relação ao histórico, para pequenos mercadinhos. | PENDENTE
 - O016 | Caixa Fácil MEI | Projeção de saldo de caixa para os próximos 90 dias com cenários what-if (atraso de recebimento de NF-e, aumento de despesa fixa) executada localmente no navega | RECOMENDAR TESTE
+- O017 | Validador Fiscal NF-e/NFS-e | Validação offline em lote de XML de NF-e/NFS-e contra regras de IBS/CBS da Reforma 2026 usando as tabelas offline do servidor MCP fiscal brasileiro, retornando  | PENDENTE

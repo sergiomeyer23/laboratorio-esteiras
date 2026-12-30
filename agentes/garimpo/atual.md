@@ -1,55 +1,56 @@
-# Garimpo · rodada 021
+# Garimpo · rodada 022
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2026-12-30 00:34:50 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2026-12-30 15:28:57 (Brasília)
 
-Descoberta: O repositório oferece modelos pequenos (2.6 a 15.5 MB) para detectar e mascarar PII em 54 idiomas, executando localmente no navegador ou dispositivo, útil para estudar privacidade em pipelines de LLM.
+Descoberta: Framework Rust para workflows stateful multi-agent com persistência de sessão, roteamento condicional e pausas human-in-the-loop; serve para estudar automação de intake e aprovação de sinistros de seguros com LLM rodando localmente.
 
 ## Problema
-- Problema: Empresas brasileiras que usam APIs de LLM para atender clientes precisam evitar enviar CPF, nomes e endereços a provedores externos para cumprir a LGPD, e mascarar esses dados localmente reduz esse risco.
-- Fonte: https://github.com/newmean-ai/pii — trecho conferido pelo código: "Mask PII before it reaches OpenAI, Anthropic or any LLM"
+- Problema: Seguradoras e corretoras brasileiras processam sinistros manualmente, com SLA de 30 dias exigido pela SUSEP, gerando backlog e custo operacional elevado.
+- Fonte: https://github.com/a-agmon/rs-graph-llm — trecho conferido pelo código: "Production-style HTTP service: LLM-driven claim intake, conditional routing, human-in-the-loop approval"
 
 ## Quem paga
-- Quem paga: fintechs brasileiras que atendem clientes por chat usando APIs de LLM externas
-- Por que pagaria (hipótese): para evitar enviar CPF, nomes e endereços a provedores externos e reduzir risco de conformidade com a LGPD
-- Alternativa paga: APIs de IA do Google Cloud, como Gemini
-- Preço publicado: US$ 300 em créditos para clientes novos
-- Fonte: https://cloud.google.com/ai/apis?hl=pt-BR — trecho conferido pelo código: "Clientes novos ganham US$ 300 em créditos para executar, testar e implantar cargas de trabalho."
+- Quem paga: Corretoras de seguros brasileiras com alto volume de sinistros
+- Por que pagaria (hipótese): para reduzir backlog e cumprir o SLA de 30 dias da SUSEP sem ampliar equipe
+- Alternativa paga: Tolky Starter ou Professional para atendimento automatizado
+- Preço publicado: Starter R$ 500/mês; Professional R$ 2.500/mês
+- Fonte: https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 — trecho conferido pelo código: "Starter R$ 500/mês 500/mês R$ 1,00 2 usuários, WhatsApp incluso"
 
 ## Vantagem
-- Alternativa simples: Hoje empresas enviam o texto do cliente diretamente para APIs de LLM externas sem mascaramento, ou usam serviços pagos de nuvem para detectar PII.
-- Vantagem concreta: O repositório roda modelos de 2,6 a 15,5 MB localmente no navegador ou dispositivo e mascara nomes, e-mails, telefones, endereços e IDs antes do envio, mantendo o texto original no dispositivo.
-- Maior risco: O modelo pode não capturar bem PII específico do Brasil como CPF, já que a camada de padrões (e-mail, URL, cartão, telefone) vem desligada por padrão e não há evidência de treinamento em dados brasileiros.
+- Alternativa simples: Hoje as corretoras processam sinistros manualmente, com backlog e risco de estourar o SLA de 30 dias exigido pela SUSEP, sem persistência de estado nem pausas para aprovação humana rastreáveis.
+- Vantagem concreta: O framework Rust roda localmente sem API paga, combinando intake com LLM, roteamento condicional e human-in-the-loop com persistência de sessão, permitindo medir redução de backlog e cumprimento do SLA de 30 dias em sinistros de alto volume.
+- Maior risco: Maior risco é a adoção de Rust em equipes acostumadas a Python e a dependência de integração com LLM local e manutenção de um projeto com 398 estrelas e licença MIT.
 
 ## Viabilidade
-- Peça técnica: newmean-ai/pii (https://github.com/newmean-ai/pii)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-16, 221 estrelas
-- Execução: local
-- Requisitos: WebAssembly no navegador ou dispositivo; Python 3.9+, iOS 15+, Android 7.0+, Flutter ou Rust conforme plataforma; onnxruntime-web opcional, motor próprio de ~13 KB por padrão
-- Menor versão para uma pessoa: O modelo nano de 2.6 MB detecta e mascara PII localmente via motor WebAssembly embutido, sem enviar texto a serviço externo
-- Prazo (estimativa): 2 semana(s)
+- Peça técnica: a-agmon/rs-graph-llm (https://github.com/a-agmon/rs-graph-llm)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-10-21, 398 estrelas
+- Execução: misto
+- Requisitos: Rust toolchain e crates do repositório; feature opcional rig para integração LLM; serviço HTTP de sinistros e persistência de sessão em banco conforme esquema citado; provedor LLM externo não especificado no conteúdo
+- Menor versão para uma pessoa: A menor versão roda o framework Rust localmente com exemplos progressivos e orquestração de grafo, enquanto o intake com LLM usa a integração opcional rig e depende de um serviço/modelo externo
+- Prazo (estimativa): 4 semana(s)
 
 ## Experimento
-- Entrada: 500 mensagens sintéticas em português com CPF, nome completo, e-mail e endereço brasileiro embutidos
-- Saída esperada: texto mascarado com placeholders, sem CPF, nome, e-mail nem endereço originais
-- Métrica: recall de campos PII sintéticos detectados antes do envio à API externa
-- Meta de sucesso: recall >= 90% dos campos sintéticos detectados
-- Limite de reprovação: recall < 75% dos campos sintéticos detectados
+- Entrada: 500 sinistros sintéticos (apólice, descrição do evento, documentos anexos) gerados com faker e templates públicos de seguros, sem dados reais de clientes
+- Saída esperada: classificação do sinistro (aprovar/rejeitar/encaminhar) com roteamento condicional e registro de pausa human-in-the-loop quando aplicável
+- Métrica: percentual de sinistros processados dentro do SLA de 30 dias exigido pela SUSEP
+- Meta de sucesso: >= 80% dos 500 sinistros resolvidos em até 30 dias
+- Limite de reprovação: < 60% dos 500 sinistros resolvidos em até 30 dias reprova a proposta
 
 ## Decisão
 Decisão: APTO
 
-- Motivo: O experimento já define métrica e meta verificáveis para o risco principal, que é a detecção de PII brasileiro.
-- Próximo passo verificável: Gerar as 500 mensagens sintéticas em português com CPF, nome completo, e-mail e endereço e rodar a medição de recall do modelo local, concluindo quando o relatório de recall for obtido.
+- Motivo: Proposta ancora em nicho concreto (corretoras de seguros brasileiras com alto volume de sinistros), cita alternativa paga com preço publicado (Tolky Starter R$ 500/mês; Professional R$ 2.500/mês), define execução mista com requisitos explícitos e experimento mensurável com meta >= 80% dos 500 sinistros resolvidos em até 30 dias.
+- Próximo passo verificável: Implementar a menor versão do framework Rust localmente com os exemplos progressivos e orquestração de grafo, gerar os 500 sinistros sintéticos com faker e templates públicos de seguros, executar o intake com LLM via integração opcional rig e medir o percentual de sinistros resolvidos dentro do SLA de 30 dias; conclusão quando o relatório mostrar >= 80% dentro do prazo ou < 60% reprovando a proposta.
 
-Feito: rodada 021 de Garimpo
+Feito: rodada 022 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Gerar as 500 mensagens sintéticas em português com CPF, nome completo, e-mail e endereço e rodar a medição de recall do modelo local, concluindo quando o relatório de recall for obtido.
+Próxima tarefa: Implementar a menor versão do framework Rust localmente com os exemplos progressivos e orquestração de grafo, gerar os 500 sinistros sintéticos com faker e templates públicos de seguros, executar o intake com LLM via integração opcional rig e medir o percentual de sinistros resolvidos dentro do SLA de 30 dias; conclusão quando o relatório mostrar >= 80% dentro do prazo ou < 60% reprovando a proposta.
 
 ## Páginas abertas nesta rodada
-- https://github.com/jrz97619761/test-model-thing (GitHub, 2026-12-27)
-- https://github.com/NandhaKishorM/vegaml (GitHub, 2026-12-25)
-- https://github.com/FairyFali/SLMs-Survey (GitHub, 2026-12-24)
-- https://github.com/newmean-ai/pii (GitHub, 2026-12-16)
-- https://cloud.google.com/ai/apis?hl=pt-BR (Página web, sem data)
+- https://github.com/ZJU-LLMs/OpenStory (GitHub, 2026-08-19)
+- https://github.com/a-agmon/rs-graph-llm (GitHub, 2026-10-21)
+- https://github.com/autogluon/autogluon-assistant (GitHub, 2026-09-01)
+- https://github.com/nlpodyssey/openai-agents-go (GitHub, 2026-11-28)
+- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
+- https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 (Página web, sem data)

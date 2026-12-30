@@ -1,30 +1,30 @@
-Injetado em: 2026-12-30 00:34:11 (Brasília)
+Injetado em: 2026-12-30 15:28:13 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-29 23:47:22 (Brasília), após julgar a entrega 020: APROVADO (nota 9/10)
+Atualizado em: 2026-12-30 00:40:26 (Brasília), após julgar a entrega 021: APROVADO (nota 9/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositórios pouco visíveis (<500 estrelas) em modelos pequenos/provedores gratuitos ou agentes/multiagentes, priorizando suporte real a português e licença permissiva conferida.
+Buscar repositórios pouco visíveis nos temas do refoco comprovando alternativa paga equivalente com preço real publicado para o problema resolvido.
 
 ## O que evitar
 
-Usar crédito promocional em dólar de SaaS genérico como única evidência de quem paga ou depender de modelos padrão restritos ao inglês.
+Usar páginas genéricas de nuvem ou créditos promocionais gratuitos como substituto de preço publicado de concorrente direto.
 
 ## Pergunta a responder
 
-Qual repositório público pouco visível, com licença permissiva e uso offline/barato em PC comum, resolve em português uma dor já paga por PMEs brasileiras?
+Qual repositório pouco visível com licença permissiva substitui uma ferramenta paga de preço público claro e demanda concreta no Brasil?
 
 ## Motivos do último veredito
 
-- Repositório pouco visível (320 estrelas) totalmente aderente ao refoco de RAG local barato, com licença MIT conferida e execução offline em Python.
-- Todas as URLs citadas foram abertas na rodada e sustentam as capacidades técnicas e a alternativa paga mencionada.
-- Aplicação clara ao Brasil (LGPD e jurisprudência STJ/STF), executável por uma pessoa em PC comum e com experimento objetivo de Recall@5.
-- Sinal de pagamento ainda indireto: usa crédito promocional em dólar de ferramenta genérica (MonoChat), sem evidência de gasto específico de escritórios brasileiros.
+- Repositório pouco visível (221 estrelas), aderente ao tema de modelos pequenos, com licença Apache-2.0 conferida e sem repetição.
+- Todas as URLs citadas foram abertas na rodada e o experimento define métrica, meta e limite claros para PII brasileiro.
+- Execução local leve (2,6 a 15,5 MB) em WebAssembly ou Python viabiliza implementação por uma pessoa sozinha em PC comum.
+- Evidência de quem paga é parcial: citou créditos promocionais genéricos do Google Cloud em vez de preço real de serviço de PII.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

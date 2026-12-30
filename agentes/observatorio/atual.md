@@ -1,50 +1,48 @@
-# Observatório · rodada 020
+# Observatório · rodada 021
 
-Tema do refoco: RAG local barato
-Gerado em: 2026-12-30 00:34:11 (Brasília)
+Tema do refoco: modelos pequenos e provedores gratuitos
+Gerado em: 2026-12-30 15:28:13 (Brasília)
 
 ## Sinal
-- Redução de custo de inferência local: corte de 70% no tamanho do prompt e latência GPU 1.8x menor, preservando Exact Match em 46,0% e elevando Answer Token F1 de 25,0% para 34,0%.
-- Fonte: https://arxiv.org/abs/2612.39410 — trecho conferido pelo código: "E-LongRAG cuts prompt length by 70%, lowers end-to-end GPU latency by 1.8x"
+- Fine-tuning de SLMs com LoRA eleva a acurácia de classificação em 15,4 pontos percentuais, de 6,8% para 63,6%, em detecção de vulnerabilidades CWE em C/C++.
+- Fonte: https://arxiv.org/abs/2612.47034 — trecho conferido pelo código: "fine-tuning raises classification accuracy by 15.4 percentage points"
 
 ## Consistência
-Consistente nas 200 queries HotpotQA testadas, mas pontual por ser um benchmark acadêmico; a explicação mais provável é o filtrado pós-recuperação com threshold adaptativo e deduplicação, não a troca do modelo base.
+Consistente como média de quatro modelos, mas pontual em utilidade real: CWE exact-match médio é só 25,75% e nenhum modelo supera o F1 do preditor trivial sempre-vulnerável (0,697); muito do ganho reflete aprendizado do formato de saída, não acurácia de implantação.
 
 ## Ponte para o Brasil
-Escritórios de advocacia de contencioso cível em São Paulo já processam petições e acórdãos longos com RAG local; GPU modesta roda Qwen2.5-1.5B, mas o sinal foi medido em inglês (HotpotQA) e não em português jurídico.
+No Brasil, auditorias de código em C/C++ para setores regulados (energia, fintechs) exigem execução on-premise por LGPD e custo de API, mas a acurácia de 63,6% ainda é baixa para produção.
 
 ## Quem paga
-- Quem paga: Pequenos times brasileiros que contratam chatbot de documentos na Ansora
-- Por que pagaria (hipótese): Pagam por um assistente que responde com base em documentos cadastrados, com citação obrigatória de fontes e conformidade com LGPD.
-- Alternativa paga: Ansora Pro
-- Preço publicado: R$ 349 /mês
-- Fonte: https://ansora.com.br — trecho conferido pelo código: "Pro Mais escolhido R$ 349 /mês Para pequenos times com mais volume de mensagens."
+- Quem paga: times de segurança de fintechs brasileiras que auditam código C/C++ em ambientes regulados
+- Por que pagaria (hipótese): para reduzir custo de API externa em pipelines CI/CD e manter dados sensíveis localmente
+- Alternativa paga: APIs de IA do Google Cloud / Gemini Enterprise
+- Preço publicado: US$300 em créditos para clientes novos
+- Fonte: https://cloud.google.com/ai/apis?hl=pt-BR — trecho conferido pelo código: "Clientes novos ganham US$ 300 em créditos para executar, testar e implantar cargas de trabalho."
 
 ## Peça aberta para teste local
-- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-29, 6343 estrelas
+- Peça técnica: microsoft/PhiCookBook (https://github.com/microsoft/PhiCookBook)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-24, 3917 estrelas
 
 ## Contraprova
-No Brasil já existem RAGs locais como AutoRAG (Apache-2.0) e Neo Chat (MIT), além de alternativa paga Ansora Pro a R$ 349/mês; não há evidência publicada de E-LongRAG em português ou em documentos jurídicos brasileiros.
+Não há evidência de adoção de SLMs fine-tuned para CWE no Brasil; ferramentas SAST tradicionais (SonarQube, Semgrep) já cobrem análise estática sem IA generativa local.
 
 ## Direção
-APTO para teste local
+DESCARTADO para teste local
 
-- Pergunta verificável: Em 50 processos do TJSP, o pipeline E-LongRAG com Qwen2.5-1.5B reduz o comprimento do prompt em pelo menos 50% mantendo Answer Token F1 não inferior a 0,28 em perguntas multi-hop?
-- Próximo passo verificável: Reproduzir o pipeline em 50 documentos jurídicos em português, medindo tokens de prompt e F1 contra LongRAG baseline; concluído quando houver redução ≥50% e F1 ≥0,28.
+- Pergunta verificável: Quantas empresas brasileiras de desenvolvimento de software auditam código C/C++ com SAST local e pagariam por um modelo de 1,5B parâmetros treinado em CWE?
+- Próximo passo verificável: Levantar em 30 dias uma lista de 10 empresas brasileiras que mantêm repositórios C/C++ críticos e verificar se alguma já usa modelo local de IA para segurança de código.
 
-Feito: rodada 020 de Observatório
+Feito: rodada 021 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Reproduzir o pipeline em 50 documentos jurídicos em português, medindo tokens de prompt e F1 contra LongRAG baseline; concluído quando houver redução ≥50% e F1 ≥0,28.
+Próxima tarefa: Levantar em 30 dias uma lista de 10 empresas brasileiras que mantêm repositórios C/C++ críticos e verificar se alguma já usa modelo local de IA para segurança de código.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.43880 (arXiv, 2026-12-27)
-- https://arxiv.org/abs/2612.42468 (arXiv, 2026-12-26)
-- https://arxiv.org/abs/2612.39410 (arXiv, 2026-12-23)
-- https://arxiv.org/abs/2612.39217 (arXiv, 2026-12-23)
-- https://ansora.com.br (Página web, sem data)
-- https://pt.fastbots.ai/knowledge-base-chatbot (Página web, sem data)
-- https://docsbot.ai/pt (Página web, sem data)
-- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2026-12-29)
-- https://github.com/u14app/neo-chat (GitHub, 2026-12-20)
+- https://arxiv.org/abs/2612.47034 (arXiv, 2026-12-29)
+- https://arxiv.org/abs/2612.46551 (arXiv, 2026-12-29)
+- https://arxiv.org/abs/2612.44518 (arXiv, 2026-12-28)
+- https://arxiv.org/abs/2612.33432 (arXiv, 2026-12-20)
+- https://cloud.google.com/ai/apis?hl=pt-BR (Página web, sem data)
+- https://github.com/microsoft/PhiCookBook (GitHub, 2026-12-24)
+- https://github.com/breezedeus/Pix2Text (GitHub, 2026-08-23)

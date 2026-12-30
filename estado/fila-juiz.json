@@ -307,5 +307,61 @@
    "agentes/garimpo/rodadas/021-20261230T0334Z.md"
   ],
   "quando": "2026-12-30 00:34:50"
+ },
+ {
+  "esteira": "laboratorio",
+  "entrega": "023",
+  "arquivos": [
+   "agentes/laboratorio-ideias/rodadas/023-5-editor.md"
+  ],
+  "quando": "2026-12-30 15:26:28"
+ },
+ {
+  "esteira": "oficina",
+  "entrega": "O017",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/017-4-direcao.md"
+  ],
+  "quando": "2026-12-30 15:27:07"
+ },
+ {
+  "esteira": "arbitro",
+  "entrega": "L023-O017",
+  "arquivos": [
+   "agentes/arbitro-ia/rodadas/L023-O017.md"
+  ],
+  "quando": "2026-12-30 15:27:23"
+ },
+ {
+  "esteira": "universidade",
+  "entrega": "022",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/022-20261230T1827Z.md"
+  ],
+  "quando": "2026-12-30 15:27:47"
+ },
+ {
+  "esteira": "observatorio",
+  "entrega": "021",
+  "arquivos": [
+   "agentes/observatorio/rodadas/021-20261230T1828Z.md"
+  ],
+  "quando": "2026-12-30 15:28:13"
+ },
+ {
+  "esteira": "garimpo",
+  "entrega": "022",
+  "arquivos": [
+   "agentes/garimpo/rodadas/022-20261230T1828Z.md"
+  ],
+  "quando": "2026-12-30 15:28:57"
+ },
+ {
+  "esteira": "dores",
+  "entrega": "012",
+  "arquivos": [
+   "agentes/lab-dores-br/rodadas/rodada-012.md"
+  ],
+  "quando": "2026-12-30 15:29:38"
  }
 ]

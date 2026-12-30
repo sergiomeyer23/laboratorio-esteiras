@@ -153,6 +153,15 @@
   "rodada": "022"
  },
  {
+  "ideia": "huridocs/pdf-document-layout-analysis",
+  "nota": 8.0,
+  "licenca": "Apache-2.0",
+  "quem_paga": "Prefeituras brasileiras que precisam cumprir exigência legal de classificação arquivística de documentos digitalizados",
+  "semanas": "4",
+  "risco": "A maior risco é a precisão em documentos digitalizados de baixa qualidade e a adoção por servidores sem suporte técnico para operar Docker localmente.",
+  "rodada": "023"
+ },
+ {
   "ideia": "openamer/openamer",
   "nota": 7.0,
   "licenca": "Apache-2.0",
@@ -169,14 +178,5 @@
   "semanas": "4 semanas",
   "risco": "Precisão de OCR em documentos fiscais brasileiros",
   "rodada": "007"
- },
- {
-  "ideia": "sentinel-rag",
-  "nota": 7.0,
-  "licenca": "MIT",
-  "quem_paga": "empresa (multinacional/grandes firmas)",
-  "semanas": "3",
-  "risco": "complexidade de sincronização de políticas",
-  "rodada": "009"
  }
 ]

@@ -1,17 +1,17 @@
-Gerado em: 2026-12-30 00:32:16 (Brasília)
+Gerado em: 2026-12-30 15:26:28 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 023
+Vale a partir da rodada 024
 
-## Ideia da rodada 022: Yu-ChangCheng/manufacturing-forecasting-framework (SEGUIR)
+## Ideia da rodada 023: huridocs/pdf-document-layout-analysis (CONSERTAR)
 
-Decisão: SEGUIR
+Decisão: CONSERTAR
 
-- Motivo: Nichos de pequenas fábricas de embalagens descartáveis têm dor concreta de reposição e o experimento mede MAPE com meta realista usando histórico local.
-- Próximo passo verificável: Implementar app local em Python com Random Forest e replay cronológico nos 24 meses sintéticos de 3 SKUs, calcular MAPE do modelo e da regra do ano passado, concluindo quando o MAPE do modelo for <=15% e 20% menor que a regra.
+- Motivo: O preço publicado do AgilDoc GED não consta nas fontes fornecidas, então o campo de preço deve ser corrigido para 'não apurado' antes de validar a viabilidade comercial.
+- Próximo passo verificável: Substituir o valor 'R$ 2.800,00 / R$ 5.400,00' por 'não apurado' na análise e verificar se existe fonte com preço publicado para a alternativa paga; se não houver, manter 'não apurado'.
 
 ## Reconferência na API do GitHub
-- Peça técnica: Yu-ChangCheng/manufacturing-forecasting-framework (https://github.com/Yu-ChangCheng/manufacturing-forecasting-framework)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-16, 78 estrelas
+- Peça técnica: huridocs/pdf-document-layout-analysis (https://github.com/huridocs/pdf-document-layout-analysis)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-10-29, 1371 estrelas

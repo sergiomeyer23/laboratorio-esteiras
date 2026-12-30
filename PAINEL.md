@@ -1,19 +1,19 @@
 # Painel do Laboratório
 
-Atualizado em: 2026-12-30 00:40:28 (Brasília)
+Atualizado em: 2026-12-30 15:29:38 (Brasília)
 
 As esteiras rodam no GitHub Actions com o FreeAI (beam-contributor, com glyph-cluster de reserva). Ciclos diários às 08h17, 12h17, 16h17 e 20h17 (Brasília).
-Uso estimado do Actions em 2026-12: 23 de 1400 minutos reservados.
+Uso estimado do Actions em 2026-12: 28 de 1400 minutos reservados.
 
 | Esteira | Situação | Última execução | Resultado | Detalhe | Entregas | Último veredito | Nota | Na fila do juiz |
 |---|---|---|---|---|---|---|---|---|
-| [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-30 00:32:17 | rodada fechada | rodada 022, tema previsão de demanda e reposição de estoque com código aberto | 22 | 022 APROVADO | 8/10 | 0 |
-| [Lab Dores BR](agentes/lab-dores-br/) | ativa | 2026-12-29 23:42:48 | entrega gravada | escritório de contabilidade | 2 | 011 APROVADO | 8/10 | 0 |
-| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-30 00:33:01 | rodada fechada | O016 Caixa Fácil MEI | 16 | O016 APROVADO | 8/10 | 0 |
-| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-30 00:33:17 | duelo julgado | L022-O016: OFICINA | 15 | L022-O016 APROVADO | 9/10 | 0 |
-| [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-30 00:33:43 | rodada gravada | 021 modelos pequenos e provedores gratuitos | 12 | 021 APROVADO | 8/10 | 0 |
-| [Observatório](agentes/observatorio/) | ativa | 2026-12-30 00:34:11 | rodada gravada | 020 RAG local barato | 13 | 020 APROVADO | 8/10 | 0 |
-| [Garimpo](agentes/garimpo/) | ativa | 2026-12-30 00:34:50 | rodada gravada | 021 modelos pequenos e provedores gratuitos | 13 | 021 APROVADO | 9/10 | 0 |
+| [Laboratório de Ideias](agentes/laboratorio-ideias/) | ativa | 2026-12-30 15:26:28 | rodada fechada | rodada 023, tema classificação de documentos em português com modelos abertos | 23 | 022 APROVADO | 8/10 | 1 |
+| [Lab Dores BR](agentes/lab-dores-br/) | ativa | 2026-12-30 15:29:38 | entrega gravada | vendedor de loja virtual | 3 | 011 APROVADO | 8/10 | 1 |
+| [Oficina de IA](agentes/oficina-ia/) | ativa | 2026-12-30 15:27:07 | rodada fechada | O017 Validador Fiscal NF-e/NFS-e | 17 | O016 APROVADO | 8/10 | 1 |
+| [Árbitro de IA](agentes/arbitro-ia/) | ativa | 2026-12-30 15:27:23 | duelo julgado | L023-O017: OFICINA | 16 | L022-O016 APROVADO | 9/10 | 1 |
+| [Universidade IA](agentes/universidade-ia/) | ativa | 2026-12-30 15:27:47 | rodada gravada | 022 agentes e multiagentes | 13 | 021 APROVADO | 8/10 | 1 |
+| [Observatório](agentes/observatorio/) | ativa | 2026-12-30 15:28:13 | rodada gravada | 021 modelos pequenos e provedores gratuitos | 14 | 020 APROVADO | 8/10 | 1 |
+| [Garimpo](agentes/garimpo/) | ativa | 2026-12-30 15:28:57 | rodada gravada | 022 agentes e multiagentes | 14 | 021 APROVADO | 9/10 | 1 |
 
 ## Motivo do último veredito
 

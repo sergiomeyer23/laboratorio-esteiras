@@ -1,14 +1,14 @@
 {
- "laboratorio": 6,
- "laboratorio_ultimo": 5,
- "oficina": 1,
- "oficina_ultimo": 0,
- "universidade": 3,
- "universidade_ultimo": 2,
- "observatorio": 2,
- "observatorio_ultimo": 1,
- "garimpo": 3,
- "garimpo_ultimo": 2,
- "dores": 1,
- "dores_ultimo": 0
+ "laboratorio": 7,
+ "laboratorio_ultimo": 6,
+ "oficina": 2,
+ "oficina_ultimo": 1,
+ "universidade": 1,
+ "universidade_ultimo": 0,
+ "observatorio": 3,
+ "observatorio_ultimo": 2,
+ "garimpo": 1,
+ "garimpo_ultimo": 0,
+ "dores": 2,
+ "dores_ultimo": 1
 }

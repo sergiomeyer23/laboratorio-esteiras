@@ -133,5 +133,6 @@
  "vn-invoice-extractor": "SEM LICENÇA DECLARADA",
  "Invoice-OCR-Extraction": "SEM LICENÇA DECLARADA",
  "transcribe-anything": "MIT",
- "manufacturing-forecasting-framework": "MIT"
+ "manufacturing-forecasting-framework": "MIT",
+ "pdf-document-layout-analysis": "Apache-2.0"
 }
