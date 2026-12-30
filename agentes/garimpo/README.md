@@ -18,7 +18,7 @@ Descobrir repositórios públicos pouco visíveis (menos de 500 estrelas) nos tr
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 20:48:32, sem novidade (tema modelos pequenos e provedores gratuitos).
+Situação: ativa. Última execução: 2026-12-29 21:35:34, rodada gravada (019 agentes e multiagentes).
 
 ## Régua aplicada pelo juiz
 
@@ -30,7 +30,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 10 entrega(s)
+- [rodadas/](rodadas/): 11 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 
 ## Últimos vereditos do juiz

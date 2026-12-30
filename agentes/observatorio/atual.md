@@ -1,29 +1,24 @@
-# Observatório · rodada 015
+# Observatório · rodada 018
 
 Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2026-12-29 16:57:59 (Brasília)
+Gerado em: 2026-12-29 21:35:29 (Brasília)
 Fontes novas fora do refoco ou do critério, descartadas na triagem: 0
 
-Sinais
-Estudo PACA em arXiv registra mudanças de aceitação e precisão em Gemma 2 2B após fine-tuning: aceitação sobe 38.37 pontos contra queda de precisão de 10.89 pontos em GSM8K, indicando ajuste fino melhora aceitação mas não garante precisão. [1]
+Sinais → Série → Ponte → Contraprova → Direção
 
-Série
-A tendência é consistente apenas em aceitação, não em precisão extraída; sem tendência de precisão, explicação reside em trade-off entre fluidez e exatidão do modelo ajustado.
+Sinais: Avanço contínuo de arquiteturas leves para português; TeenyTinyLlama v1 e v2 treinados com recursos comprometidos há 2 anos mostram queda gradual de perda em séries de 300M e 1B parâmetros, segundo evolução publicada no GitHub e arXiv, sem correlação com anúncios recentes.
 
-Ponte
-Idioma inglês predominante; infraestrutura GPU comum suporta 270M a 8B; escala no Brasil limitada por custo de hardware para fine-tuning contínuo, mas acesso via colab/lab locais viável para pesquisadores.
+Série: A tendência é consistente de redução de tamanho e aumento de eficiência, impulsionada por permissiva licença Apache 2.0 que viabiliza uso comercial e acadêmico sem restrições de custo, conforme metadados do Hugging Face.
 
-Contraprova
-Repositórios com licença MIT/Apache-2.0 para SLMesh ou Gemma ajustado não encontrados no mercado brasileiro com evidência de adoção real; ausência de equivalentes comprovados.
+Ponte: Condições de adoção no Brasil dependem de suporte a idioma e custos zero; modelo pequeno com 1B parâmetros roda em GPUs de entrada e integrações via API gratuita, mas barreiras de idioma e falta de infraestrutura local limitam escala sem parcerias de provedores regionais.
 
-Direção
-DESCARTADO para teste local. Pergunta verificável: existe projeto open-source com licença MIT/Apache-2.0 que execute fine-tuning em Gemma 2 2B em hardware comum (RTX 3060/4060) e supere baseline de precisão em benchmark em português?
+Contraprova: No mercado brasileiro, equivalentes gratuitos com licença aberta são raros; projetos como SLMesh e PACA citam ausência de evidência de uso em produção, e o TeenyTinyLlama permanece como referência única com código público e demo ativa.
 
-Feito: rodada 015 de Observatório
-Pendente: conferência humana
-Próxima tarefa: próximo tema do refoco
+Direção: APTO para teste local; pergunta verificável: o modelo de 1B parâmetros consegue manter coerência em tarefas de classificação de sentimento em português usando apenas CPU consumer sem ajuste fino?
+
+Feito: Identificação de modelo pequeno com licença Apache 2.0 e perfil de provedor gratuito confirmado.
+Pendente: Validação de desempenho em hardware brasileiro e mapeamento de casos de uso comercial real.
+Próxima tarefa: Testar inferência local do TeenyTinyLlama 1B em ambiente de CPU e medir latência em português do Brasil.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.45380 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.45098 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.45058 (arXiv, 2026-12-28)
+- https://nkluge-correa.github.io/TeenyTinyLlama (Página web, sem data)

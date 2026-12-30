@@ -1,18 +1,20 @@
-# Garimpo · rodada 017
+# Garimpo · rodada 019
 
-Tema do refoco: RAG local barato
-Gerado em: 2026-12-29 18:52:24 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2026-12-29 21:35:34 (Brasília)
 Fontes novas fora do refoco ou do critério, descartadas na triagem: 1
 
-Descoberta: https://github.com/kapoorlabs/kiara-site-search
-Licença: MIT
-Atividade: 2026-12-29 (último envio)
-Compatibilidade: Python 3.11+, pip install, sem requisitos de GPU; roda em PC comum com 4GB RAM
-Curadoria: APTO para estudo — repositório público pouco visível (1 estrela), com licença MIT clara que autoriza uso vendável; não há dependência de API externa, funciona totalmente offline indexando documentos locais
+Descoberta: agnt5dev/sdk-python (GitHub, <500 estrelas, função de IA).
+Licença: Apache-2.0.
+Atividade: última atualização 2026-12-30.
+Compatibilidade: requisitos não documentados para execução offline em PC comum.
+Curadoria: DESCARTADO - repositório com apenas 4 estrelas, sem histórico de demonstração de aplicação prática com RAG local barato no Brasil; ausência de exemplos funcionais impede validação.
 
-Feito: Indexação offline de documentos locais com busca semântica via MCP
-Pendente: Testes de performance em máquinas com menos de 4GB RAM
-Próxima tarefa: Mapear limitações de indexação para arquivos PDF escaneados
+Feito: listar repositórios com licença Apache-2.0 e função de agente.
+Pendente: validar compatibilidade offline em computador comum sem GPU.
+Próxima tarefa: buscar repositório com maior estrelas e documentação de requisitos de sistema documentados.
 
 ## Páginas abertas nesta rodada
-- https://github.com/kapoorlabs/kiara-site-search (GitHub, 2026-12-29)
+- https://github.com/agnt5dev/sdk-python (GitHub, 2026-12-30)
+- https://github.com/agnt5dev/sdk-typescript (GitHub, 2026-12-30)
+- https://github.com/foliagelabs/orch (GitHub, 2026-12-30)

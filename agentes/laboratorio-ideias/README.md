@@ -19,7 +19,7 @@ Encontrar projetos de IA que uma pessoa sozinha, com pouco dinheiro e computador
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 20:48:25, rodada fechada (rodada 019, tema modelos pequenos rodando em computador comum).
+Situação: ativa. Última execução: 2026-12-29 21:35:08, rodada fechada (rodada 020, tema extração de dados de notas fiscais e boletos com IA aberta).
 
 ## Régua aplicada pelo juiz
 
@@ -31,7 +31,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 19 entrega(s)
+- [rodadas/](rodadas/): 20 entrega(s)
 - [ranking.md](ranking.md): ranking das ideias
 - [ordens.md](ordens.md): ordem vigente do Engenheiro
 - [ordens/](ordens/): histórico de ordens

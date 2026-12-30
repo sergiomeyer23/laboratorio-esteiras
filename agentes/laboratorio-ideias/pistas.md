@@ -1,8 +1,5 @@
 # Pistas
 
-- [ ] testar clanker-mind em computador comum com 8GB RAM para validar execução local sem API paga
-- [ ] validar execução local sem API paga e qualidade em português para chatcops
-- [ ] analisar impacto da licença AGPL-3.0 em projetos de chatbot comercial
-- [ ] testar hoso-jpn/knowledge-memory-oss com foco em integração para MEI
-- [ ] testar lschaffer/tealkit em hardware brasileiro variando CPU e GPU
-- [ ] verificar compatibilidade de openbot-scripts com hardware comum no Brasil
+- [ ] Buscar por projetos de OCR com licença MIT voltados especificamente para notas fiscais brasileiras (Sefaz/CNPJ).
+- [ ] Investigar frameworks de agendamento de tarefas locais que utilizem named pipes sem dependência de tokens externos.
+- [ ] Testar execução de modelos SLM em dispositivos Raspberry Pi 5 para validar custo-benefício em ambientes com restrição de hardware.

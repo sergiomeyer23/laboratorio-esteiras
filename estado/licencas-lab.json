@@ -125,5 +125,11 @@
  "llm-tutorial": "SEM LICENÇA DECLARADA",
  "mindlab-brain": "SEM LICENÇA DECLARADA",
  "SLM": "GPL-3.0",
- "slm": "SEM LICENÇA DECLARADA"
+ "slm": "SEM LICENÇA DECLARADA",
+ "invoice-ocr-validation-pipeline": "SEM LICENÇA DECLARADA",
+ "AxiomOCR": "SEM LICENÇA DECLARADA",
+ "folio": "SEM LICENÇA DECLARADA",
+ "documind": "SEM LICENÇA DECLARADA",
+ "vn-invoice-extractor": "SEM LICENÇA DECLARADA",
+ "Invoice-OCR-Extraction": "SEM LICENÇA DECLARADA"
 }

@@ -63,3 +63,12 @@
 - clanker-mind | 8 | PMEs que buscam automações simples sem custos de API | 0 | risco médio de hardware insuficiente para ajustes finos extensivos | rodada 019
 - SLM (TimoKruth) | 3 | pesquisadores e startups que desejam criar modelos otimizados sem pagar serviços de nuvem | 1 | risco forte: licença GPL-3.0 impede uso comercial fechado sem liberar alterações | rodada 019
 - SLM (wellmanifest) | 4 | não apurado | 1 | risco forte: licença não declarada limita uso comercial seguro | rodada 019
+- Sridhar1305vel/invoice-ocr-validation-pipeline | 2 | não apurado | não apurado | não apurado | licença não declarada impede uso comercial | rodada 020
+- WadePTCZ/AxiomOCR | 2 | não apurado | não apurado | não apurado | licença não declarada impede uso comercial | rodada 020
+- samsaturn007-git/folio | 2 | não apurado | não apurado | não apurado | licença não declarada impede comercialização | rodada 020
+- parhamesmaeilidev-cmd/documind | 2 | não apurado | não apurado | não apurado | licença não declarada impede uso comercial | rodada 020
+- philipsgn/vn-invoice-extractor | 2 | não apurado | não apurado | não apurado | licença não declarada impede uso comercial | rodada 020
+- jasnitha-c/Invoice-OCR-Extraction | 2 | não apurado | não apurado | não apurado | licença não declarada impede uso comercial | rodada 020
+- The Cost of Forgetting: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
+- When Context Changes the Reading: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020
+- Back to the Future: ... | 0 | não apurado | não apurado | não apurado | fonte acadêmica, não entrega código pronto | rodada 020

@@ -1,23 +1,32 @@
 {
  "garimpo": {
-  "quando": "2026-12-29 20:48:32",
-  "resultado": "sem novidade",
-  "detalhe": "tema modelos pequenos e provedores gratuitos",
-  "arquivos": [],
-  "freeai": [],
+  "quando": "2026-12-29 21:35:34",
+  "resultado": "rodada gravada",
+  "detalhe": "019 agentes e multiagentes",
+  "arquivos": [
+   "agentes/garimpo/rodadas/019-20261230T0035Z.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 4.2,
+    "tokens": 1236
+   }
+  ],
   "diretriz_injetada": true,
-  "segundos": 0.8
+  "segundos": 5.3
  },
  "laboratorio": {
-  "quando": "2026-12-29 20:48:25",
+  "quando": "2026-12-29 21:35:08",
   "resultado": "rodada fechada",
-  "detalhe": "rodada 019, tema modelos pequenos rodando em computador comum",
+  "detalhe": "rodada 020, tema extração de dados de notas fiscais e boletos com IA aberta",
   "arquivos": [
-   "agentes/laboratorio-ideias/rodadas/019-1-cacador.md",
-   "agentes/laboratorio-ideias/rodadas/019-2-mercado.md",
-   "agentes/laboratorio-ideias/rodadas/019-3-viabilidade.md",
-   "agentes/laboratorio-ideias/rodadas/019-4-critico.md",
-   "agentes/laboratorio-ideias/rodadas/019-5-editor.md",
+   "agentes/laboratorio-ideias/rodadas/020-1-cacador.md",
+   "agentes/laboratorio-ideias/rodadas/020-2-mercado.md",
+   "agentes/laboratorio-ideias/rodadas/020-3-viabilidade.md",
+   "agentes/laboratorio-ideias/rodadas/020-4-critico.md",
+   "agentes/laboratorio-ideias/rodadas/020-5-editor.md",
    "agentes/laboratorio-ideias/atual.md",
    "agentes/laboratorio-ideias/ordens.md"
   ],
@@ -25,51 +34,51 @@
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 6.4,
-    "tokens": 4008
+    "segundos": 13.0,
+    "tokens": 4057
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 6.7,
-    "tokens": 2663
+    "segundos": 10.3,
+    "tokens": 2656
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 4.7,
-    "tokens": 3094
+    "segundos": 6.5,
+    "tokens": 3049
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 5.0,
-    "tokens": 3679
+    "segundos": 8.3,
+    "tokens": 3927
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 5.1,
-    "tokens": 1841
+    "segundos": 10.6,
+    "tokens": 2554
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 6.3,
-    "tokens": 4201
+    "segundos": 14.6,
+    "tokens": 4981
    },
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 9.0,
-    "tokens": 5447
+    "segundos": 8.9,
+    "tokens": 5237
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 50.1
+  "segundos": 78.4
  },
  "oficina": {
-  "quando": "2026-12-29 20:48:25",
+  "quando": "2026-12-29 21:35:08",
   "resultado": "pausada pelo juiz",
   "detalhe": "aguardando nova diretriz",
   "arquivos": [],
@@ -78,7 +87,7 @@
   "segundos": 0.0
  },
  "arbitro": {
-  "quando": "2026-12-29 20:48:25",
+  "quando": "2026-12-29 21:35:08",
   "resultado": "pausada pelo juiz",
   "detalhe": "aguardando nova diretriz",
   "arquivos": [],
@@ -87,48 +96,53 @@
   "segundos": 0.0
  },
  "universidade": {
-  "quando": "2026-12-29 20:48:28",
+  "quando": "2026-12-29 21:35:15",
+  "resultado": "sem novidade",
+  "detalhe": "tema agentes e multiagentes",
+  "arquivos": [],
+  "freeai": [
+   {
+    "status": 200,
+    "modelo": "nemotron-3.5-lightning-free",
+    "segundos": 5.8,
+    "tokens": 1360
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 6.3
+ },
+ "observatorio": {
+  "quando": "2026-12-29 21:35:29",
   "resultado": "rodada gravada",
   "detalhe": "018 modelos pequenos e provedores gratuitos",
   "arquivos": [
-   "agentes/universidade-ia/rodadas/018-20261229T2348Z.md"
+   "agentes/observatorio/rodadas/018-20261230T0035Z.md"
   ],
   "freeai": [
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 2.3,
-    "tokens": 1222
+    "segundos": 8.0,
+    "tokens": 1398
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 2.8
- },
- "observatorio": {
-  "quando": "2026-12-29 20:48:31",
-  "resultado": "sem novidade",
-  "detalhe": "tema RAG local barato",
-  "arquivos": [],
-  "freeai": [],
-  "diretriz_injetada": true,
-  "segundos": 3.3
+  "segundos": 14.3
  },
  "dores": {
-  "quando": "2026-12-29 16:58:20",
-  "resultado": "entrega gravada",
-  "detalhe": "oficina mecânica",
-  "arquivos": [
-   "agentes/lab-dores-br/rodadas/rodada-009.md"
-  ],
+  "quando": "2026-12-29 21:35:45",
+  "resultado": "sem novidade",
+  "detalhe": "pequena construtora obra",
+  "arquivos": [],
   "freeai": [
    {
     "status": 200,
     "modelo": "nemotron-3.5-lightning-free",
-    "segundos": 3.3,
-    "tokens": 999
+    "segundos": 0.9,
+    "tokens": 1403
    }
   ],
-  "diretriz_injetada": false,
-  "segundos": 9.0
+  "diretriz_injetada": true,
+  "segundos": 10.7
  }
 }

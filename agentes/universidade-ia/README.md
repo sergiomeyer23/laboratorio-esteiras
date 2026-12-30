@@ -17,7 +17,7 @@ Selecionar artigos científicos abertos nos três temas do refoco (agentes e mul
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-29 20:48:28, rodada gravada (018 modelos pequenos e provedores gratuitos).
+Situação: ativa. Última execução: 2026-12-29 21:35:15, sem novidade (tema agentes e multiagentes).
 
 ## Régua aplicada pelo juiz
 
