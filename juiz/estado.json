@@ -4,102 +4,102 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 11,
+   "julgamentos": 12,
    "aprovadas": 2,
-   "ajustes": 8,
+   "ajustes": 9,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "025",
+    "entrega": "026",
     "veredito": "AJUSTAR",
     "nota": 7,
-    "quando": "2026-12-30 21:59:11",
-    "motivo": "Tema aderente, licença MIT conferida, fontes abertas na rodada e experimento bem definido com metas claras."
+    "quando": "2026-12-31 00:58:08",
+    "motivo": "Peça MIT verificada e aderente ao tema de agentes de automação, sem repetir achados anteriores e com experimento concreto."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 9,
+   "julgamentos": 10,
    "aprovadas": 4,
-   "ajustes": 1,
+   "ajustes": 2,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O019",
-    "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2026-12-30 21:59:40",
-    "motivo": "Funcionalidade única e testável para Reposição de Estoque, com experimento, métrica, meta e limite de reprovação explícitos, sem repetir achados anteriores."
+    "entrega": "O020",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-31 00:58:34",
+    "motivo": "A peça técnica checkjebon-js é focada em supermercados estrangeiros e não suporta leitura ou extração de NFC-e brasileira."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 10,
+   "julgamentos": 11,
    "aprovadas": 3,
-   "ajustes": 6,
+   "ajustes": 7,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "024",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 22:01:38",
-    "motivo": "Repositório pouco visível (218 estrelas) aderente ao refoco de modelos pequenos, sem repetição, com licença Apache-2.0 conferida e fontes abertas verificadas."
+    "entrega": "025",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-31 01:01:03",
+    "motivo": "A alternativa paga citada (agente de WhatsApp) não tem relação com simulação de negociação jurídica, deixando a evidência de pagamento sem lastro."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 10,
+   "julgamentos": 11,
    "aprovadas": 2,
-   "ajustes": 6,
+   "ajustes": 7,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "023",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 22:01:10",
-    "motivo": "Entrega aderente ao refoco de RAG local barato, com achado inédito na esteira e todas as três fontes abertas e conferidas."
+    "entrega": "024",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-31 01:00:35",
+    "motivo": "Aderente ao refoco de modelos pequenos e com todas as 3 URLs abertas e verificadas na rodada."
    }
   },
   "universidade": {
-   "reprovacoes_seguidas": 1,
+   "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 11,
-   "aprovadas": 5,
+   "julgamentos": 12,
+   "aprovadas": 6,
    "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "024",
-    "veredito": "REPROVAR",
-    "nota": 4,
-    "quando": "2026-12-30 22:00:41",
-    "motivo": "Contradição numérica no resultado central: cita ganho de 15,4 p.p., mas afirma salto de 6,8% para 63,6% (56,8 p.p.)."
+    "entrega": "025",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-31 01:00:02",
+    "motivo": "Artigo recente sobre multiagentes aderente ao refoco, sem repetição, com URL do arXiv aberta e trecho conferido na rodada."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 9,
-   "aprovadas": 4,
+   "julgamentos": 10,
+   "aprovadas": 5,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L025-O019",
+    "entrega": "L026-O020",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-30 22:00:04",
-    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados com justificativas ponto a ponto e resultado coerente (Oficina 4×3)."
+    "quando": "2026-12-31 00:58:57",
+    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, justificou ponto a ponto e declarou empate coerente com o placar 3×3."
    }
   },
   "dores": {
@@ -132,7 +132,8 @@
    "022",
    "023",
    "024",
-   "025"
+   "025",
+   "026"
   ],
   "oficina": [
    "O011",
@@ -143,7 +144,8 @@
    "O016",
    "O017",
    "O018",
-   "O019"
+   "O019",
+   "O020"
   ],
   "garimpo": [
    "013",
@@ -155,7 +157,8 @@
    "021",
    "022",
    "023",
-   "024"
+   "024",
+   "025"
   ],
   "observatorio": [
    "012",
@@ -167,7 +170,8 @@
    "020",
    "021",
    "022",
-   "023"
+   "023",
+   "024"
   ],
   "universidade": [
    "013",
@@ -180,7 +184,8 @@
    "021",
    "022",
    "023",
-   "024"
+   "024",
+   "025"
   ],
   "arbitro": [
    "L013-O011",
@@ -191,7 +196,8 @@
    "L022-O016",
    "L023-O017",
    "L024-O018",
-   "L025-O019"
+   "L025-O019",
+   "L026-O020"
   ],
   "dores": [
    "009",

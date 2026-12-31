@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-30 22:01:38 (Brasília), após julgar a entrega 024: APROVADO (nota 8/10)
+Atualizado em: 2026-12-31 01:01:03 (Brasília), após julgar a entrega 025: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositórios pouco visíveis de RAG local barato, agentes ou modelos pequenos comprovando execução em computador comum (CPU/RAM) e sinal de gasto real do nicho brasileiro.
+Buscar repositório pouco visível nos temas do refoco cujo propósito original já se encaixe em uma tarefa operacional brasileira, comprovando pagamento com alternativa paga do mesmo domínio.
 
 ## O que evitar
 
-Evitar fontes genéricas de API para justificar quem paga, aplicar LLM onde regras simples em XML bastam e divergir números entre experimento e próximo passo.
+Citar preços de produtos de outro segmento (como agente de WhatsApp) como alternativa paga, forçar frameworks acadêmicos de ficção para uso jurídico ou prometer privacidade usando API externa.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível roda em máquina comum sem GPU cara e resolve uma dor brasileira onde já existe gasto comprovado em ferramenta ou serviço pago?
+Qual repositório pouco visível com licença conferida resolve diretamente uma dor operacional no Brasil, sem contradição de privacidade e com preço publicado de alternativa paga equivalente?
 
 ## Motivos do último veredito
 
-- Repositório pouco visível (218 estrelas) aderente ao refoco de modelos pequenos, sem repetição, com licença Apache-2.0 conferida e fontes abertas verificadas.
-- Experimento mensurável e próximo passo verificável bem definidos, mas há divergência entre 100 notas no experimento e 50 no próximo passo.
-- Falta evidência de preço ou gasto real de escritórios contábeis; a fonte de quem paga é um artigo genérico sobre APIs de LLM.
-- Não valida requisitos mínimos para computador comum sem GPU potente nem justifica ganho de agente LLM sobre regras simples em XML estruturado.
+- A alternativa paga citada (agente de WhatsApp) não tem relação com simulação de negociação jurídica, deixando a evidência de pagamento sem lastro.
+- OpenStory é voltado a mundos narrativos ficcionais; a adaptação para direito trabalhista brasileiro parece forçada e sem validação prática.
+- Há contradição: promete proteger dados sensíveis de clientes, mas a menor versão depende de modelo externo compatível com OpenAI.
+- Fontes reais abertas na rodada e licença Apache-2.0 conferida, mas o experimento mede acordo entre LLMs, não utilidade real ao advogado.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

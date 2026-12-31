@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-30 22:00:41 (Brasília), após julgar a entrega 024: REPROVAR (nota 4/10)
-Reprovações seguidas: 1
+Atualizado em: 2026-12-31 01:00:02 (Brasília), após julgar a entrega 025: APROVADO (nota 8/10)
+Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Selecionar artigo novo nos três temas do refoco com números internamente consistentes e ganho real sobre baselines triviais na mesma métrica.
+Priorizar artigos abertos de RAG local barato cujo resumo nomeie benchmarks e baselines e permita estimar o risco provável de contaminação.
 
 ## O que evitar
 
-Misturar métricas ou faixas numéricas do resumo sem checar a aritmética e classificar como APTO um método que perde para preditor trivial.
+Evitar apenas dizer que a contaminação não pode ser avaliada sem estimar risco em benchmarks públicos, e evitar tarefas onde algoritmos clássicos dispensam LLMs.
 
 ## Pergunta a responder
 
-Qual artigo recente dos três temas do refoco demonstra ganho numérico consistente sobre baselines triviais na mesma métrica, com risco de contaminação avaliado e tarefa prática viável no Brasil?
+Qual artigo aberto de RAG local barato apresenta métricas e baselines nomeados com estimativa honesta de contaminação para uma tarefa prática viável no Brasil?
 
 ## Motivos do último veredito
 
-- Contradição numérica no resultado central: cita ganho de 15,4 p.p., mas afirma salto de 6,8% para 63,6% (56,8 p.p.).
-- Incoerência no parecer APTO: admite que nenhum SLM supera o F1 0,697 do preditor trivial sempre-vulnerável.
-- Comparação incompleta: relata F1 das referências sem informar o F1 dos SLMs nem nomear todos os quatro modelos.
-- Avaliação honesta de contaminação e tarefa no Brasil viável, mas o próximo passo usa meta baseada na acurácia contraditória.
+- Artigo recente sobre multiagentes aderente ao refoco, sem repetição, com URL do arXiv aberta e trecho conferido na rodada.
+- Resultados quantitativos claros em satisfação de restrições (73,3% vs 40,7%), ranking médio no CLM e concordância LLM-humano.
+- Método traz conjunto, métricas e comparação, mas não nomeia os três benchmarks padrão nem o baseline mais forte.
+- Risco de contaminação reconhece lacuna do resumo sem estimar risco provável em benchmarks padrão; tarefa no Brasil é concreta e viável.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

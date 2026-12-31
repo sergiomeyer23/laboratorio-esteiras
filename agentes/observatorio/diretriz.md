@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-30 22:01:10 (Brasília), após julgar a entrega 023: APROVADO (nota 8/10)
+Atualizado em: 2026-12-31 01:00:35 (Brasília), após julgar a entrega 024: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Priorizar modelos pequenos e provedores gratuitos ou agentes locais com sinal técnico recente e teste executável por uma pessoa sozinha em laptop comum.
+Alinhar sinal técnico, peça aberta com licença conferida, caso de uso brasileiro e preço publicado de alternativa paga dentro do mesmo domínio do refoco.
 
 ## O que evitar
 
-Propor experimentos que dependam de especialistas externos para validação inicial ou que contradigam a variável central medida no artigo do sinal.
+Misturar peça técnica de outro domínio (como OCR de fórmulas) com o sinal analisado ou propor benchmark local quando a direção for descartar o teste.
 
 ## Pergunta a responder
 
-Qual técnica recente em modelos pequenos ou agentes locais traz ganho mensurável em hardware comum usando dados públicos brasileiros e peça aberta com licença conferida?
+Qual modelo pequeno ou técnica de compressão com repositório aberto e licença conferida entrega ganho mensurável em português, substituindo alternativa paga com preço publicado?
 
 ## Motivos do último veredito
 
-- Entrega aderente ao refoco de RAG local barato, com achado inédito na esteira e todas as três fontes abertas e conferidas.
-- Licença Apache-2.0 do AutoRAG conferida e evidência concreta de quem paga no Brasil, com preços publicados da alternativa Ansora.
-- A pergunta verificável contradiz o sinal ao igualar tokens de evidência em vez de contabilizar o custo total de construção de memória.
-- O teste local exige 50 contratos de parceiro e advogado revisando 200 perguntas, passo pesado para uma pessoa sozinha executar rápido.
+- Aderente ao refoco de modelos pequenos e com todas as 3 URLs abertas e verificadas na rodada.
+- Desconexão entre o sinal (SLIM-Q em GGUF), a peça aberta (Pix2Text de OCR) e o cliente citado (advocacia/contabilidade).
+- Contradição na direção: marca como descartado para teste local, mas propõe executar benchmark local de fórmulas como próximo passo.
+- Faltam evidência em português, preço publicado de alternativa paga e conferência da licença do próprio SLIM-Q.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
