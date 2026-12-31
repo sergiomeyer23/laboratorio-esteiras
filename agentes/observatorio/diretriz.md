@@ -1,24 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-30 19:01:18 (Brasília), após julgar a entrega 022: AJUSTAR (nota 7/10)
+Atualizado em: 2026-12-30 22:01:10 (Brasília), após julgar a entrega 023: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Alinhar sinal técnico, peça aberta e pagador no mesmo domínio brasileiro, comprovando gasto ou alternativa paga para o mesmo cliente do experimento.
+Priorizar modelos pequenos e provedores gratuitos ou agentes locais com sinal técnico recente e teste executável por uma pessoa sozinha em laptop comum.
 
 ## O que evitar
 
-Usar preços genéricos de bots de WhatsApp para justificar casos de uso diferentes e assumir que um runtime reproduz o algoritmo do paper sem conferir.
+Propor experimentos que dependam de especialistas externos para validação inicial ou que contradigam a variável central medida no artigo do sinal.
 
 ## Pergunta a responder
 
-Qual sinal aberto dos três temas do refoco tem peça licenciada compatível com o método do artigo e evidência de pagamento no mesmo nicho brasileiro?
+Qual técnica recente em modelos pequenos ou agentes locais traz ganho mensurável em hardware comum usando dados públicos brasileiros e peça aberta com licença conferida?
 
 ## Motivos do último veredito
 
-- Dentro do refoco de agentes, com todas as 3 fontes abertas na rodada, peça MIT conferida e próximo passo local verificável.
-- Desalinhamento em Quem paga: citou preço de agente de WhatsApp para PMEs, enquanto a ponte e o teste focam escritórios contábeis (SPED/eSocial).
-- Não ficou comprovado se o repositório open-multi-agent implementa o mecanismo de hipergrafo dependência-aware do artigo citado no sinal.
+- Entrega aderente ao refoco de RAG local barato, com achado inédito na esteira e todas as três fontes abertas e conferidas.
+- Licença Apache-2.0 do AutoRAG conferida e evidência concreta de quem paga no Brasil, com preços publicados da alternativa Ansora.
+- A pergunta verificável contradiz o sinal ao igualar tokens de evidência em vez de contabilizar o custo total de construção de memória.
+- O teste local exige 50 contratos de parceiro e advogado revisando 200 perguntas, passo pesado para uma pessoa sozinha executar rápido.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

@@ -4,119 +4,119 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 10,
+   "julgamentos": 11,
    "aprovadas": 2,
-   "ajustes": 7,
+   "ajustes": 8,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "024",
+    "entrega": "025",
     "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-30 18:59:23",
-    "motivo": "Contradição interna: Viabilidade informa licença MIT conferida na API do GitHub, mas Decisão afirma que a licença não foi informada."
+    "nota": 7,
+    "quando": "2026-12-30 21:59:11",
+    "motivo": "Tema aderente, licença MIT conferida, fontes abertas na rodada e experimento bem definido com metas claras."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 8,
-   "aprovadas": 3,
+   "julgamentos": 9,
+   "aprovadas": 4,
    "ajustes": 1,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O018",
+    "entrega": "O019",
     "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-30 18:59:49",
-    "motivo": "Funcionalidade concreta para Ditado Técnico, com licença MIT conferida, execução local viável para uma pessoa e experimento com métrica, meta e limite claros."
+    "nota": 9,
+    "quando": "2026-12-30 21:59:40",
+    "motivo": "Funcionalidade única e testável para Reposição de Estoque, com experimento, métrica, meta e limite de reprovação explícitos, sem repetir achados anteriores."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 9,
-   "aprovadas": 2,
+   "julgamentos": 10,
+   "aprovadas": 3,
    "ajustes": 6,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "023",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-30 19:01:46",
-    "motivo": "Repete quase integralmente o caso de uso, nicho jurídico, argumento de LGPD e concorrente MonoChat da rodada 020 sem diferenciar do achado anterior."
+    "entrega": "024",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-30 22:01:38",
+    "motivo": "Repositório pouco visível (218 estrelas) aderente ao refoco de modelos pequenos, sem repetição, com licença Apache-2.0 conferida e fontes abertas verificadas."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 9,
-   "aprovadas": 1,
-   "ajustes": 6,
-   "reprovadas": 2,
-   "nao_julgadas": 0,
-   "ultimo": {
-    "entrega": "022",
-    "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2026-12-30 19:01:18",
-    "motivo": "Dentro do refoco de agentes, com todas as 3 fontes abertas na rodada, peça MIT conferida e próximo passo local verificável."
-   }
-  },
-  "universidade": {
-   "reprovacoes_seguidas": 0,
-   "pausada": false,
-   "pausa_hash": null,
    "julgamentos": 10,
-   "aprovadas": 5,
-   "ajustes": 3,
+   "aprovadas": 2,
+   "ajustes": 6,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
     "entrega": "023",
     "veredito": "APROVADO",
     "nota": 8,
-    "quando": "2026-12-30 19:00:48",
-    "motivo": "Artigo inédito de RAG identificado com clareza, com fonte aberta verificada na rodada e resultados numéricos conferidos contra duas referências."
+    "quando": "2026-12-30 22:01:10",
+    "motivo": "Entrega aderente ao refoco de RAG local barato, com achado inédito na esteira e todas as três fontes abertas e conferidas."
+   }
+  },
+  "universidade": {
+   "reprovacoes_seguidas": 1,
+   "pausada": false,
+   "pausa_hash": null,
+   "julgamentos": 11,
+   "aprovadas": 5,
+   "ajustes": 3,
+   "reprovadas": 3,
+   "nao_julgadas": 0,
+   "ultimo": {
+    "entrega": "024",
+    "veredito": "REPROVAR",
+    "nota": 4,
+    "quando": "2026-12-30 22:00:41",
+    "motivo": "Contradição numérica no resultado central: cita ganho de 15,4 p.p., mas afirma salto de 6,8% para 63,6% (56,8 p.p.)."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 8,
-   "aprovadas": 3,
+   "julgamentos": 9,
+   "aprovadas": 4,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L024-O018",
+    "entrega": "L025-O019",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-30 19:00:15",
-    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, com justificativa ponto a ponto e resultado EMPATE (4×4) coerente com as notas."
+    "quando": "2026-12-30 22:00:04",
+    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados com justificativas ponto a ponto e resultado coerente (Oficina 4×3)."
    }
   },
   "dores": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 3,
+   "julgamentos": 4,
    "aprovadas": 1,
-   "ajustes": 2,
+   "ajustes": 3,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "012",
+    "entrega": "013",
     "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2026-12-30 16:01:56",
-    "motivo": "Contradição interna: 'Quem paga' cita preço da LojaVirtual, mas 'Decisão' afirma que o preço não foi apurado e manda verificá-lo."
+    "nota": 6,
+    "quando": "2026-12-30 22:02:09",
+    "motivo": "Dor real no varejo físico, mas baseada em página promocional de planilha gratuita, sem relato direto de lojista ou custo mensurado."
    }
   }
  },
@@ -131,7 +131,8 @@
    "021",
    "022",
    "023",
-   "024"
+   "024",
+   "025"
   ],
   "oficina": [
    "O011",
@@ -141,7 +142,8 @@
    "O015",
    "O016",
    "O017",
-   "O018"
+   "O018",
+   "O019"
   ],
   "garimpo": [
    "013",
@@ -152,7 +154,8 @@
    "020",
    "021",
    "022",
-   "023"
+   "023",
+   "024"
   ],
   "observatorio": [
    "012",
@@ -163,7 +166,8 @@
    "019",
    "020",
    "021",
-   "022"
+   "022",
+   "023"
   ],
   "universidade": [
    "013",
@@ -175,7 +179,8 @@
    "020",
    "021",
    "022",
-   "023"
+   "023",
+   "024"
   ],
   "arbitro": [
    "L013-O011",
@@ -185,12 +190,14 @@
    "L021-O015",
    "L022-O016",
    "L023-O017",
-   "L024-O018"
+   "L024-O018",
+   "L025-O019"
   ],
   "dores": [
    "009",
    "011",
-   "012"
+   "012",
+   "013"
   ]
  }
 }
