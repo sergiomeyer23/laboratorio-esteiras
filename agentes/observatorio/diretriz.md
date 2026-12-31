@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-31 15:59:49 (Brasília), após julgar a entrega 025: APROVADO (nota 8/10)
+Atualizado em: 2026-12-31 18:59:15 (Brasília), após julgar a entrega 026: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Avaliar ganhos de arquiteturas locais (RAG local barato ou modelos pequenos) que incluam limite explícito de latência/custo em hardware comum e trecho conferido com preço em reais.
+Buscar sinais de RAG local barato desenhados para CPU e 8-16 GB de RAM (como busca híbrida leve, SQLite/BM25 ou embeddings quantizados) aplicados a um nicho brasileiro diferente de advocacia.
 
 ## O que evitar
 
-Propor testes locais medindo apenas acurácia sem teto de latência/custo e citar preços publicados sem o valor explícito no trecho conferido.
+Evitar artigos dependentes de DPU ou servidores dedicados, repetir escritórios de advocacia sob LGPD (rodada 023), propor teste desconectado do sinal descartado e citar créditos promocionais como preço.
 
 ## Pergunta a responder
 
-Qual técnica recente de RAG local barato ou modelo pequeno melhora qualidade em PT-BR sem ultrapassar latência aceitável em CPU comum e com alternativa paga comprovada?
+Qual técnica recente de RAG local realmente reduz RAM ou latência em notebook comum (8-16 GB), com peça aberta licenciada coerente com o sinal e alternativa paga em reais para um nicho brasileiro inédito?
 
 ## Motivos do último veredito
 
-- Aderente ao refoco de multiagentes, sem repetição, com todas as 3 fontes abertas e licença MIT conferida na API do GitHub.
-- Contraprova honesta expõe que o ganho de 9,2 pp só ocorre em esforço mínimo, mas o teste local ignora o custo/latência de 2,5x.
-- Fonte de preço aberta valida demanda de PMEs no WhatsApp, mas o trecho conferido não exibe os valores em reais citados.
-- Próximo passo verificável em PT-BR bem definido com 32 pares, mas falta verificar viabilidade de latência em máquina comum sem GPU.
+- Sinal central (ReTempo com DPU e 10M vetores) foge de RAG local barato e não roda em notebook comum brasileiro.
+- Contradição na direção: descarta o sinal para teste local, mas propõe testar AutoRAG sem relação com o mecanismo do artigo.
+- Ponte para o Brasil e público-alvo (escritórios de advocacia sob LGPD) repetem o mesmo recorte já usado na rodada 023.
+- Evidência de preço cita apenas crédito promocional de US$ 150 no MonoChat, sem plano recorrente em reais para o nicho.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

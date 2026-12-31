@@ -21,68 +21,68 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 11,
+   "julgamentos": 12,
    "aprovadas": 4,
-   "ajustes": 3,
+   "ajustes": 4,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O021",
+    "entrega": "O022",
     "veredito": "AJUSTAR",
     "nota": 6,
-    "quando": "2026-12-31 15:59:00",
-    "motivo": "Contradição central: promete execução local on-device, mas a peça técnica escolhida depende de Google Gemini API paga e Supabase."
+    "quando": "2026-12-31 18:58:26",
+    "motivo": "DANFE no Brasil raramente usa PDF/A-3 com XML embutido; jasy foca padrões europeus ZUGFeRD/XRechnung, criando desencaixe com o contexto brasileiro."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 12,
-   "aprovadas": 4,
+   "julgamentos": 13,
+   "aprovadas": 5,
    "ajustes": 7,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "026",
+    "entrega": "027",
     "veredito": "APROVADO",
     "nota": 8,
-    "quando": "2026-12-31 16:00:19",
-    "motivo": "Repositório pouco visível (398 estrelas), licença MIT conferida, fontes verificadas e experimento concreto com métrica e próximo passo."
+    "quando": "2026-12-31 18:59:38",
+    "motivo": "Repositório recente e pouco visível (vegaml) adere bem ao tema de modelos pequenos locais e tem licença Apache-2.0 conferida."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 12,
+   "julgamentos": 13,
    "aprovadas": 3,
-   "ajustes": 7,
+   "ajustes": 8,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "025",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-31 15:59:49",
-    "motivo": "Aderente ao refoco de multiagentes, sem repetição, com todas as 3 fontes abertas e licença MIT conferida na API do GitHub."
+    "entrega": "026",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-31 18:59:15",
+    "motivo": "Sinal central (ReTempo com DPU e 10M vetores) foge de RAG local barato e não roda em notebook comum brasileiro."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 13,
-   "aprovadas": 7,
+   "julgamentos": 14,
+   "aprovadas": 8,
    "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "026",
+    "entrega": "027",
     "veredito": "APROVADO",
-    "nota": 7,
-    "quando": "2026-12-31 15:59:24",
-    "motivo": "Artigo inédito sobre RAG com fonte aberta e verificada na rodada, sem repetição de rodadas anteriores."
+    "nota": 9,
+    "quando": "2026-12-31 18:58:49",
+    "motivo": "Artigo recente e inédito em modelos pequenos, com fonte verificada e resultado negativo bem fundamentado em números e intervalo de confiança."
    }
   },
   "arbitro": {
@@ -146,7 +146,8 @@
    "O018",
    "O019",
    "O020",
-   "O021"
+   "O021",
+   "O022"
   ],
   "garimpo": [
    "013",
@@ -160,7 +161,8 @@
    "023",
    "024",
    "025",
-   "026"
+   "026",
+   "027"
   ],
   "observatorio": [
    "012",
@@ -174,7 +176,8 @@
    "022",
    "023",
    "024",
-   "025"
+   "025",
+   "026"
   ],
   "universidade": [
    "013",
@@ -189,7 +192,8 @@
    "023",
    "024",
    "025",
-   "026"
+   "026",
+   "027"
   ],
   "arbitro": [
    "L013-O011",
