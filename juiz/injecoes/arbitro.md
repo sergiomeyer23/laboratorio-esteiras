@@ -1,4 +1,4 @@
-Injetado em: 2026-12-31 15:41:27 (Brasília)
+Injetado em: 2026-12-31 18:25:34 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===

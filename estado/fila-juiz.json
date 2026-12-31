@@ -555,5 +555,37 @@
    "agentes/lab-dores-br/rodadas/rodada-014.md"
   ],
   "quando": "2026-12-31 15:43:45"
+ },
+ {
+  "esteira": "oficina",
+  "entrega": "O022",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/022-4-direcao.md"
+  ],
+  "quando": "2026-12-31 18:25:34"
+ },
+ {
+  "esteira": "universidade",
+  "entrega": "027",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/027-20261231T2125Z.md"
+  ],
+  "quando": "2026-12-31 18:25:51"
+ },
+ {
+  "esteira": "observatorio",
+  "entrega": "026",
+  "arquivos": [
+   "agentes/observatorio/rodadas/026-20261231T2126Z.md"
+  ],
+  "quando": "2026-12-31 18:26:15"
+ },
+ {
+  "esteira": "garimpo",
+  "entrega": "027",
+  "arquivos": [
+   "agentes/garimpo/rodadas/027-20261231T2126Z.md"
+  ],
+  "quando": "2026-12-31 18:26:57"
  }
 ]

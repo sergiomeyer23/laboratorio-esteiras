@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 021
-Atualizado em: 2026-12-31 15:41:27 (Brasília)
+Última rodada examinada: 022
+Atualizado em: 2026-12-31 18:25:34 (Brasília)
 
-Rodada O021
-Produto alvo: Caixa Fácil MEI
+Rodada O022
+Produto alvo: Validador Fiscal NF-e/NFS-e
 
-Funcionalidade proposta: Importação de extrato bancário em PDF com extração e categorização automática das transações em despesa pessoal versus despesa do negócio, executada localmente com modelo on-device
+Funcionalidade proposta: Validação local em lote de DANFE em PDF/A-3 com XML embutido, conferindo presença de bloco Signature e extração do XML sem envio a serviço externo, para escritórios contábeis de São Paulo.
 
 ## Problema
-- Problema: MEI mistura despesas pessoais e empresariais no mesmo extrato bancário, dificultando a apuração do lucro real e a declaração correta do DAS
-- Fonte: https://github.com/Usmansagemode/daily-expenses-tracker — trecho conferido pelo código: "PDF import - Upload a bank statement and Gemini extracts transactions, parses amounts, and categorizes them"
+- Problema: Contadores de escritórios contábeis de pequeno porte em São Paulo recebem DANFE em PDF e precisam verificar integridade e presença da assinatura digital sem enviar arquivos a APIs pagas, mas ferramentas online exigem upload e não garantem privacidade dos documentos fiscais.
+- Fonte: https://github.com/jasy-pdf/jasy — trecho conferido pelo código: "No account, no upload, nothing leaves your machine."
 
 ## Quem paga
-- Quem paga: Microempreendedor Individual (MEI) que mistura despesas pessoais e empresariais no mesmo extrato bancário
-- Por que pagaria (hipótese): Precisa separar despesas para apurar lucro real e declarar corretamente o DAS, e já paga por apps de controle financeiro para MEI
-- Alternativa paga: Caixa MEI, app de controle financeiro para MEI
-- Preço publicado: R$ 19,90 /mês no plano mensal
-- Fonte: https://caixamei.app/planos — trecho conferido pelo código: "Mensal Comece hoje e cancele quando quiser. R$ 19,90 /mês"
+- Quem paga: Escritórios contábeis de pequeno porte em São Paulo
+- Por que pagaria (hipótese): Precisam validar NF-e em lote sem enviar arquivos a APIs pagas, garantindo privacidade dos documentos fiscais
+- Alternativa paga: TribControl — validação fiscal de NF-e em lote contra LC 214/2025 e notas técnicas
+- Preço publicado: não apurado
+- Fonte: https://tribcontrol.com.br/funcionalidades/validacao-nfe — trecho conferido pelo código: "Envie os arquivos XML das suas NF-e e o TribControl valida todas as notas em lote"
 
 ## Vantagem
-- Alternativa simples: Hoje o MEI confere cada linha do extrato manualmente e anota em planilha ou caderno, separando despesa pessoal de despesa do negócio.
-- Vantagem concreta: Automatiza a extração e classificação das transações do PDF do extrato localmente, reduzindo digitação e erros na apuração do lucro real e do DAS.
-- Maior risco: A extração pode falhar com layouts diferentes de extratos bancários ou categorizações ambíguas entre despesa pessoal e do negócio.
+- Alternativa simples: Hoje contadores abrem o DANFE no navegador e conferem visualmente a assinatura ou enviam o PDF a validadores online que exigem upload, expondo dados fiscais.
+- Vantagem concreta: Processamento 100% local em lote, sem upload e sem custo por documento, extraindo o XML embutido e verificando o bloco Signature diretamente no terminal, como o jasy faz sem Java.
+- Maior risco: O jasy valida padrões europeus ZUGFeRD e XRechnung, então pode não reconhecer a estrutura específica do DANFE brasileiro e exigir adaptação para ler o XML embutido.
 
 ## Viabilidade
-- Peça técnica: Usmansagemode/daily-expenses-tracker (https://github.com/Usmansagemode/daily-expenses-tracker)
+- Peça técnica: jasy-pdf/jasy (https://github.com/jasy-pdf/jasy)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-03-15, 8 estrelas
-- Execução: depende de serviço externo
-- Requisitos: Node.js v18+, pnpm, Supabase (banco de dados) e Google Gemini API key para extração de PDF
-- Menor versão para uma pessoa: A menor versão usaria o repositório base com Supabase e Gemini API para extração de transações de PDF, exigindo chave de API paga e banco hospedado.
-- Prazo (estimativa): 4 semana(s)
+- Atividade: último envio em 2026-12-22, 154 estrelas
+- Execução: local
+- Requisitos: Node.js e npm para instalar @jasy/e-invoice e usar npx @jasy/cli; sem headless browser ou Java
+- Menor versão para uma pessoa: Usar o CLI local do jasy para validar PDF/A-3 e extrair o XML embutido, conferindo a presença do bloco Signature sem enviar arquivos a serviço externo
+- Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 50 PDFs sintéticos de extrato bancário de MEI, cada um com 20 transações rotuladas (pessoal ou empresarial), totalizando 1000 transações
-- Saída esperada: lista de transações extraídas com data, descrição, valor e classificação pessoal/empresarial
-- Métrica: taxa de acerto da classificação pessoal versus empresarial sobre as transações extraídas
-- Meta de sucesso: acerto de classificação >= 85% e extração correta de campos >= 95%
-- Limite de reprovação: acerto de classificação < 70% ou extração correta de campos < 80%
+- Entrada: 20 DANFE em PDF/A-3 sintéticos gerados localmente (10 com XML embutido e bloco Signature válido, 10 sem XML ou com Signature ausente/corrompido), processados em lote pelo CLI do jasy
+- Saída esperada: para cada arquivo: status de validação PDF/A-3, presença/ausência do bloco Signature e XML embutido extraído quando disponível
+- Métrica: taxa de acerto na classificação de presença/ausência de Signature e extração correta do XML embutido
+- Meta de sucesso: acerto >= 90% (18 de 20 arquivos)
+- Limite de reprovação: acerto < 75% (15 de 20 arquivos)
 
 ## Decisão
 Decisão: PENDENTE
 
-- Motivo: A funcionalidade promete execução local/on-device, mas os requisitos e implementação dependem de Supabase e Google Gemini API (serviços externos pagos), contradizendo a diretriz de preferir execução local sem API paga; além disso, a alternativa paga citada (Caixa MEI) tem nome confusamente similar ao produto alvo.
-- Próximo passo verificável: Validar se a extração e classificação de transações podem ser realizadas 100% localmente sem API paga, refazendo os requisitos de forma consistente, antes de iniciar o experimento com os 50 PDFs sintéticos.
+- Motivo: A proposta atende a um nicho concreto e pode rodar localmente sem API paga, mas o risco de incompatibilidade do jasy com a estrutura do DANFE brasileiro exige validação empírica antes de recomendar. (Rebaixado pelo código: sem preço publicado que comprove gasto.)
+- Próximo passo verificável: Gerar os 20 DANFE em PDF/A-3 sintéticos descritos, executar o CLI do jasy em lote e registrar acerto na classificação de Signature e extração de XML, concluindo o teste quando 18 de 20 arquivos forem classificados corretamente.
 
-Feito: análise para Caixa Fácil MEI
+Feito: análise para Validador Fiscal NF-e/NFS-e
 Pendente: executar o próximo passo.
-Próxima tarefa: Validar se a extração e classificação de transações podem ser realizadas 100% localmente sem API paga, refazendo os requisitos de forma consistente, antes de iniciar o experimento com os 50 PDFs sintéticos.
+Próxima tarefa: Gerar os 20 DANFE em PDF/A-3 sintéticos descritos, executar o CLI do jasy em lote e registrar acerto na classificação de Signature e extração de XML, concluindo o teste quando 18 de 20 arquivos forem classificados corretamente.
 
 ## Páginas abertas nesta rodada
-- https://github.com/mativallej/ai-expense-tracker-n8n (GitHub, 2026-10-29)
-- https://github.com/gupta-ritik/ExpenseTracker (GitHub, 2026-11-26)
-- https://github.com/Usmansagemode/daily-expenses-tracker (GitHub, 2026-03-15)
-- https://github.com/yelinaung/expense-bot (GitHub, 2026-12-31)
-- https://caixamei.app/planos (Página web, sem data)
-- https://meicontroll.com (Página web, sem data)
-- https://www.balancinho.com.br (Página web, sem data)
+- https://github.com/ZUGFeRD/mustangproject (GitHub, 2026-12-31)
+- https://github.com/jasy-pdf/jasy (GitHub, 2026-12-22)
+- https://github.com/itplr-kosit/xrechnung-testsuite (GitHub, 2026-12-23)
+- https://github.com/horstoeko/invoicesuite (GitHub, 2026-12-31)
+- https://tribcontrol.com.br/funcionalidades/validacao-nfe (Página web, sem data)
+- https://www.tffiscal.com/pt/solutions/consulta-nfe.html (Página web, sem data)
+- https://aceleraapi.com.br/validador (Página web, sem data)

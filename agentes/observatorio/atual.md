@@ -1,49 +1,50 @@
-# Observatório · rodada 025
+# Observatório · rodada 026
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-31 15:42:17 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-31 18:26:15 (Brasília)
 
 ## Sinal
-- Em perguntas multi-hop, solvers homogeneos com agregador superaram votacao por 9,2 pontos percentuais ao custo de 2,5 vezes.
-- Fonte: https://arxiv.org/abs/2612.47592 — trecho conferido pelo código: "homogeneous solvers and an aggregator beat voting by 9.2 percentage points at 2.5 times the cost"
+- On-time answer rate sobe de 39.9% para 56.1% (ganho de 16.2 pp) com ReTempo versus LangChain mesmo quando LangChain compartilha retrieval; speedup médio de 1.76x em três modelos de geração.
+- Fonte: https://arxiv.org/abs/2612.47942 — trecho conferido pelo código: "raises the on-time answer rate from 39.9% to 56.1%"
 
 ## Consistência
-O sinal e pontual e depende da tarefa; a partir de esforco medio, nenhuma estrutura testada superou de forma confiavel a votacao em matematica ou perguntas.
+Pontual e condicionado: medido em índice de 10 milhões de vetores com retrieval em hardware físico e replay de trace de computação do modelo, não em ambiente local barato sem servidor dedicado; o ganho vem de agendamento deadline-aware e divisão CPU/DPU, não de redução de custo.
 
 ## Ponte para o Brasil
-Adoção local viável: o open-multi-agent roda self-hosted com Ollama/llama-server sem API paga, atendendo PMEs brasileiras que já contratam agentes de WhatsApp por R$ 8.000-25.000 de implementação e R$ 800-2.500 mensais.
+Advogados brasileiros precisam de sigilo profissional (OAB) e muitos escritórios pequenos não têm GPU nem budget para API paga; máquina típica é notebook com 8-16 GB RAM e CPU x86.
 
 ## Quem paga
-- Quem paga: PMEs brasileiras com 200+ atendimentos por mês via WhatsApp
-- Por que pagaria (hipótese): Elas já compram automação de atendimento com IA para reduzir carga operacional, então um ganho de 9,2 pontos em perguntas multi-hop pode justificar o custo de 2,5 vezes se o volume for alto.
-- Alternativa paga: Agente de WhatsApp com IA em plataforma semipronta com modelo de linguagem e integrações comuns
-- Preço publicado: R$ 8.000 – R$ 25.000 de implementação e R$ 800 – R$ 2.500 de operação mensal
-- Fonte: https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 — trecho conferido pelo código: "Agente de WhatsApp com IA Plataforma semipronta + modelo de linguagem"
+- Quem paga: escritórios de advocacia de médio porte que precisam responder clientes sobre processos com base em documentos internos sob LGPD
+- Por que pagaria (hipótese): dados processuais são sensíveis e não podem ser enviados a APIs externas; um RAG local evita vazamento e atende prazos processuais
+- Alternativa paga: MonoChat Growth (base de conhecimento com RAG e VectorDB)
+- Preço publicado: US$ 150 de crédito para o primeiro mês de Growth
+- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
 
 ## Peça aberta para teste local
-- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-24, 7210 estrelas
+- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-31, 6437 estrelas
 
 ## Contraprova
-O ganho de 9,2 pontos ocorre apenas em multi-hop QA com esforço mínimo do gpt-5-nano; o próprio paper mostra que de esforço médio em diante nenhuma estrutura testada bate votação, e não há evidência publicada desse ganho em atendimento real em português.
+Não há evidência de escritório brasileiro usando DPU ou serving deadline-aware como ReTempo; AutoRAG (Apache-2.0) já faz RAG local sem Docker, mas sem agendamento por prazo nem medição de on-time answer rate.
 
 ## Direção
-APTO para teste local
+DESCARTADO para teste local
 
-- Pergunta verificável: Em 32 pares de perguntas multi-hop em português sobre disponibilidade de profissionais e convênios em clínicas, solvers homogêneos com agregador superam votação por pelo menos 3 pontos percentuais?
-- Próximo passo verificável: Clonar o repositório, rodar o demo local sem API key e adaptar o harness para 32 pares de perguntas em português comparando agregador versus votação, considerando concluído se a diferença for ≥3 pp com intervalo de confiança publicado.
+- Pergunta verificável: Um notebook de 8 GB RAM rodando AutoRAG consegue responder em até 10 s sobre um corpus de 500 PDFs jurídicos em português sem API paga?
+- Próximo passo verificável: Clonar AutoRAG, indexar 50 PDFs de contratos em português e medir tempo de resposta e acurácia em 20 perguntas; critério de conclusão é relatório com mediana de latência e taxa de acerto.
 
-Feito: rodada 025 de Observatório
+Feito: rodada 026 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Clonar o repositório, rodar o demo local sem API key e adaptar o harness para 32 pares de perguntas em português comparando agregador versus votação, considerando concluído se a diferença for ≥3 pp com intervalo de confiança publicado.
+Próxima tarefa: Clonar AutoRAG, indexar 50 PDFs de contratos em português e medir tempo de resposta e acurácia em 20 perguntas; critério de conclusão é relatório com mediana de latência e taxa de acerto.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47592 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
-- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
-- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2026-12-24)
-- https://github.com/langroid/langroid (GitHub, 2026-12-30)
+- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47942 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47207 (arXiv, 2026-12-29)
+- https://pt.fastbots.ai/knowledge-base-chatbot (Página web, sem data)
+- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
+- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
+- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2026-12-31)
+- https://github.com/u14app/neo-chat (GitHub, 2026-12-20)

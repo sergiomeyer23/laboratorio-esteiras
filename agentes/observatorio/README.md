@@ -18,7 +18,7 @@ Acompanhar sinais e tendências nos três temas do refoco e avaliar se fazem sen
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-31 15:42:17, rodada gravada (025 agentes e multiagentes).
+Situação: ativa. Última execução: 2026-12-31 18:26:15, rodada gravada (026 RAG local barato).
 
 ## Régua aplicada pelo juiz
 
@@ -30,7 +30,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 18 entrega(s)
+- [rodadas/](rodadas/): 19 entrega(s)
 - [indice.md](indice.md): índice das rodadas
 - [descartes/](descartes/): testes iniciais descartados, fora do histórico válido
 
@@ -38,8 +38,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-31 15:59:24 | [025](../../juiz/vereditos/observatorio-025-20261231T155924.md) | APROVADO | 8 | Aderente ao refoco de multiagentes, sem repetição, com todas as 3 fontes abertas e licença MIT conferida na API do GitHub. |
 | 2026-12-31 01:00:02 | [024](../../juiz/vereditos/observatorio-024-20261231T010002.md) | AJUSTAR | 6 | Aderente ao refoco de modelos pequenos e com todas as 3 URLs abertas e verificadas na rodada. |
 | 2026-12-30 22:00:41 | [023](../../juiz/vereditos/observatorio-023-20261230T220041.md) | APROVADO | 8 | Entrega aderente ao refoco de RAG local barato, com achado inédito na esteira e todas as três fontes abertas e conferidas. |
 | 2026-12-30 19:00:48 | [022](../../juiz/vereditos/observatorio-022-20261230T190048.md) | AJUSTAR | 7 | Dentro do refoco de agentes, com todas as 3 fontes abertas na rodada, peça MIT conferida e próximo passo local verificável. |
 | 2026-12-30 16:00:15 | [021](../../juiz/vereditos/observatorio-021-20261230T160015.md) | AJUSTAR | 6 | Sinal tem incoerência numérica ao afirmar ganho de 15,4 pontos percentuais de 6,8% para 63,6% (diferença real de 56,8 pp). |
-| 2026-12-30 00:39:29 | [020](../../juiz/vereditos/observatorio-020-20261230T003929.md) | APROVADO | 8 | Aderente ao refoco em RAG local barato, com todas as 3 fontes abertas na rodada, trechos verificados e sem repetição de rodadas anteriores. |

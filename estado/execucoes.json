@@ -1,10 +1,10 @@
 {
  "garimpo": {
-  "quando": "2026-12-31 15:43:00",
+  "quando": "2026-12-31 18:26:57",
   "resultado": "rodada gravada",
-  "detalhe": "026 RAG local barato",
+  "detalhe": "027 modelos pequenos e provedores gratuitos",
   "arquivos": [
-   "agentes/garimpo/rodadas/026-20261231T1843Z.md"
+   "agentes/garimpo/rodadas/027-20261231T2126Z.md"
   ],
   "freeai": [
    {
@@ -12,141 +12,141 @@
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
     "segundos": 11.1,
-    "tokens": 4794
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 7.3,
-    "tokens": 4413
+    "tokens": 4242
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
     "segundos": 4.7,
-    "tokens": 2335
+    "tokens": 2737
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 3.3,
-    "tokens": 2457
+    "segundos": 4.6,
+    "tokens": 1993
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.6,
+    "tokens": 2003
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 7.9,
+    "tokens": 2745
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
     "segundos": 4.1,
-    "tokens": 2520
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 5.3,
-    "tokens": 1432
+    "tokens": 2026
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 42.7
+  "segundos": 41.8
  },
  "laboratorio": {
-  "quando": "2026-12-31 15:40:41",
+  "quando": "2026-12-31 18:24:47",
   "resultado": "pulado",
-  "detalhe": "FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://www.techtudo.com.br/guia/2026/06/quanto-custa-usar-ia-em-2026-co",
+  "detalhe": "FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://empresadigital.pt/servicos/inteligencia-artificial/assistente-ia",
   "arquivos": [],
   "freeai": [
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 8.5,
-    "tokens": 3758
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 6.3,
-    "tokens": 3326
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 5.3,
-    "tokens": 3248
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 4.0,
-    "tokens": 3145
-   }
-  ],
-  "diretriz_injetada": true,
-  "segundos": 34.2
- },
- "oficina": {
-  "quando": "2026-12-31 15:41:27",
-  "resultado": "rodada fechada",
-  "detalhe": "O021 Caixa Fácil MEI",
-  "arquivos": [
-   "agentes/oficina-ia/rodadas/021-4-direcao.md"
-  ],
-  "freeai": [
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 7.0,
-    "tokens": 4246
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 5.8,
-    "tokens": 4276
+    "segundos": 6.9,
+    "tokens": 3774
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
     "segundos": 4.4,
-    "tokens": 1720
+    "tokens": 2647
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 4.0,
-    "tokens": 1876
+    "segundos": 4.1,
+    "tokens": 2776
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 6.9,
-    "tokens": 2262
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 9.8,
-    "tokens": 2406
+    "segundos": 5.7,
+    "tokens": 2818
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 46.2
+  "segundos": 31.9
+ },
+ "oficina": {
+  "quando": "2026-12-31 18:25:34",
+  "resultado": "rodada fechada",
+  "detalhe": "O022 Validador Fiscal NF-e/NFS-e",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/022-4-direcao.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 10.8,
+    "tokens": 4229
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 5.7,
+    "tokens": 3712
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 7.5,
+    "tokens": 2278
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.2,
+    "tokens": 1819
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.5,
+    "tokens": 1987
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 3.5,
+    "tokens": 1645
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 47.4
  },
  "arbitro": {
-  "quando": "2026-12-31 15:41:27",
+  "quando": "2026-12-31 18:25:34",
   "resultado": "sem confronto",
   "detalhe": "faltam entregas novas dos dois lados",
   "arquivos": [],
@@ -155,70 +155,70 @@
   "segundos": 0.0
  },
  "universidade": {
-  "quando": "2026-12-31 15:41:43",
+  "quando": "2026-12-31 18:25:51",
   "resultado": "rodada gravada",
-  "detalhe": "026 RAG local barato",
+  "detalhe": "027 modelos pequenos e provedores gratuitos",
   "arquivos": [
-   "agentes/universidade-ia/rodadas/026-20261231T1841Z.md"
+   "agentes/universidade-ia/rodadas/027-20261231T2125Z.md"
   ],
   "freeai": [
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 5.5,
-    "tokens": 2639
+    "segundos": 4.5,
+    "tokens": 3104
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.0,
+    "tokens": 1340
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 7.5,
+    "tokens": 1794
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 16.4
+ },
+ "observatorio": {
+  "quando": "2026-12-31 18:26:15",
+  "resultado": "rodada gravada",
+  "detalhe": "026 RAG local barato",
+  "arquivos": [
+   "agentes/observatorio/rodadas/026-20261231T2126Z.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.5,
+    "tokens": 2600
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
     "segundos": 4.5,
-    "tokens": 1221
+    "tokens": 2945
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 5.1,
-    "tokens": 1182
+    "segundos": 8.5,
+    "tokens": 2711
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 15.6
- },
- "observatorio": {
-  "quando": "2026-12-31 15:42:17",
-  "resultado": "rodada gravada",
-  "detalhe": "025 agentes e multiagentes",
-  "arquivos": [
-   "agentes/observatorio/rodadas/025-20261231T1842Z.md"
-  ],
-  "freeai": [
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 6.5,
-    "tokens": 2862
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 7.7,
-    "tokens": 3884
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 11.8,
-    "tokens": 3135
-   }
-  ],
-  "diretriz_injetada": true,
-  "segundos": 34.5
+  "segundos": 24.5
  },
  "dores": {
   "quando": "2026-12-31 15:43:45",

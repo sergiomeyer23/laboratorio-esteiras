@@ -19,7 +19,7 @@ Encontrar projetos de IA que uma pessoa sozinha, com pouco dinheiro e computador
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-31 15:40:41, pulado (FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://www.techtudo.com.br/guia/2026/06/quanto-custa-usar-ia-em-2026-co).
+Situação: ativa. Última execução: 2026-12-31 18:24:47, pulado (FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://empresadigital.pt/servicos/inteligencia-artificial/assistente-ia).
 
 ## Régua aplicada pelo juiz
 
