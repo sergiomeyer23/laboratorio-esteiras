@@ -19,3 +19,4 @@
 - O018 | Ditado Técnico | Lista de vocabulário técnico por especialidade (ex.: radiologia), lida pelo Whisper/Parakeet durante a transcrição local para reduzir erros em termos como 'atel | RECOMENDAR TESTE
 - O019 | Reposição de Estoque | Simulador local de cenários de reposição que testa diferentes quantidades de pedido contra o histórico de vendas e calcula impacto em custo, ruptura e desperdíc | RECOMENDAR TESTE
 - O020 | Mercavel | Digitalizar NFC-e de fornecedores locais e normalizar o preço por quilo, litro ou unidade para comparar o custo de reposição entre atacadistas da cidade. | PENDENTE
+- O021 | Caixa Fácil MEI | Importação de extrato bancário em PDF com extração e categorização automática das transações em despesa pessoal versus despesa do negócio, executada localmente  | PENDENTE

@@ -1,37 +1,37 @@
-# Universidade IA · rodada 025
+# Universidade IA · rodada 026
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-31 00:43:55 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-31 15:41:43 (Brasília)
 
 ## Triagem
-- Artigo: HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs (preprint arXiv, 2026-12-29)
-- Proposta: O artigo propõe o HYPER-MACNET, um framework de hipergrafo consciente da tarefa que coordena agentes LLM em subtarefas acopladas por dependências e restrições compartilhadas, com roteador determinístico por hiperaresta e verificações de consistência entre predecessores.
-- Fonte: https://arxiv.org/abs/2612.46302 — trecho conferido pelo código: "joint collaboration achieves a constraint satisfaction rate of 73.3% versus 40.7%"
+- Artigo: ReTempo: Deadline-Aware RAG Serving with Shared Retrieval over Evolving Knowledge Bases (preprint arXiv, 2026-12-30)
+- Proposta: O artigo propõe o ReTempo, um sistema de serving de RAG sensível a prazos que compartilha recuperação sobre bases de conhecimento em evolução e divide scans entre CPU e DPU. Ele usa previsão de impacto de publicação, otimização de horizonte rolante e poda para melhorar completude e pontualidade das respostas.
+- Fonte: https://arxiv.org/abs/2612.47942 — trecho conferido pelo código: "ReTempo achieves end-to-end speedups of up to 16.66x over LangChain and 17.62x over RoutIR."
 
 ## Método
-- Conjunto de teste: 50 complex planning tasks, o benchmark CLM de 110 tarefas e três benchmarks padrão.
-- Métrica: Taxa de satisfação de restrições, mean rank, macro-average score e concordância NDCG@3.
-- Resultado: 73.3% vs 40.7% (32.56 pontos percentuais) em satisfação de restrições; mean rank 1.34 vs 3.15 no CLM; macro-average 70.35 vs 66.32; concordância LLM-humano de 81.9% em NDCG@3.
-- Referência: Um matched pairwise replacement para satisfação de restrições e o baseline mais forte avaliado para rank e macro-average.
-- Risco de contaminação: Não informado no resumo; o risco provável não pode ser avaliado sem detalhes de divisão e deduplicação dos dados.
+- Conjunto de teste: não informado no resumo (índice de 10 milhões de vetores, replay de trace e hardware físico)
+- Métrica: speedup end-to-end e taxa de respostas no prazo (on-time answer rate)
+- Resultado: speedups de até 16.66x sobre LangChain e 17.62x sobre RoutIR; com compartilhamento equivalente, speedup médio de 1.76x e taxa de respostas no prazo de 39.9% para 56.1%
+- Referência: LangChain e RoutIR
+- Risco de contaminação: O resumo não aborda contaminação; risco provável de viés por replay de trace e hardware físico, além de benchmark não nomeado.
 
 ## Aplicação
-- Tarefa no Brasil: Planejamento de rotas de entrega com restrições de janela de tempo em frota pequena
-- Recurso: LLM open-source local e servidor com 16 GB RAM
-- Quando o ganho some: Ganho desaparece quando tarefas são independentes ou com poucas restrições
-- Alternativa simples: Heurística greedy de ordenação por proximidade
+- Tarefa no Brasil: Atendimento de perguntas sobre legislação municipal usando base de 10 mil documentos em CPU única
+- Recurso: CPU e índice vetorial local sem DPU
+- Quando o ganho some: Sem DPU e abaixo de 10 milhões de vetores, o speedup de 16,66x não se repete
+- Alternativa simples: LangChain com cache de retrieval compartilhado entre requisições
 
 ## Parecer
-APTO (confiança média)
+DESCARTADO (confiança alta)
 
-- Próximo passo verificável: Implementar protótipo com 10 rotas reais e medir satisfação de restrições
+- Próximo passo verificável: Medir on-time answer rate com LangChain baseline em 100 consultas e comparar com 56,1% relatado
 
-Feito: rodada 025 de Universidade IA
+Feito: rodada 026 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: Implementar protótipo com 10 rotas reais e medir satisfação de restrições
+Próxima tarefa: Medir on-time answer rate com LangChain baseline em 100 consultas e comparar com 56,1% relatado
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47592 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.46302 (arXiv, 2026-12-29)
-- https://arxiv.org/abs/2612.38990 (arXiv, 2026-12-23)
+- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47942 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47207 (arXiv, 2026-12-29)

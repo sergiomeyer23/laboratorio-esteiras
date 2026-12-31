@@ -1,44 +1,44 @@
-# Lab Dores BR · execução 013
+# Lab Dores BR · execução 014
 
-Público: lojista de varejo
-Gerado em: 2026-12-30 21:31:18 (Brasília)
+Público: oficina mecânica
+Gerado em: 2026-12-31 15:43:45 (Brasília)
 
 ## Dor
-- Tarefa: preencher manualmente checklist de rotinas diárias de abertura e fechamento da loja
-- Custo para o negócio: tarefas importantes podem ser esquecidas e tempo da equipe desperdiçado
-- Fonte: https://www.checklistfacil.com/recursos/mr-checklist-varejo — trecho conferido pelo código: "Sem processos padronizados, tarefas importantes podem ser esquecidas"
+- Tarefa: registrar manualmente cada retorno de veículo como ordem de serviço
+- Custo para o negócio: horas do mecânico refazendo serviço e perda de confiança do cliente, sem visibilidade do volume real
+- Fonte: https://bruningsistemas.com.br/retrabalho-na-oficina-mecanica — trecho conferido pelo código: "o carro que volta entra como um serviço “sem custo” ou nem entra no sistema"
 
 ## Quem paga
-- Quem paga: lojista de varejo com operação física que já investe em software de gestão para padronizar rotinas de abertura e fechamento
-- Por que pagaria (hipótese): porque tarefas importantes podem ser esquecidas e o tempo da equipe desperdiçado sem processos padronizados
-- Alternativa paga: sistema ERP para varejo, categoria que inclui gestão de rotinas da loja
-- Preço publicado: planos da categoria começam em R$ 59,90 por mês, com valor mediano em torno de R$ 119 por mês em 2026
-- Fonte: https://lojistapro.com.br/blog/gestao-de-estoque/fatores-que-influenciam-o-preco-de-um-sistema-erp-para-varejo — trecho conferido pelo código: "planos da categoria começam em R$ 59,90 por mês"
+- Quem paga: Oficinas mecânicas brasileiras que já assinam sistemas de gestão para controle de OS e histórico por placa
+- Por que pagaria (hipótese): Para registrar cada retorno como OS e ter visibilidade do volume real de retrabalho, reduzindo horas do mecânico e perda de confiança do cliente
+- Alternativa paga: Sistema de gestão para oficina mecânica Garage (oficina.app)
+- Preço publicado: R$73,90/mês (Essential) e R$99,90 (Premium)
+- Fonte: https://oficina.app/quanto-custa-sistema-para-oficina — trecho conferido pelo código: "O Garage começa em R$73,90/mês (Essential) e R$99,90 (Premium)"
 
 ## Vantagem
-- Alternativa simples: Hoje a equipe provavelmente marca as rotinas em papel ou planilha impressa, o que pode gerar esquecimento e falta de histórico organizado.
-- Vantagem concreta: O modelo gratuito padroniza as inspeções de abertura, funcionamento e fechamento, distribui responsabilidades e mantém histórico sem exigir um ERP pago.
-- Maior risco: A principal adocao e tecnica e humana: se a equipe nao preencher consistentemente, a planilha vira apenas um arquivo esquecido.
+- Alternativa simples: Hoje o carro que volta entra como serviço "sem custo" ou nem entra no sistema, e o retorno é resolvido no improviso.
+- Vantagem concreta: Registrar cada retorno como OS vinculada ao serviço anterior permite saber quantas horas a equipe gastou refazendo e separar retrabalho de defeito diferente.
+- Maior risco: Sem disciplina de registro, o retorno continua virando opinião e ninguém enxerga o volume real de retrabalho.
 
 ## Experimento
-- Entrada: 30 tarefas sintéticas de abertura e fechamento de loja (ex.: ligar luzes, conferir caixa, limpar vitrine) distribuídas entre 3 funcionários em 5 turnos
-- Saída esperada: checklist preenchido com status de cada item e responsável
-- Métrica: taxa de itens concluídos no checklist por turno
-- Meta de sucesso: >= 95% dos itens marcados como concluídos em cada turno
-- Limite de reprovação: < 80% dos itens concluídos ou mais de 3 itens esquecidos por turno
+- Entrada: 100 ordens de serviço sintéticas de retorno, cada uma com OS anterior, reclamação, mecânico e horas gastas
+- Saída esperada: relatório com horas totais de retrabalho e contagem de retornos classificados como retrabalho ou defeito diferente
+- Métrica: percentual de retornos corretamente classificados como retrabalho versus defeito diferente
+- Meta de sucesso: acerto >= 90% na classificação e 100% das horas registradas
+- Limite de reprovação: acerto < 75% ou mais de 10% das horas não registradas
 
 ## Decisão
 Decisão: INVESTIGAR
 
-- Motivo: Dor concreta de checklist manual com alternativa paga (ERP a partir de R$ 59,90/mês) e experimento com métrica e meta definidas.
-- Próximo passo verificável: Executar piloto de 2 semanas em 1 loja física medindo taxa de itens concluídos por turno; critério de conclusão: >= 95% em pelo menos 80% dos turnos.
+- Motivo: Há dor concreta de retrabalho sem visibilidade do volume real e alternativa paga com preço publicado.
+- Próximo passo verificável: Gerar 100 ordens de serviço sintéticas de retorno com OS anterior, reclamação, mecânico e horas, rodar a classificação e validar acerto >= 90% e 100% das horas registradas.
 
 Feito: dor levantada
 Pendente: executar o próximo passo.
-Próxima tarefa: Executar piloto de 2 semanas em 1 loja física medindo taxa de itens concluídos por turno; critério de conclusão: >= 95% em pelo menos 80% dos turnos.
+Próxima tarefa: Gerar 100 ordens de serviço sintéticas de retorno com OS anterior, reclamação, mecânico e horas, rodar a classificação e validar acerto >= 90% e 100% das horas registradas.
 
 ## Páginas abertas nesta rodada
-- https://www.checklistfacil.com/recursos/mr-checklist-varejo (Página web, sem data)
-- https://lojistapro.com.br/blog/gestao-de-estoque/fatores-que-influenciam-o-preco-de-um-sistema-erp-para-varejo (Página web, sem data)
-- https://github.com/munuhee/sales-and-inventory-management (GitHub, 2026-12-30)
-- https://github.com/PplCallMeSk-15/Grocery-Pos-Desktop (GitHub, 2026-09-16)
+- https://bruningsistemas.com.br/retrabalho-na-oficina-mecanica (Página web, sem data)
+- https://oficina.app/quanto-custa-sistema-para-oficina (Página web, sem data)
+- https://autoflowapp.com.br/planos (Página web, sem data)
+- https://github.com/ZohaibCodez/bayflow-auto-repair-shop-management (GitHub, 2026-10-10)

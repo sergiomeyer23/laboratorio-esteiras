@@ -19,7 +19,7 @@ Encontrar projetos de IA que uma pessoa sozinha, com pouco dinheiro e computador
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-31 00:42:43, rodada fechada (rodada 026, tema agentes de IA para automação de tarefas repetitivas).
+Situação: ativa. Última execução: 2026-12-31 15:40:41, pulado (FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://www.techtudo.com.br/guia/2026/06/quanto-custa-usar-ia-em-2026-co).
 
 ## Régua aplicada pelo juiz
 
@@ -44,8 +44,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-31 00:57:32 | [026](../../juiz/vereditos/laboratorio-026-20261231T005732.md) | AJUSTAR | 7 | Peça MIT verificada e aderente ao tema de agentes de automação, sem repetir achados anteriores e com experimento concreto. |
 | 2026-12-30 21:58:38 | [025](../../juiz/vereditos/laboratorio-025-20261230T215838.md) | AJUSTAR | 7 | Tema aderente, licença MIT conferida, fontes abertas na rodada e experimento bem definido com metas claras. |
 | 2026-12-30 18:58:51 | [024](../../juiz/vereditos/laboratorio-024-20261230T185851.md) | AJUSTAR | 6 | Contradição interna: Viabilidade informa licença MIT conferida na API do GitHub, mas Decisão afirma que a licença não foi informada. |
 | 2026-12-30 15:58:32 | [023](../../juiz/vereditos/laboratorio-023-20261230T155832.md) | AJUSTAR | 6 | Preço citado do AgilDoc GED não consta na fonte aberta, comprometendo a evidência de quem paga e exigindo correção prévia. |
 | 2026-12-30 00:37:56 | [022](../../juiz/vereditos/laboratorio-022-20261230T003756.md) | APROVADO | 8 | Aderente ao tema de reposição de estoque, com licença MIT conferida, fontes verificadas e experimento claro com métrica MAPE e limite de reprovação. |
-| 2026-12-29 23:45:05 | [021](../../juiz/vereditos/laboratorio-021-20261229T234505.md) | APROVADO | 8 | Aderente ao tema de transcrição em português, com licença MIT conferida e todas as URLs citadas abertas na rodada. |

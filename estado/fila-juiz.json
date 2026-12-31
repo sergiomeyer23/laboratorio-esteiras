@@ -515,5 +515,45 @@
    "agentes/garimpo/rodadas/025-20261231T0345Z.md"
   ],
   "quando": "2026-12-31 00:45:00"
+ },
+ {
+  "esteira": "oficina",
+  "entrega": "O021",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/021-4-direcao.md"
+  ],
+  "quando": "2026-12-31 15:41:27"
+ },
+ {
+  "esteira": "universidade",
+  "entrega": "026",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/026-20261231T1841Z.md"
+  ],
+  "quando": "2026-12-31 15:41:43"
+ },
+ {
+  "esteira": "observatorio",
+  "entrega": "025",
+  "arquivos": [
+   "agentes/observatorio/rodadas/025-20261231T1842Z.md"
+  ],
+  "quando": "2026-12-31 15:42:17"
+ },
+ {
+  "esteira": "garimpo",
+  "entrega": "026",
+  "arquivos": [
+   "agentes/garimpo/rodadas/026-20261231T1843Z.md"
+  ],
+  "quando": "2026-12-31 15:43:00"
+ },
+ {
+  "esteira": "dores",
+  "entrega": "014",
+  "arquivos": [
+   "agentes/lab-dores-br/rodadas/rodada-014.md"
+  ],
+  "quando": "2026-12-31 15:43:45"
  }
 ]
