@@ -18,7 +18,7 @@ Propor uma funcionalidade testável por rodada para um dos 5 produtos: Caixa Fá
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-30 18:24:29, rodada fechada (O018 Ditado Técnico).
+Situação: ativa. Última execução: 2026-12-30 21:28:31, rodada fechada (O019 Reposição de Estoque).
 
 ## Régua aplicada pelo juiz
 
@@ -30,7 +30,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 18 entrega(s)
+- [rodadas/](rodadas/): 19 entrega(s)
 - [vistas.md](vistas.md): funcionalidades já propostas
 - [resumos/](resumos/): histórico de resumos
 
@@ -38,8 +38,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-30 18:59:23 | [O018](../../juiz/vereditos/oficina-O018-20261230T185923.md) | APROVADO | 8 | Funcionalidade concreta para Ditado Técnico, com licença MIT conferida, execução local viável para uma pessoa e experimento com métrica, meta e limite claros. |
 | 2026-12-30 15:59:04 | [O017](../../juiz/vereditos/oficina-O017-20261230T155904.md) | APROVADO | 9 | Funcionalidade inédita para produto existente, com execução local offline e experimento claro contendo métrica, meta e limite de reprovação. |
 | 2026-12-30 00:38:25 | [O016](../../juiz/vereditos/oficina-O016-20261230T003825.md) | APROVADO | 8 | Funcionalidade única e bem ligada ao Caixa Fácil MEI, viável para uma pessoa rodar localmente no navegador sem API paga. |
 | 2026-12-29 23:45:30 | [O015](../../juiz/vereditos/oficina-O015-20261229T234530.md) | AJUSTAR | 6 | Desalinhamento B2B/B2C: funcionalidade mira donos de mercadinhos, mas quem paga e a alternativa paga (AíPerto Pro) são de consumidores finais. |
 | 2026-12-29 19:14:53 | [O014](../../juiz/vereditos/oficina-O014-20261229T191453.md) | REPROVAR | 1 | Produto alvo é Reposição de Estoque, mas propõe validação XML de NF-e sem relação com o produto. |
-| 2026-12-29 19:12:17 | [O013](../../juiz/vereditos/oficina-O013-20261229T191217.md) | REPROVAR | 1 | Falta experimento estruturado com métrica, meta e limite de reprovação explícitos para a funcionalidade do Ditado Técnico. |

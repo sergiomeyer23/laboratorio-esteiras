@@ -1,30 +1,30 @@
-Injetado em: 2026-12-30 15:28:57 (Brasília)
+Injetado em: 2026-12-30 21:30:27 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Lab Dores BR
 
-Atualizado em: 2026-12-29 23:47:41 (Brasília), após julgar a entrega 011: APROVADO (nota 8/10)
+Atualizado em: 2026-12-30 16:01:56 (Brasília), após julgar a entrega 012: AJUSTAR (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar dores operacionais pagas em outro nicho de pequeno negócio brasileiro, trazendo preço de ferramenta pontual (ou add-on/planilha paga) e recorte executável por uma pessoa sozinha.
+Comprovar quanto pequenos lojistas virtuais brasileiros pagam especificamente por apps de integração, ERP leve ou automação de status de pedido (ex.: Bling, Tiny, loja de apps Nuvemshop).
 
 ## O que evitar
 
-Usar preço de ERP completo como proxy de dor isolada, repetir oficina mecânica ou contabilidade e inverter critérios de sucesso/reprovação no experimento.
+Usar o preço da plataforma de loja virtual como prova de pagamento pela dor, propor integrações amplas de CRM+ERP ou contradizer na Decisão os dados já apurados.
 
 ## Pergunta a responder
 
-Qual tarefa repetitiva em um pequeno negócio brasileiro já gera gasto direto em planilha, robô ou ferramenta pontual que uma pessoa sozinha consiga substituir com um microproduto simples?
+Quanto um pequeno lojista brasileiro paga hoje por mês em apps ou conectores para evitar cadastro duplicado e consulta manual de status de pedido?
 
 ## Motivos do último veredito
 
-- Dor concreta e repetitiva de pequenos escritórios contábeis brasileiros, com fontes reais abertas na rodada e sem repetição.
-- Preço de R$ 597/mês refere-se a sistema contábil completo, não a ferramenta pontual para organização e envio de relatórios.
-- Recorte para uma pessoa sozinha ficou amplo ao propor integração geral entre sistemas, sem definir solução mínima viável.
-- Experimento inverte a métrica: usa >= 5 etapas como limite de reprovação, mas também como gatilho para validar protótipo.
+- Contradição interna: 'Quem paga' cita preço da LojaVirtual, mas 'Decisão' afirma que o preço não foi apurado e manda verificá-lo.
+- O preço citado (R$ 39–299/mês) é da plataforma de loja virtual, não de uma ferramenta paga que resolva a dor de integração.
+- Integrar loja virtual, CRM e ERP para equipe multicanal é amplo demais para uma pessoa sozinha sem recorte de microferramenta.
+- As duas fontes citadas são reais e foram abertas na rodada, e a dor não repete as rodadas anteriores.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

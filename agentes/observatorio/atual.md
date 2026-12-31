@@ -1,49 +1,50 @@
-# Observatório · rodada 022
+# Observatório · rodada 023
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-30 18:25:28 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2026-12-30 21:29:42 (Brasília)
 
 ## Sinal
-- Em 50 tarefas complexas de planejamento, a colaboração conjunta elevou a taxa de satisfação de restrições de 40,7% para 73,3%, um ganho de 32,56 pontos percentuais.
-- Fonte: https://arxiv.org/abs/2612.46302 — trecho conferido pelo código: "joint collaboration achieves a constraint satisfaction rate of 73.3% versus 40.7%"
+- A diferença de accuracy pode reverter de +14-16 pontos (Mem0) para +6-7 pontos (recuperação plana) quando os tokens usados para construir a memória são contabilizados
+- Fonte: https://arxiv.org/abs/2612.43880 — trecho conferido pelo código: "At equal evidence tokens, Mem0's memories were 14 to 16 points more accurate than flat retrieval"
 
 ## Consistência
-O sinal é pontual no benchmark CLM e mais explicado pela coordenação por hipergrafo dependência-aware do que por colaboração em pares.
+consistente no experimento auditado com 400 perguntas LoCoMo, explicado pela contagem de tokens e pelo rigor do juiz
 
 ## Ponte para o Brasil
-O sinal exige coordenação entre agentes com restrições acopladas; no Brasil, isso se encaixa em obrigações acessórias (SPED/eSocial/DCTFWeb) de escritórios de contabilidade, onde prazos, regras fiscais e dados de folha interagem. A adoção depende de modelos com bom PT-BR e execução local (Ollama/vLLM), já suportada pelos runtimes open-source citados, sem exigir API paga.
+Escritórios de advocacia de médio porte (10-50 advogados) no Brasil lidam com contratos e jurisprudência confidenciais sob a LGPD, têm laptops comuns sem GPU dedicada e precisam de busca offline; o português e a escala local tornam a indexação on-device viável, mas exigem validação da acurácia real.
 
 ## Quem paga
-- Quem paga: PMEs brasileiras com 200+ atendimentos por mês via WhatsApp
-- Por que pagaria (hipótese): essas empresas já contratam agentes de WhatsApp com IA para triagem e atendimento, pagando mensalidade recorrente de operação
-- Alternativa paga: Agente de WhatsApp com IA (plataforma semipronta + modelo de linguagem + integrações comuns)
-- Preço publicado: R$ 800 – R$ 2.500 de operação mensal (implementação R$ 8.000 – R$ 25.000)
-- Fonte: https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 — trecho conferido pelo código: "Agente de WhatsApp com IA Plataforma semipronta + modelo de linguagem"
+- Quem paga: escritórios brasileiros de advocacia ou contabilidade que precisam responder clientes com base em políticas e documentos internos
+- Por que pagaria (hipótese): para ter um assistente que responde apenas a partir dos documentos cadastrados, com citação obrigatória e logs completos para operações sensíveis sob LGPD
+- Alternativa paga: Ansora, chatbot de IA treinado nos documentos da empresa
+- Preço publicado: Basic R$ 149 /mês; Pro R$ 349 /mês; Max R$ 699 /mês
+- Fonte: https://ansora.com.br — trecho conferido pelo código: "Basic R$ 149 /mês Para começar com um chatbot e poucas páginas."
 
 ## Peça aberta para teste local
-- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-24, 7209 estrelas
+- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-30, 6383 estrelas
 
 ## Contraprova
-Já existem ERPs contábeis no Brasil (Conta Azul, Omie, Domínio) que automatizam partes isoladas, mas não há benchmark publicado de coordenação multiagente com restrições acopladas em tarefas contábeis brasileiras; a evidência do ganho de 32,56 pp vem apenas de 50 tarefas genéricas de planejamento em inglês.
+Já existe no Brasil o Ansora, chatbot de IA treinado nos documentos da empresa com planos publicados de R$ 149 a R$ 699 por mês; não há evidência publicada de adoção de RAG com memória (estilo Mem0) em escritórios brasileiros nem de medição de ganho de accuracy nesse nicho.
 
 ## Direção
 APTO para teste local
 
-- Pergunta verificável: Em 10 tarefas de reconciliação SPED/eSocial de um escritório contábil, o runtime open-multi-agent com protocolo de equipe atinge pelo menos 60% de satisfação de restrições acopladas, versus baseline sequencial pareado?
-- Próximo passo verificável: Clonar o repositório open-multi-agent (MIT), executar o demo determinístico local (sem API key) para validar o scheduler, e então montar um benchmark de 10 tarefas contábeis reais com rubrica de restrições; conclusão quando o relatório de runs offline mostrar a taxa medida para os dois braços.
+- Pergunta verificável: Em 200 perguntas sobre contratos de um escritório brasileiro, a acurácia de flat retrieval iguala ou supera a de RAG com memória quando ambos recebem os mesmos tokens de evidência?
+- Próximo passo verificável: Instalar o AutoRAG (licença Apache-2.0) em um laptop, indexar 50 contratos anonimizados de um escritório parceiro, criar 200 perguntas com chave de respostas revisada por um advogado, rodar flat retrieval versus memory com tokens equalizados e verificar se a diferença detectada é de ao menos 10 pontos em 97% das replicações.
 
-Feito: rodada 022 de Observatório
+Feito: rodada 023 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Clonar o repositório open-multi-agent (MIT), executar o demo determinístico local (sem API key) para validar o scheduler, e então montar um benchmark de 10 tarefas contábeis reais com rubrica de restrições; conclusão quando o relatório de runs offline mostrar a taxa medida para os dois braços.
+Próxima tarefa: Instalar o AutoRAG (licença Apache-2.0) em um laptop, indexar 50 contratos anonimizados de um escritório parceiro, criar 200 perguntas com chave de respostas revisada por um advogado, rodar flat retrieval versus memory com tokens equalizados e verificar se a diferença detectada é de ao menos 10 pontos em 97% das replicações.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.46302 (arXiv, 2026-12-29)
-- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
-- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
-- https://arxiv.org/abs/2612.41467 (arXiv, 2026-12-24)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
-- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2026-12-24)
-- https://github.com/LazyAGI/LazyLLM (GitHub, 2026-12-21)
+- https://arxiv.org/abs/2612.43880 (arXiv, 2026-12-27)
+- https://arxiv.org/abs/2612.42468 (arXiv, 2026-12-26)
+- https://arxiv.org/abs/2612.39217 (arXiv, 2026-12-23)
+- https://arxiv.org/abs/2612.38955 (arXiv, 2026-12-23)
+- https://ansora.com.br (Página web, sem data)
+- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
+- https://docsbot.ai/pt (Página web, sem data)
+- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2026-12-30)
+- https://github.com/u14app/neo-chat (GitHub, 2026-12-20)

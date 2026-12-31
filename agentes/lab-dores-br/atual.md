@@ -1,45 +1,44 @@
-# Lab Dores BR · execução 012
+# Lab Dores BR · execução 013
 
-Público: vendedor de loja virtual
-Gerado em: 2026-12-30 15:29:38 (Brasília)
+Público: lojista de varejo
+Gerado em: 2026-12-30 21:31:18 (Brasília)
 
 ## Dor
-- Tarefa: perguntar manualmente o status do pedido
-- Custo para o negócio: cadastro duplicado e retrabalho, com a equipe voltando para a planilha por falta de confiança nos sistemas
-- Fonte: https://apexvend.com.br/blog/como-integrar-loja-virtual-crm-erp — trecho conferido pelo código: "no cadastro duplicado, no pedido cujo status precisa ser perguntado manualmente"
+- Tarefa: preencher manualmente checklist de rotinas diárias de abertura e fechamento da loja
+- Custo para o negócio: tarefas importantes podem ser esquecidas e tempo da equipe desperdiçado
+- Fonte: https://www.checklistfacil.com/recursos/mr-checklist-varejo — trecho conferido pelo código: "Sem processos padronizados, tarefas importantes podem ser esquecidas"
 
 ## Quem paga
-- Quem paga: lojista virtual brasileiro em plataformas pagas como LojaVirtual ou Nuvemshop que mantém equipe atendendo pedidos em mais de um canal
-- Por que pagaria (hipótese): porque a falta de integração entre loja, CRM e ERP gera cadastro duplicado e status de pedido perguntado manualmente, custando tempo da equipe
-- Alternativa paga: plataforma de loja virtual paga (LojaVirtual ou Nuvemshop) e, em escopo maior, projeto de e-commerce com integrações financeiras e ERP
-- Preço publicado: R$ 39,00 (Essencial), R$ 79,00 (Crescimento) ou R$ 299,00 (Pro) por mês na LojaVirtual
-- Fonte: https://www.lojavirtual.com.br/guia/custos-loja-virtual.html — trecho conferido pelo código: "o plano Essencial custa R$ 39,00 por mês; Crescimento, R$ 79,00; e Pro, R$ 299,00"
+- Quem paga: lojista de varejo com operação física que já investe em software de gestão para padronizar rotinas de abertura e fechamento
+- Por que pagaria (hipótese): porque tarefas importantes podem ser esquecidas e o tempo da equipe desperdiçado sem processos padronizados
+- Alternativa paga: sistema ERP para varejo, categoria que inclui gestão de rotinas da loja
+- Preço publicado: planos da categoria começam em R$ 59,90 por mês, com valor mediano em torno de R$ 119 por mês em 2026
+- Fonte: https://lojistapro.com.br/blog/gestao-de-estoque/fatores-que-influenciam-o-preco-de-um-sistema-erp-para-varejo — trecho conferido pelo código: "planos da categoria começam em R$ 59,90 por mês"
 
 ## Vantagem
-- Alternativa simples: Hoje a equipe pergunta manualmente o status do pedido, sofre cadastro duplicado e volta para a planilha por falta de confiança nos sistemas.
-- Vantagem concreta: A integração útil reduz esse retrabalho ao mapear pedido, cadastro, eventos e responsáveis antes de transportar dados, sem presumir conectores.
-- Maior risco: Se o processo atual não tiver regras claras e validáveis, a integração pode não resolver duplicações e pode criar nova fonte de erro.
+- Alternativa simples: Hoje a equipe provavelmente marca as rotinas em papel ou planilha impressa, o que pode gerar esquecimento e falta de histórico organizado.
+- Vantagem concreta: O modelo gratuito padroniza as inspeções de abertura, funcionamento e fechamento, distribui responsabilidades e mantém histórico sem exigir um ERP pago.
+- Maior risco: A principal adocao e tecnica e humana: se a equipe nao preencher consistentemente, a planilha vira apenas um arquivo esquecido.
 
 ## Experimento
-- Entrada: 200 registros sintéticos de pedidos e clientes com duplicatas intencionalmente inseridas, sem dados reais
-- Saída esperada: lista unificada de clientes e pedidos sem duplicatas, com status consultável em um único lugar
-- Métrica: taxa de cadastros duplicados eliminados e consultas de status resolvidas sem pergunta manual
-- Meta de sucesso: eliminação de duplicatas >= 90% e consultas manuais de status <= 10%
-- Limite de reprovação: eliminação de duplicatas < 75% ou consultas manuais de status > 25%
+- Entrada: 30 tarefas sintéticas de abertura e fechamento de loja (ex.: ligar luzes, conferir caixa, limpar vitrine) distribuídas entre 3 funcionários em 5 turnos
+- Saída esperada: checklist preenchido com status de cada item e responsável
+- Métrica: taxa de itens concluídos no checklist por turno
+- Meta de sucesso: >= 95% dos itens marcados como concluídos em cada turno
+- Limite de reprovação: < 80% dos itens concluídos ou mais de 3 itens esquecidos por turno
 
 ## Decisão
 Decisão: INVESTIGAR
 
-- Motivo: Dor concreta de retrabalho manual e duplicação de cadastros em lojas virtuais brasileiras, mas o preço publicado da alternativa paga não foi apurado nas fontes.
-- Próximo passo verificável: Verificar o preço publicado da LojaVirtual ou Nuvemshop e confirmar se lojistas pagam por integração; conclusão quando houver preço documentado ou descarte se não houver.
+- Motivo: Dor concreta de checklist manual com alternativa paga (ERP a partir de R$ 59,90/mês) e experimento com métrica e meta definidas.
+- Próximo passo verificável: Executar piloto de 2 semanas em 1 loja física medindo taxa de itens concluídos por turno; critério de conclusão: >= 95% em pelo menos 80% dos turnos.
 
 Feito: dor levantada
 Pendente: executar o próximo passo.
-Próxima tarefa: Verificar o preço publicado da LojaVirtual ou Nuvemshop e confirmar se lojistas pagam por integração; conclusão quando houver preço documentado ou descarte se não houver.
+Próxima tarefa: Executar piloto de 2 semanas em 1 loja física medindo taxa de itens concluídos por turno; critério de conclusão: >= 95% em pelo menos 80% dos turnos.
 
 ## Páginas abertas nesta rodada
-- https://apexvend.com.br/blog/como-integrar-loja-virtual-crm-erp (Página web, sem data)
-- https://www.lojavirtual.com.br/guia/custos-loja-virtual.html (Página web, sem data)
-- https://dardo.studio/pt/blog/quanto-custa-uma-loja-virtual (Página web, sem data)
-- https://github.com/nexscope-ai/eCommerce-Skills (GitHub, 2026-12-04)
-- https://github.com/thasup/microservices-ecommerce (GitHub, 2026-09-30)
+- https://www.checklistfacil.com/recursos/mr-checklist-varejo (Página web, sem data)
+- https://lojistapro.com.br/blog/gestao-de-estoque/fatores-que-influenciam-o-preco-de-um-sistema-erp-para-varejo (Página web, sem data)
+- https://github.com/munuhee/sales-and-inventory-management (GitHub, 2026-12-30)
+- https://github.com/PplCallMeSk-15/Grocery-Pos-Desktop (GitHub, 2026-09-16)

@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 018
-Atualizado em: 2026-12-30 18:24:29 (Brasília)
+Última rodada examinada: 019
+Atualizado em: 2026-12-30 21:28:31 (Brasília)
 
-Rodada O018
-Produto alvo: Ditado Técnico
+Rodada O019
+Produto alvo: Reposição de Estoque
 
-Funcionalidade proposta: Lista de vocabulário técnico por especialidade (ex.: radiologia), lida pelo Whisper/Parakeet durante a transcrição local para reduzir erros em termos como 'atelectasia' e 'consolidação'.
+Funcionalidade proposta: Simulador local de cenários de reposição que testa diferentes quantidades de pedido contra o histórico de vendas e calcula impacto em custo, ruptura e desperdício antes da compra
 
 ## Problema
-- Problema: Radiologistas e peritos médicos no Brasil perdem tempo corrigindo transcrições com termos técnicos em português, e ditados errados em laudos podem causar retrabalho ou risco clínico.
-- Fonte: https://github.com/anomalyco/hex — trecho conferido pelo código: "Vocabulary is one list of names Hex should know; Whisper and Qwen3-ASR read it while transcribing"
+- Problema: Pequenos varejistas de bairro (mercearias) sofrem ruptura ou excesso de estoque porque decidem quantidade de pedido sem simular cenários contra o histórico de vendas
+- Fonte: https://github.com/FilTheo/stockcast — trecho conferido pelo código: "It maps forecasts from any model into orders, simulates their execution against historical or simulated demand"
 
 ## Quem paga
-- Quem paga: Radiologistas e peritos médicos que ditam laudos técnicos em clínicas privadas brasileiras
-- Por que pagaria (hipótese): Eles já pagam por ferramentas de ditado por voz para reduzir digitação e ganhar tempo em laudos.
-- Alternativa paga: SnailText Pro (ditado por voz com modelos locais avançados)
-- Preço publicado: SnailText Pro: $7.49 / mês
-- Fonte: https://snailtext.app/pt/pricing — trecho conferido pelo código: "Pro $7.49 / mês cobrança mensal · cancele quando quiser"
+- Quem paga: Pequenos varejistas de bairro (mercearias) que já contratam sistema de gestão pago
+- Por que pagaria (hipótese): Eles pagam para automatizar reposição e evitar ruptura ou excesso de estoque no balcão
+- Alternativa paga: GestãoClick, sistema de reposição de estoque
+- Preço publicado: Planos a partir de R$ 119 /mês no plano anual
+- Fonte: https://gestaoclick.com.br/segmentos/sistema-de-reposicao-de-estoque — trecho conferido pelo código: "Planos a partir de R$ 119 /mês no plano anual"
 
 ## Vantagem
-- Alternativa simples: Hoje radiologistas e peritos digitam ou ditam em editores genéricos e corrigem manualmente termos técnicos como 'atelectasia' e 'consolidação' em cada laudo.
-- Vantagem concreta: A lista de vocabulário por especialidade é lida pelo Whisper/Parakeet durante a transcrição local, reduzindo erros em termos técnicos sem enviar áudio ou texto para fora da máquina.
-- Maior risco: O ganho depende da curadoria e cobertura da lista por especialidade e do download inicial do modelo de fala, podendo não cobrir variantes regionais ou abreviações não cadastradas.
+- Alternativa simples: Decidir quantidade de pedido manualmente sem simular cenários contra histórico de vendas.
+- Vantagem concreta: Simula cenários de pedido localmente contra histórico real, calculando custo, ruptura e desperdício antes da compra, sem depender de serviço externo pago.
+- Maior risco: Exige Python 3.10+ e instalação local; não possui interface gráfica pronta nem integração automática com fornecedores.
 
 ## Viabilidade
-- Peça técnica: anomalyco/hex (https://github.com/anomalyco/hex)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-30, 12601 estrelas
+- Peça técnica: FilTheo/stockcast (https://github.com/FilTheo/stockcast)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-09, 14 estrelas
 - Execução: local
-- Requisitos: computador comum com Mac, Windows ou Linux; modelo de fala baixado no primeiro run; nada de API paga
-- Menor versão para uma pessoa: A menor versão mantém uma lista de termos técnicos por especialidade e a injeta no Whisper ou Parakeet local durante a transcrição
-- Prazo (estimativa): 3 semana(s)
+- Requisitos: Python 3.10+, NumPy, pandas e Matplotlib
+- Menor versão para uma pessoa: Simulador local que testa quantidades de pedido contra o histórico de vendas e calcula custo, ruptura e desperdício usando NumPy, pandas e Matplotlib
+- Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 100 áudios sintéticos em português com frases de laudo radiológico contendo 20 termos técnicos (atelectasia, consolidação, derrame pleural, entre outros), gerados por TTS local.
-- Saída esperada: Transcrição gerada pelo Whisper ou Parakeet com a lista de vocabulário por especialidade habilitada e desabilitada, em duas execuções comparáveis.
-- Métrica: Taxa de acerto dos termos técnicos nas transcrições, comparando execução com vocabulário habilitado versus desabilitado.
-- Meta de sucesso: Acerto de termos técnicos >= 90% com o vocabulário habilitado.
-- Limite de reprovação: Acerto de termos técnicos < 75% com o vocabulário habilitado.
+- Entrada: Dados sintéticos de 1 SKU com 56 dias de vendas diárias (média de 6 unidades/dia) e lead time de 3 dias
+- Saída esperada: Tabela de cenários com quantidade de pedido, rupturas, desperdício e custo de estoque por cenário
+- Métrica: Redução percentual de rupturas (stockouts) em relação ao baseline de pedido fixo
+- Meta de sucesso: Redução >= 30% de rupturas no melhor cenário simulado
+- Limite de reprovação: Redução < 10% de rupturas no melhor cenário simulado
 
 ## Decisão
 Decisão: RECOMENDAR TESTE
 
-- Motivo: A funcionalidade ataca uma dor concreta de radiologistas e peritos brasileiros, tem alternativa paga com preço publicado e pode ser validada localmente sem custo de API.
-- Próximo passo verificável: Implementar MVP com lista de 20 termos técnicos de radiologia e rodar o experimento com 100 áudios sintéticos em português, medindo acerto com e sem vocabulário habilitado; conclusão quando a taxa for >=90%.
+- Motivo: A funcionalidade roda localmente sem API paga, ataca um nicho brasileiro específico (mercearias de bairro), tem evidência concreta de quem paga (GestãoClick a partir de R$ 119/mês) e possui experimento definido com meta mensurável (redução >= 30% de rupturas).
+- Próximo passo verificável: Implementar o simulador em Python 3.10+ com NumPy, pandas e Matplotlib usando dados sintéticos de 1 SKU (56 dias, média de 6 unidades/dia, lead time de 3 dias) e medir a redução percentual de rupturas no melhor cenário contra o baseline de pedido fixo; concluir se atingir >= 30%.
 
-Feito: análise para Ditado Técnico
+Feito: análise para Reposição de Estoque
 Pendente: executar o próximo passo.
-Próxima tarefa: Implementar MVP com lista de 20 termos técnicos de radiologia e rodar o experimento com 100 áudios sintéticos em português, medindo acerto com e sem vocabulário habilitado; conclusão quando a taxa for >=90%.
+Próxima tarefa: Implementar o simulador em Python 3.10+ com NumPy, pandas e Matplotlib usando dados sintéticos de 1 SKU (56 dias, média de 6 unidades/dia, lead time de 3 dias) e medir a redução percentual de rupturas no melhor cenário contra o baseline de pedido fixo; concluir se atingir >= 30%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/anomalyco/hex (GitHub, 2026-12-30)
-- https://github.com/OpenWhispr/openwhispr (GitHub, 2026-12-30)
-- https://github.com/peteonrails/voxtype (GitHub, 2026-12-30)
-- https://github.com/amicalhq/amical (GitHub, 2026-12-30)
-- https://snailtext.app/pt/pricing (Página web, sem data)
-- https://echoink.io/pt/pricing (Página web, sem data)
-- https://speechify.com/pt/pricing (Página web, sem data)
+- https://github.com/aasimansari1/Sales-Forecasting-System (GitHub, 2026-08-23)
+- https://github.com/frePPLe/odoo (GitHub, 2026-12-23)
+- https://github.com/shreyamalogi/Industrial-Demand-Forecasting-Pipeline (GitHub, 2026-02-03)
+- https://github.com/FilTheo/stockcast (GitHub, 2026-12-09)
+- https://contluc.com/guias/planilha-controle-de-estoque (Página web, sem data)
+- https://gestaoclick.com.br/segmentos/sistema-de-reposicao-de-estoque (Página web, sem data)
+- https://www.administrefacil.com.br/modelos-de-documentos/797-modelo-de-planilha-para-controle-de-estoques-tempo-para-reposicao-de-estoque (Página web, sem data)

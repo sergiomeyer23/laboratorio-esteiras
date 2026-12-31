@@ -1,57 +1,55 @@
-# Garimpo · rodada 023
+# Garimpo · rodada 024
 
-Tema do refoco: RAG local barato
-Gerado em: 2026-12-30 18:26:04 (Brasília)
+Tema do refoco: modelos pequenos e provedores gratuitos
+Gerado em: 2026-12-30 21:30:27 (Brasília)
 
-Descoberta: Servidor RAG local que indexa PDF, DOCX, Markdown e texto com busca semantica e por palavras-chave, sem API paga; serve para estudar RAG privado e offline em maquina unica.
+Descoberta: O effGen transforma modelos pequenos de linguagem em agentes autônomos e permite estudo com backends locais e servidores compatíveis com OpenAI.
 
 ## Problema
-- Problema: Escritorios de advocacia no Brasil acumulam contratos e processos em PDF e precisam localizar clausulas sem enviar dados a APIs externas, evitando custo e risco de LGPD.
-- Fonte: https://github.com/shinpr/mcp-local-rag — trecho conferido pelo código: "No API key, Docker, Python, or external database is required."
+- Problema: Pequenos escritórios contábeis no Brasil que precisam automatizar triagem de documentos fiscais sem enviar dados sensíveis para APIs pagas de LLM.
+- Fonte: https://github.com/ctrl-gaurav/effGen — trecho conferido pelo código: "4 local backends · 66 built-in tools · 9 presets · 35 prompt templates · image / audio / video"
 
 ## Quem paga
-- Quem paga: Escritórios de advocacia brasileiros que precisam localizar cláusulas em PDFs sem enviar dados para APIs externas, por risco de LGPD
-- Por que pagaria (hipótese): Evitam custo recorrente de SaaS por documento e mantêm segredo profissional, já que o índice roda offline na máquina do escritório
-- Alternativa paga: MonoChat, plataforma SaaS de base de conhecimento com IA que processa PDFs e gera embeddings em VectorDB
-- Preço publicado: US$ 150 de crédito para o primeiro mês de Growth
-- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
+- Quem paga: pequenos escritórios contábeis brasileiros que processam notas fiscais eletrônicas e precisam triar documentos sem expor dados de clientes a APIs externas
+- Por que pagaria (hipótese): porque a triagem manual de documentos fiscais consome horas de contador e o uso de LLMs remotos pagos por token eleva o custo operacional e levanta preocupação de sigilo fiscal
+- Alternativa paga: APIs de LLM remotos como OpenAI, Anthropic Claude ou Google Gemini citadas na fonte como provedores de chat completions pagos por token
+- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
+- Fonte: https://icardb.com/artigos/api-de-llm-na-pratica — trecho conferido pelo código: "Ollama / Local Privacidade total, sem custo de API Requer GPU potente, modelos menores"
 
 ## Vantagem
-- Alternativa simples: Hoje a busca costuma ser manual em PDFs com Ctrl+F ou leitura dos contratos, limitada a termos exatos e sem retorno de trecho com página.
-- Vantagem concreta: O repositório combina busca semântica com palavras-chave e retorna trechos com página ou linha, mantendo os documentos no computador sem API paga; frente ao MonoChat, evita envio a SaaS e custo recorrente.
-- Maior risco: Exige Node.js 22.20+, download inicial do modelo com internet e indexação local; os resultados ainda dependem da qualidade do texto extraído do PDF e podem exigir validação humana.
+- Alternativa simples: Hoje a triagem é feita manualmente por contador ou com scripts ad-hoc sem agente autônomo, recorrendo a APIs remotas pagas por token.
+- Vantagem concreta: Permite rodar modelos pequenos localmente via backends como vLLM, Ollama ou LM Studio, mantendo dados fiscais sensíveis no escritório enquanto automatiza triagem com agentes e ferramentas.
+- Maior risco: Modelos pequenos podem falhar em tool calling e exigir probe_tool_calling via effgen doctor, além de depender de hardware local; próximo passo verificável é rodar effgen doctor em um modelo local e medir response.termination em um lote de 50 notas fiscais.
 
 ## Viabilidade
-- Peça técnica: shinpr/mcp-local-rag (https://github.com/shinpr/mcp-local-rag)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-25, 454 estrelas
-- Execução: local
-- Requisitos: Node.js 22.20 ou posterior; internet no primeiro uso para baixar o pacote npm e o modelo de embedding; diretório de documentos definido em BASE_DIR; caminhos absolutos para DB_PATH e CACHE_DIR recomendados.
-- Menor versão para uma pessoa: A menor versão indexa PDF, DOCX, Markdown e texto em uma máquina única e permite busca semântica e por palavras-chave via MCP ou CLI, usando modelo de embedding local em ONNX sem chave de API.
-- Prazo (estimativa): 1 semana(s)
+- Peça técnica: ctrl-gaurav/effGen (https://github.com/ctrl-gaurav/effGen)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-10-01, 218 estrelas
+- Execução: misto
+- Requisitos: Python; pode usar 4 backends locais (Ollama, vLLM, LM Studio ou gateway compatível com OpenAI) ou provedores cloud pagos por token; inclui 66 ferramentas embutidas e presets
+- Menor versão para uma pessoa: A menor versão cria um agente com um modelo pequeno servido localmente pelo Ollama e ferramentas embutidas do effGen para triar documentos fiscais
+- Prazo (estimativa): 3 semana(s)
 
 ## Experimento
-- Entrada: 50 documentos públicos (contratos e decisões judiciais em PDF/DOCX/MD) com 20 perguntas sobre cláusulas específicas, todas com resposta conhecida no corpus
-- Saída esperada: trechos retornados com página ou linha de origem para cada pergunta
-- Métrica: recall@5 — fração das perguntas cuja cláusula-alvo aparece nos 5 primeiros resultados
-- Meta de sucesso: recall@5 >= 80%
-- Limite de reprovação: recall@5 < 60%
+- Entrada: 100 notas fiscais eletrônicas sintéticas em XML (dados fictícios de CNPJ, valores e CFOP), com categorias de triagem conhecidas
+- Saída esperada: categoria de triagem atribuída a cada documento (ex.: despesa operacional, receita de serviço, insumo)
+- Métrica: taxa de acerto na triagem automática feita pelo agente local
+- Meta de sucesso: acerto >= 90% em triagem correta sem chamadas a APIs pagas
+- Limite de reprovação: acerto < 75% reprova a proposta para uso em escritório
 
 ## Decisão
 Decisão: APTO
 
-- Motivo: A proposta atende a um nicho concreto de escritórios de advocacia, mantém indexação e busca offline sem API paga e possui experimento com métrica e meta definidas.
-- Próximo passo verificável: Montar o corpus de 50 documentos públicos e as 20 perguntas com respostas conhecidas, executar as buscas e calcular o recall@5 para verificar se atinge ao menos 80%.
+- Motivo: A proposta atende ao nicho de escritórios contábeis brasileiros ao permitir triagem local de documentos fiscais sensíveis e possui experimento mensurável para validar o ganho.
+- Próximo passo verificável: Rodar effgen doctor em um modelo pequeno servido localmente e medir response.termination em 50 notas fiscais sintéticas, considerando concluído se a taxa de triagem correta for >= 90% sem chamadas a APIs pagas.
 
-Feito: rodada 023 de Garimpo
+Feito: rodada 024 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Montar o corpus de 50 documentos públicos e as 20 perguntas com respostas conhecidas, executar as buscas e calcular o recall@5 para verificar se atinge ao menos 80%.
+Próxima tarefa: Rodar effgen doctor em um modelo pequeno servido localmente e medir response.termination em 50 notas fiscais sintéticas, considerando concluído se a taxa de triagem correta for >= 90% sem chamadas a APIs pagas.
 
 ## Páginas abertas nesta rodada
-- https://github.com/shinpr/mcp-local-rag (GitHub, 2026-12-25)
-- https://github.com/veyliss/ai-localbase (GitHub, 2026-11-29)
-- https://github.com/software-mansion-labs/react-native-rag (GitHub, 2026-11-19)
-- https://github.com/amscotti/local-LLM-with-RAG (GitHub, 2026-07-11)
-- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
-- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
-- https://www.jotform.com/pt/ai/agents/chatbot-base-de-conhecimento (Página web, sem data)
+- https://github.com/jrz97619761/test-model-thing (GitHub, 2026-12-27)
+- https://github.com/NandhaKishorM/vegaml (GitHub, 2026-12-25)
+- https://github.com/FairyFali/SLMs-Survey (GitHub, 2026-12-24)
+- https://github.com/ctrl-gaurav/effGen (GitHub, 2026-10-01)
+- https://icardb.com/artigos/api-de-llm-na-pratica (Página web, sem data)

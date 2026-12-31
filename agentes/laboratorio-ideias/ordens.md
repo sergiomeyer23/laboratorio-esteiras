@@ -1,17 +1,17 @@
-Gerado em: 2026-12-30 18:23:58 (Brasília)
+Gerado em: 2026-12-30 21:27:49 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 025
+Vale a partir da rodada 026
 
-## Ideia da rodada 024: vicharanashala/cp1 (CONSERTAR)
+## Ideia da rodada 025: weiwill88/Local_Pdf_Chat_RAG (CONSERTAR)
 
 Decisão: CONSERTAR
 
-- Motivo: A análise não informa a licença do código e depende de instalação local, o que afeta viabilidade e conformidade.
-- Próximo passo verificável: Verificar a licença do repositório e executar as 30 perguntas em modo mock offline para medir a acurácia.
+- Motivo: A proposta promete RAG sem API paga, mas a execucao e 'misto' com SiliconFlow/OpenAI, criando inconsistencia; alem disso, respostas incorretas em temas fiscais tem alto risco.
+- Próximo passo verificável: Fixar escopo 100% local com Ollama, remover dependencias de APIs externas do plano e rodar experimento piloto com 5 PDFs da Receita Federal e 20 perguntas com gabarito, medindo acerto e tempo.
 
 ## Reconferência na API do GitHub
-- Peça técnica: vicharanashala/cp1 (https://github.com/vicharanashala/cp1)
+- Peça técnica: weiwill88/Local_Pdf_Chat_RAG (https://github.com/weiwill88/Local_Pdf_Chat_RAG)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-06-04, 13 estrelas
+- Atividade: último envio em 2026-12-30, 964 estrelas
