@@ -1,55 +1,55 @@
-# Garimpo · rodada 024
+# Garimpo · rodada 025
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2026-12-30 21:30:27 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2026-12-31 00:45:00 (Brasília)
 
-Descoberta: O effGen transforma modelos pequenos de linguagem em agentes autônomos e permite estudo com backends locais e servidores compatíveis com OpenAI.
+Descoberta: Framework multi-agente que simula mundos interativos e evolutivos com LLM, útil para estudar como agentes autônomos negociam e reagem em cenários dinâmicos sem expor dados reais.
 
 ## Problema
-- Problema: Pequenos escritórios contábeis no Brasil que precisam automatizar triagem de documentos fiscais sem enviar dados sensíveis para APIs pagas de LLM.
-- Fonte: https://github.com/ctrl-gaurav/effGen — trecho conferido pelo código: "4 local backends · 66 built-in tools · 9 presets · 35 prompt templates · image / audio / video"
+- Problema: Escritórios de advocacia e departamentos jurídicos no Brasil precisam treinar estratégias de negociação e mediação antes de audiências, mas não têm ambiente seguro e barato para simular múltiplas personalidades e cenários sem vazar informações sensíveis de clientes.
+- Fonte: https://github.com/ZJU-LLMs/OpenStory — trecho conferido pelo código: "An LLM-powered multi-agent framework for simulating interactive, evolving story worlds"
 
 ## Quem paga
-- Quem paga: pequenos escritórios contábeis brasileiros que processam notas fiscais eletrônicas e precisam triar documentos sem expor dados de clientes a APIs externas
-- Por que pagaria (hipótese): porque a triagem manual de documentos fiscais consome horas de contador e o uso de LLMs remotos pagos por token eleva o custo operacional e levanta preocupação de sigilo fiscal
-- Alternativa paga: APIs de LLM remotos como OpenAI, Anthropic Claude ou Google Gemini citadas na fonte como provedores de chat completions pagos por token
-- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
-- Fonte: https://icardb.com/artigos/api-de-llm-na-pratica — trecho conferido pelo código: "Ollama / Local Privacidade total, sem custo de API Requer GPU potente, modelos menores"
+- Quem paga: Escritórios de advocacia trabalhista de médio porte em São Paulo com volume recorrente de atendimentos
+- Por que pagaria (hipótese): Precisam treinar estratégias de negociação e mediação antes de audiências sem vazar dados sensíveis de clientes
+- Alternativa paga: Agente de WhatsApp com IA (plataforma semipronta + modelo de linguagem + integrações comuns)
+- Preço publicado: R$ 8.000 – R$ 25.000 implementação; R$ 800 – R$ 2.500 operação mensal
+- Fonte: https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 — trecho conferido pelo código: "R$ 8.000 – R$ 25.000 R$ 800 – R$ 2.500 PMEs com 200+ atendimentos/mês"
 
 ## Vantagem
-- Alternativa simples: Hoje a triagem é feita manualmente por contador ou com scripts ad-hoc sem agente autônomo, recorrendo a APIs remotas pagas por token.
-- Vantagem concreta: Permite rodar modelos pequenos localmente via backends como vLLM, Ollama ou LM Studio, mantendo dados fiscais sensíveis no escritório enquanto automatiza triagem com agentes e ferramentas.
-- Maior risco: Modelos pequenos podem falhar em tool calling e exigir probe_tool_calling via effgen doctor, além de depender de hardware local; próximo passo verificável é rodar effgen doctor em um modelo local e medir response.termination em um lote de 50 notas fiscais.
+- Alternativa simples: Hoje o treino se faz com role-play entre advogados ou com casos anônimos discutidos em equipe, sem simulação de múltiplas personalidades em paralelo.
+- Vantagem concreta: OpenStory permite rodar cenários multi-agente com personagens configuráveis via YAML, mantendo dados sensíveis fora do ambiente e repetindo rodadas para medir variação de estratégia.
+- Maior risco: A execução depende de um modelo compatível com OpenAI e de configuração local de portas e YAML, o que exige suporte técnico e pode limitar adoção imediata.
 
 ## Viabilidade
-- Peça técnica: ctrl-gaurav/effGen (https://github.com/ctrl-gaurav/effGen)
+- Peça técnica: ZJU-LLMs/OpenStory (https://github.com/ZJU-LLMs/OpenStory)
 - Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-01, 218 estrelas
+- Atividade: último envio em 2026-08-19, 462 estrelas
 - Execução: misto
-- Requisitos: Python; pode usar 4 backends locais (Ollama, vLLM, LM Studio ou gateway compatível com OpenAI) ou provedores cloud pagos por token; inclui 66 ferramentas embutidas e presets
-- Menor versão para uma pessoa: A menor versão cria um agente com um modelo pequeno servido localmente pelo Ollama e ferramentas embutidas do effGen para triar documentos fiscais
-- Prazo (estimativa): 3 semana(s)
+- Requisitos: Python; configurar modelo compatível com OpenAI em examples/WestWorld/configs/models_config.yaml; usar portas 8000 e 8100; não rodar Western World e Red Chamber simultaneamente
+- Menor versão para uma pessoa: A menor versão roda o framework Python localmente e usa um modelo OpenAI-compatible externo para simular agentes em cenários de negociação.
+- Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 100 notas fiscais eletrônicas sintéticas em XML (dados fictícios de CNPJ, valores e CFOP), com categorias de triagem conhecidas
-- Saída esperada: categoria de triagem atribuída a cada documento (ex.: despesa operacional, receita de serviço, insumo)
-- Métrica: taxa de acerto na triagem automática feita pelo agente local
-- Meta de sucesso: acerto >= 90% em triagem correta sem chamadas a APIs pagas
-- Limite de reprovação: acerto < 75% reprova a proposta para uso em escritório
+- Entrada: 50 cenários sintéticos de negociação trabalhista (reclamante, reclamada e mediador) com parâmetros variáveis de humor, histórico e valor em disputa, gerados localmente
+- Saída esperada: transcrição completa da negociação simulada com decisões de cada agente por turno e resultado final (acordo ou impasse)
+- Métrica: taxa de acordo alcançado em cenários onde o modelo de referência (humano especialista) indicou que um acordo era viável
+- Meta de sucesso: taxa de acordo >= 70% nos cenários viáveis
+- Limite de reprovação: taxa de acordo < 50% nos cenários viáveis
 
 ## Decisão
 Decisão: APTO
 
-- Motivo: A proposta atende ao nicho de escritórios contábeis brasileiros ao permitir triagem local de documentos fiscais sensíveis e possui experimento mensurável para validar o ganho.
-- Próximo passo verificável: Rodar effgen doctor em um modelo pequeno servido localmente e medir response.termination em 50 notas fiscais sintéticas, considerando concluído se a taxa de triagem correta for >= 90% sem chamadas a APIs pagas.
+- Motivo: O nicho de escritórios de advocacia trabalhista em São Paulo tem demanda real de treino de negociação sem vazar dados, e o experimento tem meta mensurável (taxa de acordo >=70%) com limite de descarte (<50%).
+- Próximo passo verificável: Configurar o framework Python localmente com um modelo OpenAI-compatible, gerar os 50 cenários sintéticos de negociação trabalhista e executar as simulações, concluindo quando a taxa de acordo for calculada e comparada com a meta de 70%.
 
-Feito: rodada 024 de Garimpo
+Feito: rodada 025 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar effgen doctor em um modelo pequeno servido localmente e medir response.termination em 50 notas fiscais sintéticas, considerando concluído se a taxa de triagem correta for >= 90% sem chamadas a APIs pagas.
+Próxima tarefa: Configurar o framework Python localmente com um modelo OpenAI-compatible, gerar os 50 cenários sintéticos de negociação trabalhista e executar as simulações, concluindo quando a taxa de acordo for calculada e comparada com a meta de 70%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/jrz97619761/test-model-thing (GitHub, 2026-12-27)
-- https://github.com/NandhaKishorM/vegaml (GitHub, 2026-12-25)
-- https://github.com/FairyFali/SLMs-Survey (GitHub, 2026-12-24)
-- https://github.com/ctrl-gaurav/effGen (GitHub, 2026-10-01)
-- https://icardb.com/artigos/api-de-llm-na-pratica (Página web, sem data)
+- https://github.com/ZJU-LLMs/OpenStory (GitHub, 2026-08-19)
+- https://github.com/autogluon/autogluon-assistant (GitHub, 2026-09-01)
+- https://github.com/nlpodyssey/openai-agents-go (GitHub, 2026-11-28)
+- https://github.com/AIFrontierLab/AgentArk (GitHub, 2026-10-29)
+- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)

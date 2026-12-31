@@ -10,7 +10,8 @@ Régua de 0 a 5, mesmos cinco critérios para os dois lados.
 | L023-O017 | OFICINA | 2026-12-30 15:27:23 |
 | L024-O018 | EMPATE | 2026-12-30 18:24:41 |
 | L025-O019 | OFICINA | 2026-12-30 21:28:46 |
+| L026-O020 | EMPATE | 2026-12-31 00:43:38 |
 
 ## Totais
 
-Laboratório: 0 · Oficina: 8 · Empates: 10
+Laboratório: 0 · Oficina: 8 · Empates: 11

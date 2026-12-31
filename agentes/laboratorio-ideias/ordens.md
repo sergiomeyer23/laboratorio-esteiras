@@ -1,17 +1,17 @@
-Gerado em: 2026-12-30 21:27:49 (Brasília)
+Gerado em: 2026-12-31 00:42:43 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 026
+Vale a partir da rodada 027
 
-## Ideia da rodada 025: weiwill88/Local_Pdf_Chat_RAG (CONSERTAR)
+## Ideia da rodada 026: darkzOGx/youtube-automation-agent (CONSERTAR)
 
 Decisão: CONSERTAR
 
-- Motivo: A proposta promete RAG sem API paga, mas a execucao e 'misto' com SiliconFlow/OpenAI, criando inconsistencia; alem disso, respostas incorretas em temas fiscais tem alto risco.
-- Próximo passo verificável: Fixar escopo 100% local com Ollama, remover dependencias de APIs externas do plano e rodar experimento piloto com 5 PDFs da Receita Federal e 20 perguntas com gabarito, medindo acerto e tempo.
+- Motivo: A evidência de quem paga ainda é indireta: Make é uma ferramenta de automação genérica e não comprova demanda específica de criadores brasileiros de YouTube por vídeos narrados e Shorts.
+- Próximo passo verificável: Entrevistar 5 criadores brasileiros de YouTube que produzem vídeos narrados e Shorts para medir horas gastas em edição e disposição a pagar por automação local, com critério de conclusão: pelo menos 3 de 5 confirmarem dor recorrente e interesse em pagar.
 
 ## Reconferência na API do GitHub
-- Peça técnica: weiwill88/Local_Pdf_Chat_RAG (https://github.com/weiwill88/Local_Pdf_Chat_RAG)
+- Peça técnica: darkzOGx/youtube-automation-agent (https://github.com/darkzOGx/youtube-automation-agent)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-30, 964 estrelas
+- Atividade: último envio em 2026-12-21, 5928 estrelas

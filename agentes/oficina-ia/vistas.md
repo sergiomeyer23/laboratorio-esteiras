@@ -18,3 +18,4 @@
 - O017 | Validador Fiscal NF-e/NFS-e | Validação offline em lote de XML de NF-e/NFS-e contra regras de IBS/CBS da Reforma 2026 usando as tabelas offline do servidor MCP fiscal brasileiro, retornando  | PENDENTE
 - O018 | Ditado Técnico | Lista de vocabulário técnico por especialidade (ex.: radiologia), lida pelo Whisper/Parakeet durante a transcrição local para reduzir erros em termos como 'atel | RECOMENDAR TESTE
 - O019 | Reposição de Estoque | Simulador local de cenários de reposição que testa diferentes quantidades de pedido contra o histórico de vendas e calcula impacto em custo, ruptura e desperdíc | RECOMENDAR TESTE
+- O020 | Mercavel | Digitalizar NFC-e de fornecedores locais e normalizar o preço por quilo, litro ou unidade para comparar o custo de reposição entre atacadistas da cidade. | PENDENTE

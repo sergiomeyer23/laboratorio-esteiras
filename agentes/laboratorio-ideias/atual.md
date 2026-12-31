@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 025
-Atualizado em: 2026-12-30 21:27:49 (Brasília)
+Rodadas cobertas: até 026
+Atualizado em: 2026-12-31 00:42:43 (Brasília)
 
-## Última rodada (025): RAG local barato para pequenos negócios
+## Última rodada (026): agentes de IA para automação de tarefas repetitivas
 
-Proposta: Chatbot local de RAG para contadores autônomos consultarem PDFs de normas tributárias sem API paga
+Proposta: Ferramenta local para criadores brasileiros de YouTube gerarem vídeos narrados e Shorts com legendas, thumbnails e SEO sem pagar API paga.
 
 ### Problema
-- Problema: Contadores autônomos brasileiros gastam horas buscando informações em PDFs de legislação e manuais da Receita Federal, sem orçamento para sistemas de IA pagos
-- Fonte: https://github.com/weiwill88/Local_Pdf_Chat_RAG — trecho conferido pelo código: "A transparent, runnable Python implementation for learning and inspecting RAG"
+- Problema: Pequenos criadores de conteúdo brasileiros gastam horas editando vídeos narrados e Shorts manualmente e não têm orçamento para ferramentas pagas de automação.
+- Fonte: https://github.com/darkzOGx/youtube-automation-agent — trecho conferido pelo código: "Turn a topic, article or GitHub repository into a narrated YouTube video and vertical Shorts."
 
 ### Quem paga
-- Quem paga: contadores autônomos brasileiros que consultam PDFs de legislação e manuais da Receita Federal
-- Por que pagaria (hipótese): eles gastam horas buscando informações em PDFs de legislação e manuais da Receita Federal, sem orçamento para sistemas de IA pagos
-- Alternativa paga: serviços de chat com documentos de IA como o 1min.ai
-- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
-- Fonte: https://1min.ai/pt-BR/ai-document-chat — trecho conferido pelo código: "Envie PDFs ou documentos e converse com a IA para resumir, responder perguntas, extrair insights"
+- Quem paga: Criadores brasileiros de YouTube que produzem vídeos narrados e Shorts manualmente
+- Por que pagaria (hipótese): Para reduzir horas de edição manual de vídeos, legendas, thumbnails e SEO
+- Alternativa paga: Make, ferramenta de automação paga usada por empresas brasileiras
+- Preço publicado: US$ 12 por mês, na página com cobrança anual
+- Fonte: https://eupresa.ia.br/blog/quanto-custa-automacao-ia-empresa — trecho conferido pelo código: "US$ 12 por mês, na página com cobrança anual cada ação de módulo"
 
 ### Vantagem
-- Alternativa simples: Hoje o contador autônomo faz busca manual com Ctrl+F e leitura sequencial em PDFs de normas e manuais da Receita Federal, ou recorre a serviços pagos de chat com documentos como o 1min.ai.
-- Vantagem concreta: Permite perguntar em linguagem natural sobre os PDFs tributários e obter respostas com trechos recuperados pelo pipeline híbrido FAISS+BM25 com reranking, rodando localmente com Ollama sem depender de API paga.
-- Maior risco: O repositório é educacional e não production-ready, exigindo autenticação, persistência, avaliação e controles de segurança antes de uso com dados reais, além do risco de resposta incorreta em temas fiscais sensíveis.
+- Alternativa simples: Criadores editam vídeos narrados e Shorts manualmente, gastando horas em corte, legenda e SEO sem automação local.
+- Vantagem concreta: Gera vídeos narrados e Shorts com legendas, thumbnails e SEO rodando localmente com FFmpeg, Sharp, Kokoro ou Piper e Ollama, sem API paga.
+- Maior risco: Exige Node.js 22.13+, FFmpeg local e configuração de provedores locais, o que pode dificultar a adoção inicial.
 
 ### Viabilidade
-- Peça técnica: weiwill88/Local_Pdf_Chat_RAG (https://github.com/weiwill88/Local_Pdf_Chat_RAG)
+- Peça técnica: darkzOGx/youtube-automation-agent (https://github.com/darkzOGx/youtube-automation-agent)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-30, 964 estrelas
+- Atividade: último envio em 2026-12-21, 5928 estrelas
 - Execução: misto
-- Requisitos: Python, FAISS, BM25, reranking, Gradio UI, FastAPI; backend local via Ollama ou APIs externas SiliconFlow/OpenAI
-- Menor versão para uma pessoa: menor versão usa Ollama local para gerar respostas sobre PDFs indexados com FAISS e BM25, exibidos numa interface Gradio
-- Prazo (estimativa): 3 semana(s)
+- Requisitos: Node.js 22.13+ e npm; Sharp e FFmpeg na maquina; para narracao e assets proprios, voz e imagens locais; provedores hospedados como Gemini e OpenAI sao opcionais.
+- Menor versão para uma pessoa: A menor versao roda o demo local, cria um storyboard em texto e renderiza um MP4 com Sharp e FFmpeg sem chave de API.
+- Prazo (estimativa): 2 semana(s)
 
 ### Experimento
-- Entrada: 5 PDFs públicos da Receita Federal (Instruções Normativas e manuais tributários) + 20 perguntas sintéticas com gabarito extraído dos próprios PDFs
-- Saída esperada: resposta em linguagem natural com trechos recuperados pelo pipeline FAISS+BM25+reranking e citação do trecho fonte
-- Métrica: acerto da resposta (match com gabarito) e tempo de resposta por pergunta
-- Meta de sucesso: acerto >= 80% das 20 perguntas e tempo <= 30 s por pergunta
-- Limite de reprovação: acerto < 60% ou tempo > 120 s por pergunta reprova a proposta
+- Entrada: 10 storyboards sintéticos de 3 a 5 slides cada em shots.txt, sem dados reais de criadores
+- Saída esperada: 10 MP4 narrados com legendas e thumbnails gerados localmente
+- Métrica: vídeos completos (MP4 + legendas + thumbnail) gerados por hora na máquina comum
+- Meta de sucesso: >= 5 vídeos completos por hora
+- Limite de reprovação: < 2 vídeos completos por hora
 
 ### Decisão
 Decisão: CONSERTAR
 
-- Motivo: A proposta promete RAG sem API paga, mas a execucao e 'misto' com SiliconFlow/OpenAI, criando inconsistencia; alem disso, respostas incorretas em temas fiscais tem alto risco.
-- Próximo passo verificável: Fixar escopo 100% local com Ollama, remover dependencias de APIs externas do plano e rodar experimento piloto com 5 PDFs da Receita Federal e 20 perguntas com gabarito, medindo acerto e tempo.
+- Motivo: A evidência de quem paga ainda é indireta: Make é uma ferramenta de automação genérica e não comprova demanda específica de criadores brasileiros de YouTube por vídeos narrados e Shorts.
+- Próximo passo verificável: Entrevistar 5 criadores brasileiros de YouTube que produzem vídeos narrados e Shorts para medir horas gastas em edição e disposição a pagar por automação local, com critério de conclusão: pelo menos 3 de 5 confirmarem dor recorrente e interesse em pagar.
 
 ## Ranking
 

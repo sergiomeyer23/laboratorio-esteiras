@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 019
-Atualizado em: 2026-12-30 21:28:31 (Brasília)
+Última rodada examinada: 020
+Atualizado em: 2026-12-31 00:43:23 (Brasília)
 
-Rodada O019
-Produto alvo: Reposição de Estoque
+Rodada O020
+Produto alvo: Mercavel
 
-Funcionalidade proposta: Simulador local de cenários de reposição que testa diferentes quantidades de pedido contra o histórico de vendas e calcula impacto em custo, ruptura e desperdício antes da compra
+Funcionalidade proposta: Digitalizar NFC-e de fornecedores locais e normalizar o preço por quilo, litro ou unidade para comparar o custo de reposição entre atacadistas da cidade.
 
 ## Problema
-- Problema: Pequenos varejistas de bairro (mercearias) sofrem ruptura ou excesso de estoque porque decidem quantidade de pedido sem simular cenários contra o histórico de vendas
-- Fonte: https://github.com/FilTheo/stockcast — trecho conferido pelo código: "It maps forecasts from any model into orders, simulates their execution against historical or simulated demand"
+- Problema: Donos de mercearia de bairro no interior (ex.: Ribeirão Preto) não conseguem comparar rapidamente onde repor mais barato, porque embalagens e quantidades variam entre fornecedores.
+- Fonte: https://github.com/supermarkt/checkjebon — trecho conferido pelo código: "Simply scan your receipt, or enter your shopping list manually and you can instantly compare how much you would spend at each supermarket on the exact same products."
 
 ## Quem paga
-- Quem paga: Pequenos varejistas de bairro (mercearias) que já contratam sistema de gestão pago
-- Por que pagaria (hipótese): Eles pagam para automatizar reposição e evitar ruptura ou excesso de estoque no balcão
-- Alternativa paga: GestãoClick, sistema de reposição de estoque
-- Preço publicado: Planos a partir de R$ 119 /mês no plano anual
-- Fonte: https://gestaoclick.com.br/segmentos/sistema-de-reposicao-de-estoque — trecho conferido pelo código: "Planos a partir de R$ 119 /mês no plano anual"
+- Quem paga: Donos de mercearia de bairro no interior, como em Ribeirão Preto, que precisam repor estoque.
+- Por que pagaria (hipótese): Porque embalagens e quantidades variam entre atacadistas e a comparação manual consome tempo.
+- Alternativa paga: Mercado Compare, com assinatura para buscas ilimitadas, alertas de preço e histórico completo.
+- Preço publicado: não apurado
+- Fonte: https://mercadocompare.com — trecho conferido pelo código: "Compare grátis ou assine para desbloquear buscas ilimitadas, alertas de preço e histórico completo."
 
 ## Vantagem
-- Alternativa simples: Decidir quantidade de pedido manualmente sem simular cenários contra histórico de vendas.
-- Vantagem concreta: Simula cenários de pedido localmente contra histórico real, calculando custo, ruptura e desperdício antes da compra, sem depender de serviço externo pago.
-- Maior risco: Exige Python 3.10+ e instalação local; não possui interface gráfica pronta nem integração automática com fornecedores.
+- Alternativa simples: Donos de mercearia hoje ligam ou visitam atacadistas da cidade, anotando preços em caderno ou planilha e convertendo manualmente embalagens diferentes para comparar custo de reposição.
+- Vantagem concreta: Digitalizar e normalizar automaticamente o preço por quilo, litro ou unidade reduz o tempo de comparação entre fornecedores locais e evita erros de conversão manual.
+- Maior risco: A adesão pode ser baixa se fornecedores locais não emitirem NFC-e padronizada ou se os donos não escanearem notas regularmente.
 
 ## Viabilidade
-- Peça técnica: FilTheo/stockcast (https://github.com/FilTheo/stockcast)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-09, 14 estrelas
-- Execução: local
-- Requisitos: Python 3.10+, NumPy, pandas e Matplotlib
-- Menor versão para uma pessoa: Simulador local que testa quantidades de pedido contra o histórico de vendas e calcula custo, ruptura e desperdício usando NumPy, pandas e Matplotlib
-- Prazo (estimativa): 2 semana(s)
+- Peça técnica: supermarkt/checkjebon (https://github.com/supermarkt/checkjebon)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-12, 263 estrelas
+- Execução: depende de serviço externo
+- Requisitos: JavaScript e biblioteca checkjebon-js para carregar dados; digitalização de NFC-e não documentada
+- Menor versão para uma pessoa: A menor versão carrega preços com checkjebon-js e permite entrada manual da lista para comparar valores por supermercado.
+- Prazo (estimativa): 4 semana(s)
 
 ## Experimento
-- Entrada: Dados sintéticos de 1 SKU com 56 dias de vendas diárias (média de 6 unidades/dia) e lead time de 3 dias
-- Saída esperada: Tabela de cenários com quantidade de pedido, rupturas, desperdício e custo de estoque por cenário
-- Métrica: Redução percentual de rupturas (stockouts) em relação ao baseline de pedido fixo
-- Meta de sucesso: Redução >= 30% de rupturas no melhor cenário simulado
-- Limite de reprovação: Redução < 10% de rupturas no melhor cenário simulado
+- Entrada: 50 NFC-e sintéticas com 5 produtos cada, de 3 atacadistas, com embalagens em kg, litro e unidade
+- Saída esperada: tabela normalizada com preço por unidade de medida base e ranking de fornecedores por item
+- Métrica: tempo médio para comparar custo de reposição por item e taxa de acerto da conversão de unidade
+- Meta de sucesso: acerto >= 95% das conversões e tempo <= 30 segundos por item
+- Limite de reprovação: acerto < 80% das conversões ou tempo > 60 segundos por item
 
 ## Decisão
-Decisão: RECOMENDAR TESTE
+Decisão: PENDENTE
 
-- Motivo: A funcionalidade roda localmente sem API paga, ataca um nicho brasileiro específico (mercearias de bairro), tem evidência concreta de quem paga (GestãoClick a partir de R$ 119/mês) e possui experimento definido com meta mensurável (redução >= 30% de rupturas).
-- Próximo passo verificável: Implementar o simulador em Python 3.10+ com NumPy, pandas e Matplotlib usando dados sintéticos de 1 SKU (56 dias, média de 6 unidades/dia, lead time de 3 dias) e medir a redução percentual de rupturas no melhor cenário contra o baseline de pedido fixo; concluir se atingir >= 30%.
+- Motivo: A execução depende de serviço externo de digitalização de NFC-e ainda não documentado, o preço da alternativa paga não foi apurado e existe risco de baixa adesão se fornecedores locais não emitirem notas padronizadas.
+- Próximo passo verificável: Testar a extração de dados estruturados de 5 NFC-e reais de atacadistas de Ribeirão Preto usando a biblioteca checkjebon-js ou fonte equivalente, medindo quantas notas retornam item, quantidade e unidade corretamente; se pelo menos 4 de 5 funcionarem, avançar para o experimento com 50 notas sintéticas.
 
-Feito: análise para Reposição de Estoque
+Feito: análise para Mercavel
 Pendente: executar o próximo passo.
-Próxima tarefa: Implementar o simulador em Python 3.10+ com NumPy, pandas e Matplotlib usando dados sintéticos de 1 SKU (56 dias, média de 6 unidades/dia, lead time de 3 dias) e medir a redução percentual de rupturas no melhor cenário contra o baseline de pedido fixo; concluir se atingir >= 30%.
+Próxima tarefa: Testar a extração de dados estruturados de 5 NFC-e reais de atacadistas de Ribeirão Preto usando a biblioteca checkjebon-js ou fonte equivalente, medindo quantas notas retornam item, quantidade e unidade corretamente; se pelo menos 4 de 5 funcionarem, avançar para o experimento com 50 notas sintéticas.
 
 ## Páginas abertas nesta rodada
-- https://github.com/aasimansari1/Sales-Forecasting-System (GitHub, 2026-08-23)
-- https://github.com/frePPLe/odoo (GitHub, 2026-12-23)
-- https://github.com/shreyamalogi/Industrial-Demand-Forecasting-Pipeline (GitHub, 2026-02-03)
-- https://github.com/FilTheo/stockcast (GitHub, 2026-12-09)
-- https://contluc.com/guias/planilha-controle-de-estoque (Página web, sem data)
-- https://gestaoclick.com.br/segmentos/sistema-de-reposicao-de-estoque (Página web, sem data)
-- https://www.administrefacil.com.br/modelos-de-documentos/797-modelo-de-planilha-para-controle-de-estoques-tempo-para-reposicao-de-estoque (Página web, sem data)
+- https://github.com/Vladimir-Human/ru-marketplace-mcp (GitHub, 2026-12-31)
+- https://github.com/supermarkt/checkjebon (GitHub, 2026-12-12)
+- https://github.com/NJohansen/handle-mcp (GitHub, 2026-12-30)
+- https://github.com/cisean/barcode_database (GitHub, 2026-01-07)
+- https://planilhas.modelosdez.com.br/financas-pessoais/planilha-de-comparacao-de-precos-de-supermercado (Página web, sem data)
+- https://precosonline.com.br/precos-online (Página web, sem data)
+- https://mercadocompare.com (Página web, sem data)

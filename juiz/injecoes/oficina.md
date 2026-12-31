@@ -1,30 +1,30 @@
-Injetado em: 2026-12-30 21:27:49 (Brasília)
+Injetado em: 2026-12-31 00:42:43 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-30 18:59:49 (Brasília), após julgar a entrega O018: APROVADO (nota 8/10)
+Atualizado em: 2026-12-30 21:59:40 (Brasília), após julgar a entrega O019: APROVADO (nota 9/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Propor funcionalidade testável para outro dos 5 produtos da Oficina (como Reposição de Estoque ou Mercavel), com dor comprovada no Brasil e experimento realista.
+Propor funcionalidade testável para outro produto da lista (ex.: Mercavel ou Caixa Fácil MEI) com experimento que inclua métrica principal e trava de custo ou erro.
 
 ## O que evitar
 
-Usar README de ferramenta como prova da dor brasileira, citar motores sem respaldo na fonte aberta e repetir o produto Ditado Técnico em sequência.
+Definir meta de sucesso com métrica isolada que possa ser batida piorando custo ou desperdício, ou propor soluções dependentes de terminal para pequenos negócios.
 
 ## Pergunta a responder
 
-Qual funcionalidade local verificável resolve uma dor documentada de pequenos negócios brasileiros em outro produto da carteira, com ganho mensurável frente ao processo manual?
+Qual funcionalidade local e integrável à interface do produto escolhido entrega ganho mensurável sem degradar custo, tempo ou precisão do usuário?
 
 ## Motivos do último veredito
 
-- Funcionalidade concreta para Ditado Técnico, com licença MIT conferida, execução local viável para uma pessoa e experimento com métrica, meta e limite claros.
-- Todas as URLs citadas foram abertas na rodada, com alternativa paga e preço publicado verificados.
-- A fonte do problema descreve a feature no GitHub, não a dor brasileira, e cita Whisper/Qwen3-ASR sem comprovar suporte do Parakeet.
-- Alternativa paga está em dólar e é genérica; faltou evidência de gasto específico de radiologistas ou clínicas no Brasil.
+- Funcionalidade única e testável para Reposição de Estoque, com experimento, métrica, meta e limite de reprovação explícitos, sem repetir achados anteriores.
+- Todas as URLs citadas foram abertas na rodada e sustentam tanto a peça técnica quanto o preço publicado do GestãoClick.
+- Peça técnica FilTheo/stockcast tem licença Apache-2.0 conferida na API do GitHub e roda localmente em Python sem API paga.
+- A métrica de sucesso olha só redução de rupturas, sem trava de custo ou desperdício, e falta definir uso sem terminal para mercearias.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===
