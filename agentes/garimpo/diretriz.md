@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-31 01:01:03 (Brasília), após julgar a entrega 025: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-31 16:00:19 (Brasília), após julgar a entrega 026: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar repositório pouco visível nos temas do refoco cujo propósito original já se encaixe em uma tarefa operacional brasileira, comprovando pagamento com alternativa paga do mesmo domínio.
+Buscar repositórios pouco visíveis nos temas do refoco aplicados a nichos brasileiros fora de advocacia e contabilidade (ex.: clínicas, comércio, oficinas, logística), verificando idioma e peso real em computador comum.
 
 ## O que evitar
 
-Citar preços de produtos de outro segmento (como agente de WhatsApp) como alternativa paga, forçar frameworks acadêmicos de ficção para uso jurídico ou prometer privacidade usando API externa.
+Repetir escritórios de advocacia ou contabilidade com argumento genérico de LGPD, omitir barreiras de idioma do repositório e citar apenas créditos promocionais em vez de mensalidade real.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível com licença conferida resolve diretamente uma dor operacional no Brasil, sem contradição de privacidade e com preço publicado de alternativa paga equivalente?
+Qual repositório pouco visível com licença permissiva resolve uma dor paga fora do setor jurídico/contábil no Brasil, com preço recorrente de concorrente comprovado e execução leve em máquina comum?
 
 ## Motivos do último veredito
 
-- A alternativa paga citada (agente de WhatsApp) não tem relação com simulação de negociação jurídica, deixando a evidência de pagamento sem lastro.
-- OpenStory é voltado a mundos narrativos ficcionais; a adaptação para direito trabalhista brasileiro parece forçada e sem validação prática.
-- Há contradição: promete proteger dados sensíveis de clientes, mas a menor versão depende de modelo externo compatível com OpenAI.
-- Fontes reais abertas na rodada e licença Apache-2.0 conferida, mas o experimento mede acordo entre LLMs, não utilidade real ao advogado.
+- Repositório pouco visível (398 estrelas), licença MIT conferida, fontes verificadas e experimento concreto com métrica e próximo passo.
+- Repete o nicho de advocacia e contabilidade com argumento de LGPD usado nas últimas três rodadas do Garimpo.
+- Trecho do repositório está em chinês, mas a análise não verifica suporte a português nem esforço de localização para o Brasil.
+- Alternativa paga cita apenas crédito promocional do primeiro mês do MonoChat, sem comprovar mensalidade real nem aderência ao nicho.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

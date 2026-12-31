@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-31 01:00:02 (Brasília), após julgar a entrega 025: APROVADO (nota 8/10)
+Atualizado em: 2026-12-31 15:59:24 (Brasília), após julgar a entrega 026: APROVADO (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Priorizar artigos abertos de RAG local barato cujo resumo nomeie benchmarks e baselines e permita estimar o risco provável de contaminação.
+Priorizar artigos recentes nos três temas do refoco cujo resumo informe conjunto de teste nomeado, métricas quantitativas e execução real em hardware modesto (CPU ou GPU única comum).
 
 ## O que evitar
 
-Evitar apenas dizer que a contaminação não pode ser avaliada sem estimar risco em benchmarks públicos, e evitar tarefas onde algoritmos clássicos dispensam LLMs.
+Selecionar artigos de infraestrutura dependentes de hardware especializado (como DPU ou clusters grandes) ou com resumos que omitam o benchmark avaliado.
 
 ## Pergunta a responder
 
-Qual artigo aberto de RAG local barato apresenta métricas e baselines nomeados com estimativa honesta de contaminação para uma tarefa prática viável no Brasil?
+Qual método recente de agentes, RAG local barato ou modelos pequenos apresenta ganho medido em benchmark nomeado e roda diretamente em CPU ou GPU modesta no Brasil?
 
 ## Motivos do último veredito
 
-- Artigo recente sobre multiagentes aderente ao refoco, sem repetição, com URL do arXiv aberta e trecho conferido na rodada.
-- Resultados quantitativos claros em satisfação de restrições (73,3% vs 40,7%), ranking médio no CLM e concordância LLM-humano.
-- Método traz conjunto, métricas e comparação, mas não nomeia os três benchmarks padrão nem o baseline mais forte.
-- Risco de contaminação reconhece lacuna do resumo sem estimar risco provável em benchmarks padrão; tarefa no Brasil é concreta e viável.
+- Artigo inédito sobre RAG com fonte aberta e verificada na rodada, sem repetição de rodadas anteriores.
+- Resultados quantitativos claros e conferidos: speedup de até 16,66x sobre LangChain e on-time rate de 39,9% para 56,1%.
+- Conjunto de teste e risco de contaminação ausentes no resumo foram declarados com honestidade, reduzindo pontos nos respectivos critérios.
+- Tarefa no Brasil é concreta, mas o método original depende de DPU e 10M vetores, limitando o ganho em recursos modestos.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

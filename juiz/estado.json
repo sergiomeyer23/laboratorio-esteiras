@@ -21,68 +21,68 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 10,
+   "julgamentos": 11,
    "aprovadas": 4,
-   "ajustes": 2,
+   "ajustes": 3,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O020",
+    "entrega": "O021",
     "veredito": "AJUSTAR",
     "nota": 6,
-    "quando": "2026-12-31 00:58:34",
-    "motivo": "A peça técnica checkjebon-js é focada em supermercados estrangeiros e não suporta leitura ou extração de NFC-e brasileira."
+    "quando": "2026-12-31 15:59:00",
+    "motivo": "Contradição central: promete execução local on-device, mas a peça técnica escolhida depende de Google Gemini API paga e Supabase."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 11,
-   "aprovadas": 3,
+   "julgamentos": 12,
+   "aprovadas": 4,
    "ajustes": 7,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "025",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-31 01:01:03",
-    "motivo": "A alternativa paga citada (agente de WhatsApp) não tem relação com simulação de negociação jurídica, deixando a evidência de pagamento sem lastro."
+    "entrega": "026",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-31 16:00:19",
+    "motivo": "Repositório pouco visível (398 estrelas), licença MIT conferida, fontes verificadas e experimento concreto com métrica e próximo passo."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 11,
-   "aprovadas": 2,
+   "julgamentos": 12,
+   "aprovadas": 3,
    "ajustes": 7,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "024",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-31 01:00:35",
-    "motivo": "Aderente ao refoco de modelos pequenos e com todas as 3 URLs abertas e verificadas na rodada."
+    "entrega": "025",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-31 15:59:49",
+    "motivo": "Aderente ao refoco de multiagentes, sem repetição, com todas as 3 fontes abertas e licença MIT conferida na API do GitHub."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 12,
-   "aprovadas": 6,
+   "julgamentos": 13,
+   "aprovadas": 7,
    "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "025",
+    "entrega": "026",
     "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-31 01:00:02",
-    "motivo": "Artigo recente sobre multiagentes aderente ao refoco, sem repetição, com URL do arXiv aberta e trecho conferido na rodada."
+    "nota": 7,
+    "quando": "2026-12-31 15:59:24",
+    "motivo": "Artigo inédito sobre RAG com fonte aberta e verificada na rodada, sem repetição de rodadas anteriores."
    }
   },
   "arbitro": {
@@ -106,17 +106,17 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 4,
-   "aprovadas": 1,
+   "julgamentos": 5,
+   "aprovadas": 2,
    "ajustes": 3,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "013",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-30 22:02:09",
-    "motivo": "Dor real no varejo físico, mas baseada em página promocional de planilha gratuita, sem relato direto de lojista ou custo mensurado."
+    "entrega": "014",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-31 16:00:53",
+    "motivo": "Fontes citadas foram todas abertas e verificadas na rodada, trazendo dor concreta em oficinas brasileiras e preços publicados em reais."
    }
   }
  },
@@ -145,7 +145,8 @@
    "O017",
    "O018",
    "O019",
-   "O020"
+   "O020",
+   "O021"
   ],
   "garimpo": [
    "013",
@@ -158,7 +159,8 @@
    "022",
    "023",
    "024",
-   "025"
+   "025",
+   "026"
   ],
   "observatorio": [
    "012",
@@ -171,7 +173,8 @@
    "021",
    "022",
    "023",
-   "024"
+   "024",
+   "025"
   ],
   "universidade": [
    "013",
@@ -185,7 +188,8 @@
    "022",
    "023",
    "024",
-   "025"
+   "025",
+   "026"
   ],
   "arbitro": [
    "L013-O011",
@@ -203,7 +207,8 @@
    "009",
    "011",
    "012",
-   "013"
+   "013",
+   "014"
   ]
  }
 }

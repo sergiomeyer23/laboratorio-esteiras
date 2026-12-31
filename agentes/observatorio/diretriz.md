@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-31 01:00:35 (Brasília), após julgar a entrega 024: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-31 15:59:49 (Brasília), após julgar a entrega 025: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Alinhar sinal técnico, peça aberta com licença conferida, caso de uso brasileiro e preço publicado de alternativa paga dentro do mesmo domínio do refoco.
+Avaliar ganhos de arquiteturas locais (RAG local barato ou modelos pequenos) que incluam limite explícito de latência/custo em hardware comum e trecho conferido com preço em reais.
 
 ## O que evitar
 
-Misturar peça técnica de outro domínio (como OCR de fórmulas) com o sinal analisado ou propor benchmark local quando a direção for descartar o teste.
+Propor testes locais medindo apenas acurácia sem teto de latência/custo e citar preços publicados sem o valor explícito no trecho conferido.
 
 ## Pergunta a responder
 
-Qual modelo pequeno ou técnica de compressão com repositório aberto e licença conferida entrega ganho mensurável em português, substituindo alternativa paga com preço publicado?
+Qual técnica recente de RAG local barato ou modelo pequeno melhora qualidade em PT-BR sem ultrapassar latência aceitável em CPU comum e com alternativa paga comprovada?
 
 ## Motivos do último veredito
 
-- Aderente ao refoco de modelos pequenos e com todas as 3 URLs abertas e verificadas na rodada.
-- Desconexão entre o sinal (SLIM-Q em GGUF), a peça aberta (Pix2Text de OCR) e o cliente citado (advocacia/contabilidade).
-- Contradição na direção: marca como descartado para teste local, mas propõe executar benchmark local de fórmulas como próximo passo.
-- Faltam evidência em português, preço publicado de alternativa paga e conferência da licença do próprio SLIM-Q.
+- Aderente ao refoco de multiagentes, sem repetição, com todas as 3 fontes abertas e licença MIT conferida na API do GitHub.
+- Contraprova honesta expõe que o ganho de 9,2 pp só ocorre em esforço mínimo, mas o teste local ignora o custo/latência de 2,5x.
+- Fonte de preço aberta valida demanda de PMEs no WhatsApp, mas o trecho conferido não exibe os valores em reais citados.
+- Próximo passo verificável em PT-BR bem definido com 32 pares, mas falta verificar viabilidade de latência em máquina comum sem GPU.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
