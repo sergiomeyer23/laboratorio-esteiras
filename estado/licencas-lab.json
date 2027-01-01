@@ -140,5 +140,6 @@
  "youtube-automation-agent": "MIT",
  "Pix2Text": "MIT",
  "sifter": "MIT",
- "VoiceStreamAI": "MIT"
+ "VoiceStreamAI": "MIT",
+ "Demand-Forecasting": "MIT"
 }

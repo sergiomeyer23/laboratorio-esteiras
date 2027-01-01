@@ -1,30 +1,30 @@
-Injetado em: 2027-01-01 15:51:39 (Brasília)
+Injetado em: 2027-01-01 18:42:27 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2027-01-01 00:58:57 (Brasília), após julgar a entrega O024: APROVADO (nota 8/10)
+Atualizado em: 2027-01-01 15:59:14 (Brasília), após julgar a entrega O025: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Propor funcionalidade testável para outro produto da lista (ex.: Mercavel ou Caixa Fácil MEI) com experimento que combine sensibilidade e limite de falsos positivos.
+Validar funcionalidade testável para o Mercavel (ou outro dos 5 produtos) usando fonte de dados brasileira verificável e peça técnica livre de lojas estrangeiras.
 
 ## O que evitar
 
-Usar repositório técnico como fonte da dor de mercado ou métricas unilaterais (como só recall) que podem ser burladas por excesso de alertas.
+Basear a viabilidade em conectores presos a varejistas estrangeiros ou citar alternativa paga sem preço publicado e sem encaixe claro no cliente-alvo.
 
 ## Pergunta a responder
 
-Qual funcionalidade local de baixo custo resolve uma dor documentada de um dos outros 4 produtos com métrica balanceada de sucesso e reprovação?
+Quais fontes públicas brasileiras de preços de atacadistas ou formatos locais permitem calcular o custo total da cesta com preço de alternativa paga confirmado?
 
 ## Motivos do último veredito
 
-- Funcionalidade inédita e bem escopada para Reposição de Estoque, executável localmente por uma pessoa em Python com CSV.
-- Licença MIT conferida na API do GitHub e alternativa paga brasileira publicada com preço verificado (GestãoClick).
-- Experimento define métrica, meta e reprovação, mas avalia só recall sem limitar falsos positivos na detecção de anomalias.
-- Seção Problema cita o repositório técnico em vez de fonte direta sobre a dor no varejo brasileiro.
+- A peça técnica handle-mcp exige contas em lojas dinamarquesas, sem integração ou dados verificados de atacadistas brasileiros.
+- A fonte do problema cita apenas um repositório europeu, sem evidência brasileira da dor em mercadinhos.
+- A alternativa paga citada (Mercado Compare) não tem preço publicado e não confirma foco B2B em atacadistas.
+- A funcionalidade para o Mercavel, a licença MIT, o experimento com métrica/meta/limite e o próximo passo verificável estão bem estruturados.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

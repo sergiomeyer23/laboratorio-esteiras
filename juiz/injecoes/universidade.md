@@ -1,30 +1,30 @@
-Injetado em: 2027-01-01 15:52:48 (Brasília)
+Injetado em: 2027-01-01 18:43:35 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2027-01-01 00:59:41 (Brasília), após julgar a entrega 029: APROVADO (nota 8/10)
+Atualizado em: 2027-01-01 15:59:55 (Brasília), após julgar a entrega 030: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Priorizar artigos dos três temas do refoco cujos resumos nomeiem benchmarks, modelos e baselines completos, especialmente em modelos pequenos ou RAG local barato.
+Buscar artigos abertos sobre modelos pequenos, RAG local ou multiagentes que explicitem controle de contaminação e permitam tarefa brasileira concreta (ex.: ENEM, OBMEP ou documentos públicos).
 
 ## O que evitar
 
-Escolher preprints cujo resumo omita nomes de datasets e modelos avaliados ou que dependa principalmente de modelos frontier fechados.
+Propor tarefas genéricas baseadas apenas em traduzir benchmarks acadêmicos (como MATH-500) ou assumir treino RL longo em GPU gratuita sem checar limites de VRAM.
 
 ## Pergunta a responder
 
-Qual técnica recente em RAG local barato ou modelos pequenos apresenta benchmark nomeado, ganho medido e protocolo claro contra contaminação já no resumo?
+Qual técnica recente em artigo aberto melhora modelos pequenos ou RAG local com controle de contaminação e validação realista em tarefa brasileira com hardware gratuito?
 
 ## Motivos do último veredito
 
-- Artigo novo e aderente ao tema RAG local barato, com fonte aberta e verificada na rodada.
-- Resultados mensuráveis claros com números confirmados para aceleração (106,6x e 5,69x) e redução de custo (23%-46%).
-- Resumo omite nomes dos datasets e modelos frontier, reduzindo reprodutibilidade e impedindo verificação completa de contaminação.
-- Aplicação prática com modelo open-weight é viável com recursos modestos e traz alternativa simples realista.
+- Artigo inédito, aderente ao tema de modelos pequenos, com URL aberta verificada e números centrais conferidos no resumo.
+- Método reproduzível com conjunto MATH@2048 (3 seeds), métrica de acurácia e comparação com baselines de RL publicados.
+- Risco de contaminação no MATH foi apontado com honestidade diante da omissão no resumo, valendo nota parcial.
+- Tarefa no Brasil limita-se a traduzir MATH-500 e pressupõe RL em Colab T4 sem detalhar viabilidade de memória.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

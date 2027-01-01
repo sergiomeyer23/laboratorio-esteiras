@@ -1,17 +1,17 @@
-Gerado em: 2027-01-01 15:51:39 (Brasília)
+Gerado em: 2027-01-01 18:42:27 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 030
+Vale a partir da rodada 031
 
-## Ideia da rodada 029: alesaccoia/VoiceStreamAI (CONSERTAR)
+## Ideia da rodada 030: AmirhosseinHonardoust/Demand-Forecasting (CONSERTAR)
 
 Decisão: CONSERTAR
 
-- Motivo: A proposta promete execução local sem nuvem, mas depende de token HuggingFace para Pyannote VAD e o experimento usa áudio sintético por TTS em vez de ditado real, não validando precisão em terminologia médica nem a experiência prática.
-- Próximo passo verificável: Substituir Pyannote VAD por Silero VAD (sem token externo) e gravar 5 ditados reais de médico com consentimento para comparar WER contra as 20 frases sintéticas, verificando se a latência mediana permanece abaixo de 4 s em computador comum sem GPU.
+- Motivo: O conceito é viável e o nicho tem dor real, mas o repositório usa dados sintéticos e não é sistema de produção, exigindo validação com dados reais antes de uso.
+- Próximo passo verificável: Obter histórico de vendas em CSV de pelo menos uma loja de autopeças real (mínimo 12 meses de vendas diárias de 20 SKUs de giro alto), rodar o pipeline ARIMA/SARIMA localmente e comparar MAPE contra baseline naive numa janela de validação de 30 dias; considerar validado se MAPE <= 15% e melhoria >= 10 pontos percentuais.
 
 ## Reconferência na API do GitHub
-- Peça técnica: alesaccoia/VoiceStreamAI (https://github.com/alesaccoia/VoiceStreamAI)
+- Peça técnica: AmirhosseinHonardoust/Demand-Forecasting (https://github.com/AmirhosseinHonardoust/Demand-Forecasting)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-08-13, 962 estrelas
+- Atividade: último envio em 2026-08-10, 33 estrelas

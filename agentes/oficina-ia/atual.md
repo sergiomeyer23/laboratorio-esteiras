@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 025
-Atualizado em: 2027-01-01 15:52:30 (Brasília)
+Última rodada examinada: 026
+Atualizado em: 2027-01-01 18:43:22 (Brasília)
 
-Rodada O025
-Produto alvo: Mercavel
+Rodada O026
+Produto alvo: Caixa Fácil MEI
 
-Funcionalidade proposta: Cálculo automático do custo total da cesta por fornecedor, considerando embalagens, ofertas vigentes, taxa de entrega e pedido mínimo, para mercadinhos de bairro em capitais brasileiras
+Funcionalidade proposta: Painel de alertas financeiros em linguagem natural que identifica runway curto, margem negativa e burn rate atípico para o MEI, com recomendações de ação
 
 ## Problema
-- Problema: Mercadinhos de bairro em São Paulo precisam comparar custo de reposição entre atacadistas locais, mas embalagens diferentes, ofertas e taxas de entrega tornam a comparação manual imprecisa e demorada
-- Fonte: https://github.com/NJohansen/handle-mcp — trecho conferido pelo código: "It prices the whole list in every store: pack sizes, offers, delivery fee and minimum order."
+- Problema: MEI brasileiro sem contador dedicado não interpreta indicadores como runway e burn rate, descobrindo crises de caixa tarde; apps pagos como Caixa MEI (R$19,90/mês) e Ferramentas Financeiras (R$39,90/mês) oferecem controle mas sem alertas interpretativos locais
+- Fonte: https://github.com/afild/AFIS — trecho conferido pelo código: "flags financial red flags (low runway, negative margin, unusual burn), and provides actionable recommendations"
 
 ## Quem paga
-- Quem paga: donos de mercadinhos de bairro em capitais brasileiras
-- Por que pagaria (hipótese): precisam comparar custo de reposição entre atacadistas locais, mas embalagens, ofertas e taxas de entrega tornam a comparação manual imprecisa
-- Alternativa paga: Mercado Compare (planos pagos com buscas ilimitadas, alertas de preço e histórico completo)
-- Preço publicado: não apurado
-- Fonte: https://mercadocompare.com — trecho conferido pelo código: "Compare grátis ou assine para desbloquear buscas ilimitadas, alertas de preço e histórico completo."
+- Quem paga: MEI prestador de serviço que mistura conta pessoal e do negócio e não tem contador dedicado
+- Por que pagaria (hipótese): já paga por apps de controle financeiro com diagnóstico e alertas para evitar sustos de caixa
+- Alternativa paga: Caixa MEI (controle financeiro com assistente MEI e diagnóstico)
+- Preço publicado: R$ 19,90 /mês (plano mensal)
+- Fonte: https://caixamei.app/planos — trecho conferido pelo código: "Mensal Comece hoje e cancele quando quiser. R$ 19,90 /mês"
 
 ## Vantagem
-- Alternativa simples: Hoje o dono do mercadinho compara preços manualmente entre atacadistas locais, conciliando embalagens diferentes, ofertas vigentes, taxas de entrega e pedido mínimo, o que é demorado e impreciso.
-- Vantagem concreta: Automatiza o cálculo do custo total da cesta por fornecedor já considerando embalagens, ofertas, taxa de entrega e pedido mínimo, reduzindo erro e tempo de comparação manual.
-- Maior risco: Dependência de integração com dados de ofertas e preços de fornecedores locais e de adoção por pequenos mercadinhos que usam processos manuais.
+- Alternativa simples: Hoje o MEI costuma controlar fluxo de caixa em planilha ou não monitorar indicadores, descobrindo crise de caixa apenas quando o saldo acaba.
+- Vantagem concreta: O painel gera alertas em linguagem natural sobre runway, margem e burn rate rodando localmente sem assinatura, enquanto Caixa MEI cobra R$19,90/mês pelo controle e diagnóstico.
+- Maior risco: O MEI pode não manter dados de entrada corretos ao misturar gastos pessoais e do negócio, e heurísticas offline podem gerar alertas imprecisos sem validação contábil.
 
 ## Viabilidade
-- Peça técnica: NJohansen/handle-mcp (https://github.com/NJohansen/handle-mcp)
+- Peça técnica: afild/AFIS (https://github.com/afild/AFIS)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2027-01-01, 218 estrelas
+- Atividade: último envio em 2026-07-20, 5 estrelas
 - Execução: misto
-- Requisitos: uv, Python 3.12+, cliente MCP (Grok, Claude Code, Claude Desktop ou Codex etc.) e conta em nemlig.com, BilkaToGo ou REMA 1000; Windows on ARM não suportado por dependência cryptography
-- Menor versão para uma pessoa: A menor versão instala o MCP server localmente, envia ao agente uma lista e orçamento, e compara preços nas lojas suportadas, sem realizar pagamento automaticamente.
+- Requisitos: Python 3.10, FastAPI, SQLite local, Chart.js; LLM Mode opcional via API key Anthropic Claude; Offline Mode rule-based sem API key
+- Menor versão para uma pessoa: Menor versão usa o Offline Mode determinístico (heurísticas rule-based) do AFIS sobre SQLite local para gerar alertas em linguagem natural de runway, margem negativa e burn rate atípico, sem API externa.
 - Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 50 cestas sintéticas com 10 itens cada, 3 fornecedores simulados, embalagens e ofertas fictícias, taxa de entrega e pedido mínimo definidos
-- Saída esperada: custo total da cesta por fornecedor calculado automaticamente, com ranking dos 3 fornecedores
-- Métrica: acurácia do cálculo do custo total por fornecedor e tempo médio de comparação
-- Meta de sucesso: acerto >= 90% e tempo <= 5 min por cesta
-- Limite de reprovação: acerto < 75% ou tempo > 15 min por cesta
+- Entrada: 30 arquivos CSV sintéticos de MEI fictício, 10 por cenário rotulado (runway curto, margem negativa, burn rate atípico) mais 10 casos normais, com 6 a 12 meses de transações cada
+- Saída esperada: alertas em linguagem natural gerados pelo Offline Mode do AFIS para cada caso
+- Métrica: acurácia de detecção de alertas corretos versus rótulo conhecido do cenário
+- Meta de sucesso: acurácia >= 85%
+- Limite de reprovação: acurácia < 70%
 
 ## Decisão
-Decisão: PENDENTE
+Decisão: RECOMENDAR TESTE
 
-- Motivo: A alternativa paga citada não tem preço apurado e os requisitos mencionam lojas dinamarquesas, não atacadistas brasileiros, então a fonte de dados locais ainda não está confirmada.
-- Próximo passo verificável: Levantar 3 atacadistas de São Paulo com preços públicos verificáveis e confirmar se Mercado Compare possui plano pago com preço publicado; conclusão quando houver ao menos uma fonte brasileira verificável e preço publicado.
+- Motivo: O experimento é bem definido com 30 CSVs sintéticos rotulados por cenário e meta de acurácia >= 85%, usando apenas heurísticas offline sem API paga, o que permite validação rápida e de baixo custo.
+- Próximo passo verificável: Gerar os 30 arquivos CSV sintéticos de MEI fictício (10 por cenário rotulado mais 10 normais) e rodar o Offline Mode do AFIS sobre eles, registrando acurácia de detecção versus rótulo conhecido; conclusão quando acurácia >= 85% ou < 70%.
 
-Feito: análise para Mercavel
+Feito: análise para Caixa Fácil MEI
 Pendente: executar o próximo passo.
-Próxima tarefa: Levantar 3 atacadistas de São Paulo com preços públicos verificáveis e confirmar se Mercado Compare possui plano pago com preço publicado; conclusão quando houver ao menos uma fonte brasileira verificável e preço publicado.
+Próxima tarefa: Gerar os 30 arquivos CSV sintéticos de MEI fictício (10 por cenário rotulado mais 10 normais) e rodar o Offline Mode do AFIS sobre eles, registrando acurácia de detecção versus rótulo conhecido; conclusão quando acurácia >= 85% ou < 70%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/Vladimir-Human/ru-marketplace-mcp (GitHub, 2027-01-01)
-- https://github.com/NJohansen/handle-mcp (GitHub, 2027-01-01)
-- https://github.com/cisean/barcode_database (GitHub, 2026-01-07)
-- https://github.com/nikuscs/continentes (GitHub, 2026-09-20)
-- https://planilhas.modelosdez.com.br/financas-pessoais/planilha-de-comparacao-de-precos-de-supermercado (Página web, sem data)
-- https://www.alooferta.com.br (Página web, sem data)
-- https://mercadocompare.com (Página web, sem data)
+- https://github.com/mativallej/ai-expense-tracker-n8n (GitHub, 2026-10-29)
+- https://github.com/gupta-ritik/ExpenseTracker (GitHub, 2026-11-26)
+- https://github.com/yelinaung/expense-bot (GitHub, 2027-01-01)
+- https://github.com/afild/AFIS (GitHub, 2026-07-20)
+- https://caixamei.app/planos (Página web, sem data)
+- https://ferramentasfinanceiras.com.br/mei (Página web, sem data)
+- https://www.balancinho.com.br (Página web, sem data)

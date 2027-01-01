@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 029
-Atualizado em: 2027-01-01 15:51:39 (Brasília)
+Rodadas cobertas: até 030
+Atualizado em: 2027-01-01 18:42:27 (Brasília)
 
-## Última rodada (029): transcrição e ditado em português com modelos abertos
+## Última rodada (030): previsão de demanda e reposição de estoque com código aberto
 
-Proposta: Ditado médico em tempo real rodando localmente para pronto-socorros brasileiros, transcrevendo laudos em português sem enviar áudio para a nuvem.
+Proposta: Ferramenta local de previsão de demanda para pequenas lojas de autopeças do interior do Brasil, rodando ARIMA/SARIMA a partir do histórico de vendas em CSV.
 
 ### Problema
-- Problema: Médicos de pronto-socorro brasileiros ditam laudos em português e precisam de transcrição imediata, mas hesitam em enviar áudio de pacientes para serviços externos por causa da LGPD.
-- Fonte: https://github.com/alesaccoia/VoiceStreamAI — trecho conferido pelo código: "Near-Realtime audio transcription using self-hosted Whisper and WebSocket in Python/JS"
+- Problema: Lojas de autopeças de cidades pequenas perdem vendas por ruptura de estoque de itens de giro alto e imobilizam capital em peças paradas, porque planejam reposição por feeling ou planilha.
+- Fonte: https://github.com/AmirhosseinHonardoust/Demand-Forecasting — trecho conferido pelo código: "select an ARIMA/SARIMA model by AIC over a small grid"
 
 ### Quem paga
-- Quem paga: Médicos de pronto-socorro brasileiros que ditam laudos e precisam de transcrição imediata sem enviar áudio de pacientes para a nuvem.
-- Por que pagaria (hipótese): Eles pagariam para acelerar a produção de laudos em português mantendo o áudio local e reduzindo risco de exposição de dados de pacientes.
-- Alternativa paga: TranscritorAi, serviço brasileiro de transcrição por assinatura.
-- Preço publicado: R$ 9,90/mês no plano Standard ou R$ 49,90/mês no plano Pro.
-- Fonte: https://transcritorai.com/planos — trecho conferido pelo código: "Standard Para uso leve e regular. R$ 9,90 /mês 100 transcrições por mês Criar conta e escolher"
+- Quem paga: donos ou gestores de pequenas lojas de autopeças do interior que já investem em ferramentas de estoque e reposição
+- Por que pagaria (hipótese): porque ruptura de itens de giro alto e capital parado em peças são problemas diretos de reposição, e a previsão de demanda ajuda a manter estoque enxuto
+- Alternativa paga: plataforma Datup de planejamento de demanda e gestão de inventário com IA
+- Preço publicado: não apurado
+- Fonte: https://datup.ai/pt/blog/planejamento-de-demanda — trecho conferido pelo código: "A Datup integra seus dados e usa deep learning para prever a demanda"
 
 ### Vantagem
-- Alternativa simples: Hoje o médico dita e uma secretária ou o próprio médico digita o laudo depois, ou envia áudio para um serviço de transcrição na nuvem, o que levanta preocupações com LGPD.
-- Vantagem concreta: Transcrição em tempo real no próprio computador, sem enviar áudio de pacientes para a nuvem, reduzindo latência e risco de vazamento de dados sensíveis.
-- Maior risco: Rodar Whisper localmente pode ser lento em computador comum sem GPU e a precisão em terminologia médica em português pode ser insuficiente sem ajuste.
+- Alternativa simples: Hoje a reposição é feita por feeling ou planilha, sem previsão estatística nem intervalo de confiança para cada item de giro alto.
+- Vantagem concreta: Gera previsão ARIMA/SARIMA com intervalo de confiança e backtest rolling-origin rodando localmente sem API paga, mantendo o histórico de vendas em CSV dentro da loja.
+- Maior risco: O repositório usa dados sintéticos e avisa que não é sistema de produção, então o maior risco é adotar sem validar com dados reais da loja e sem revisão de domínio.
 
 ### Viabilidade
-- Peça técnica: alesaccoia/VoiceStreamAI (https://github.com/alesaccoia/VoiceStreamAI)
+- Peça técnica: AmirhosseinHonardoust/Demand-Forecasting (https://github.com/AmirhosseinHonardoust/Demand-Forecasting)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-08-13, 962 estrelas
-- Execução: misto
-- Requisitos: Python 3.8+, transformers, pyannote.core, pyannote.audio, websockets, asyncio, sentence-transformers, faster-whisper, navegador com JavaScript e, para Pyannote VAD, token HuggingFace; alternativa sem token usa Silero VAD com modelo Whisper pequeno.
-- Menor versão para uma pessoa: Uma versão mínima roda um servidor Python local com WebSocket, VAD local e faster-whisper, exibindo a transcrição em tempo real no navegador.
-- Prazo (estimativa): 4 semana(s)
+- Atividade: último envio em 2026-08-10, 33 estrelas
+- Execução: local
+- Requisitos: Python com dependências do requirements.txt (statsmodels/pandas) e CLI demand-forecast; sem API paga citada
+- Menor versão para uma pessoa: Script Python local lê histórico de vendas em CSV, seleciona ARIMA/SARIMA por AIC e gera previsão de 90 dias com intervalo de confiança
+- Prazo (estimativa): 3 semana(s)
 
 ### Experimento
-- Entrada: 20 frases clínicas sintéticas em português geradas por TTS (voz brasileira), com texto de referência, totalizando ~3 minutos de áudio
-- Saída esperada: transcrição em texto exibida no navegador com marcação de tempo de cada segmento
-- Métrica: latência entre fim da fala e exibição da transcrição (segundos) e taxa de erro de palavras (WER) em português
-- Meta de sucesso: latência mediana < 4 s e WER <= 15% nas 20 frases
-- Limite de reprovação: latência mediana > 10 s ou WER > 30% em mais de 5 frases
+- Entrada: Série sintética diária de 365 dias de vendas de 20 SKUs de autopeças (padrão do repositório), split 80/20, sem dados reais de clientes.
+- Saída esperada: Previsão de 30 dias com intervalo de confiança e comparação contra baseline naive/seasonal naive.
+- Métrica: MAPE e RMSE do modelo ARIMA/SARIMA selecionado por AIC versus baseline naive na janela de validação.
+- Meta de sucesso: MAPE do ARIMA/SARIMA <= 15% e melhoria de pelo menos 10 pontos percentuais sobre o baseline naive.
+- Limite de reprovação: MAPE do ARIMA/SARIMA >= 30% ou melhoria menor que 5 pontos percentuais sobre o baseline naive.
 
 ### Decisão
 Decisão: CONSERTAR
 
-- Motivo: A proposta promete execução local sem nuvem, mas depende de token HuggingFace para Pyannote VAD e o experimento usa áudio sintético por TTS em vez de ditado real, não validando precisão em terminologia médica nem a experiência prática.
-- Próximo passo verificável: Substituir Pyannote VAD por Silero VAD (sem token externo) e gravar 5 ditados reais de médico com consentimento para comparar WER contra as 20 frases sintéticas, verificando se a latência mediana permanece abaixo de 4 s em computador comum sem GPU.
+- Motivo: O conceito é viável e o nicho tem dor real, mas o repositório usa dados sintéticos e não é sistema de produção, exigindo validação com dados reais antes de uso.
+- Próximo passo verificável: Obter histórico de vendas em CSV de pelo menos uma loja de autopeças real (mínimo 12 meses de vendas diárias de 20 SKUs de giro alto), rodar o pipeline ARIMA/SARIMA localmente e comparar MAPE contra baseline naive numa janela de validação de 30 dias; considerar validado se MAPE <= 15% e melhoria >= 10 pontos percentuais.
 
 ## Ranking
 

@@ -1,55 +1,57 @@
-# Garimpo · rodada 030
+# Garimpo · rodada 031
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2027-01-01 15:54:13 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2027-01-01 18:45:03 (Brasília)
 
-Descoberta: Parsec é um runtime de agente que usa um curador aprendido para remover contexto pouco útil, reduzindo custo e tempo de execução; serve para estudar otimização de agentes com SLMs rodando localmente.
+Descoberta: O repositório implementa um sistema multiagente que automatiza fluxos completos de machine learning multimodal, transformando dados brutos em soluções de ML sem intervenção humana; serve para estudar como agentes coordenam etapas de um pipeline de ML.
 
 ## Problema
-- Problema: Desenvolvedores brasileiros que usam agentes de código pagando por token sofrem com o acúmulo de contexto a cada turno, o que eleva custo e latência das tarefas.
-- Fonte: https://github.com/daseinlabs/parsec — trecho conferido pelo código: "Everything runs on your machine with your own credentials."
+- Problema: Cooperativas agropecuárias e pequenas indústrias brasileiras possuem dados operacionais (vendas, clima, estoque) mas não têm cientistas de dados nem orçamento para projetos sob medida, deixando análises preditivas sem execução.
+- Fonte: https://github.com/autogluon/autogluon-assistant — trecho conferido pelo código: "automates end-to-end multimodal machine learning or deep learning workflows by transforming raw multimodal data into high-quality ML solutions with zero human intervention"
 
 ## Quem paga
-- Quem paga: desenvolvedores e times de produto de startups brasileiras que rodam agentes de código com APIs pagas por token
-- Por que pagaria (hipótese): para reduzir o acúmulo de contexto por turno e o custo por tarefa, já que o Parsec mede -39% no custo total
-- Alternativa paga: Kimi K3.1 Pro, API paga por token usada como modelo principal
-- Preço publicado: Entrada $2.00 / MTok Saída $10.00 / MTok
-- Fonte: https://platform.kimi.ai/pt-br — trecho conferido pelo código: "Entrada $2.00 / MTok Saída $10.00 / MTok"
+- Quem paga: cooperativas agropecuárias e pequenas indústrias brasileiras com dados operacionais mas sem cientista de dados
+- Por que pagaria (hipótese): para obter análises preditivas sem contratar cientista de dados nem pagar projetos sob medida
+- Alternativa paga: Atendente.AI Starter (agente de IA para atendimento e automação)
+- Preço publicado: R$ 99 /mês cobrado anualmente (Starter)
+- Fonte: https://www.atendente.ai/precos — trecho conferido pelo código: "Starter O essencial para começar a atender com IA R$ 99 /mês cobrado anualmente"
 
 ## Vantagem
-- Alternativa simples: Hoje o agente acumula leituras de arquivos, resultados de busca, saídas de ferramentas e raciocínio a cada turno, sem filtrar contexto antes de enviar ao modelo.
-- Vantagem concreta: O curador aprendido pontua e remove chunks pouco úteis, mantendo o conteúdo preservado byte-exact, com resultados medidos de −39% no custo, −25% no tempo e 62/100 tarefas resolvidas contra 57/100 sem compressão.
-- Maior risco: A adoção exige instalar o binário Rust e depende de componentes fechados de treino/conta; por padrão o curador envia texto de chunks limitado a 2000 caracteres, a menos que se use um host próprio, e o experimento foi feito com modelo fixo Claude Sonnet 4.6.
+- Alternativa simples: Dados operacionais ficam em planilhas e análises preditivas não são executadas por falta de cientista de dados e orçamento.
+- Vantagem concreta: O sistema automatiza todo o pipeline de ML multimodal a partir de dados brutos, sem intervenção humana, usando agentes LLM para coordenar etapas.
+- Maior risco: Depende de provedores externos de LLM (OpenAI, Anthropic, Bedrock, SageMaker) e o chat mode não executa código; precisão não validada em dados agropecuários brasileiros.
 
 ## Viabilidade
-- Peça técnica: daseinlabs/parsec (https://github.com/daseinlabs/parsec)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-28, 148 estrelas
-- Execução: misto
-- Requisitos: Rust 1.98; instaladores para macOS, Windows e Linux; plugin Claude Code; login via navegador; brain self-host opcional.
-- Menor versão para uma pessoa: Instala o binário parsec e o plugin Claude Code para comprimir contexto localmente, podendo usar scoring externo ou um brain self-hosted.
-- Prazo (estimativa): 2 semana(s)
+- Peça técnica: autogluon/autogluon-assistant (https://github.com/autogluon/autogluon-assistant)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2026-09-01, 320 estrelas
+- Execução: depende de serviço externo
+- Requisitos: Python; provedor LLM externo (Bedrock, OpenAI, Anthropic ou SageMaker); interfaces CLI, Python API, WebUI ou MCP; container Docker anunciado como em breve
+- Menor versão para uma pessoa: A menor versão funcional é o modo chat `mlzero chat`, que oferece orientação de ML sem execução de código usando um provedor LLM externo.
+- Prazo (estimativa): 4 semana(s)
 
 ## Experimento
-- Entrada: 20 tarefas públicas do SWE-bench Verified com repositórios e testes oficiais, executadas duas vezes cada (com e sem compressão), sem dados reais de clientes
-- Saída esperada: número de tarefas resolvidas pelo agente em cada braço e tempo de execução por tarefa
-- Métrica: taxa de tarefas resolvidas (pass@1) e tempo médio por tarefa, comparando com e sem a camada de compressão
-- Meta de sucesso: braço com compressão resolve pelo menos 5 tarefas a mais por 100 e reduz tempo médio em pelo menos 20% em relação ao braço sem compressão
-- Limite de reprovação: braço com compressão resolve menos tarefas ou reduz tempo em menos de 10%, reprova a proposta
+- Entrada: 150 linhas sintéticas de classificação binária com 6 atributos numéricos e categóricos, divididas em treino e teste
+- Saída esperada: modelo treinado gerado pelo pipeline multiagente e previsões no conjunto de teste
+- Métrica: acurácia do modelo no conjunto de teste, sem edição humana do código gerado
+- Meta de sucesso: acurácia >= 80%
+- Limite de reprovação: acurácia < 60% ou falha em gerar modelo executável
 
 ## Decisão
-Decisão: APTO
+Decisão: DESCARTADO
 
-- Motivo: A proposta tem métrica, meta realista e experimento controlado com tarefas públicas, embora haja dependência de componentes externos de treino/conta.
-- Próximo passo verificável: Instalar o binário parsec e executar as 20 tarefas públicas do SWE-bench Verified duas vezes cada, com e sem compressão, registrando pass@1 e tempo médio; concluir se atingir pelo menos 5 tarefas a mais por 100 e redução de pelo menos 20% no tempo.
+- Motivo: O repositório depende de provedores externos de LLM pagos (OpenAI, Anthropic, Bedrock, SageMaker) e não roda localmente sem API paga, contrariando a diretriz de preferência por execução local; o chat mode sequer executa código e a alternativa paga citada (Atendente.AI) é de atendimento, não comparável ao problema de ML preditivo.
+- Próximo passo verificável: Selecionar um repositório de agentes/multiagentes que execute localmente com modelo open-source (ex.: via Ollama) e reavaliar com o mesmo nicho de cooperativas agropecuárias, medindo acurácia >= 80% em 150 linhas sintéticas de classificação binária sem edição humana.
 
-Feito: rodada 030 de Garimpo
+Feito: rodada 031 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Instalar o binário parsec e executar as 20 tarefas públicas do SWE-bench Verified duas vezes cada, com e sem compressão, registrando pass@1 e tempo médio; concluir se atingir pelo menos 5 tarefas a mais por 100 e redução de pelo menos 20% no tempo.
+Próxima tarefa: Selecionar um repositório de agentes/multiagentes que execute localmente com modelo open-source (ex.: via Ollama) e reavaliar com o mesmo nicho de cooperativas agropecuárias, medindo acurácia >= 80% em 150 linhas sintéticas de classificação binária sem edição humana.
 
 ## Páginas abertas nesta rodada
-- https://github.com/jrz97619761/test-model-thing (GitHub, 2027-01-01)
-- https://github.com/FairyFali/SLMs-Survey (GitHub, 2026-12-24)
-- https://github.com/daseinlabs/parsec (GitHub, 2026-12-28)
-- https://github.com/kyegomez/PALI3 (GitHub, 2026-10-26)
-- https://platform.kimi.ai/pt-br (Página web, sem data)
+- https://github.com/autogluon/autogluon-assistant (GitHub, 2026-09-01)
+- https://github.com/nlpodyssey/openai-agents-go (GitHub, 2026-11-28)
+- https://github.com/AIFrontierLab/AgentArk (GitHub, 2026-10-29)
+- https://github.com/Luciole-Studio/Misaka-Agent (GitHub, 2026-12-31)
+- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
+- https://www.atendente.ai/precos (Página web, sem data)
+- https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 (Página web, sem data)

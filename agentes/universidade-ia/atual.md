@@ -1,37 +1,37 @@
-# Universidade IA · rodada 030
+# Universidade IA · rodada 031
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2027-01-01 15:53:11 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2027-01-01 18:43:55 (Brasília)
 
 ## Triagem
-- Artigo: Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery (preprint arXiv, 2026-12-31)
-- Proposta: Diagnostica Overthinking Contagion Collapse na destilação on-policy de um teacher verbose de 4B em modelos pequenos (0.6B-8B) e propõe recuperação via zero-teacher length-aware RL com Budget-GRPO.
-- Fonte: https://arxiv.org/abs/2612.49677 — trecho conferido pelo código: "Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B)"
+- Artigo: FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation (preprint arXiv, 2026-12-31)
+- Proposta: FIRMAS é um sistema multiagente de revisão de investimentos quantamental com 14 agentes LLM, onde cada afirmação é vinculada a evidências recuperadas e guardrails verificam notas e relatórios. Um backtest de 52 semanas em 15 ações europeias de grande capitalização mostra melhora na seleção por momentum e superação do benchmark MOM após custos de transação.
+- Fonte: https://arxiv.org/abs/2612.50755 — trecho conferido pelo código: "Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM."
 
 ## Método
-- Conjunto de teste: MATH@2048 (3 seeds)
-- Métrica: accuracy em pontos percentuais
-- Resultado: Budget-GRPO eleva MATH@2048 em +15.8 pp (0.6B) e +23.9 pp (1.7B); SelfSup-Budget-GRPO empata em 49.0% vs. 49.2%.
-- Referência: baselines de RL publicados (Arora & Zanette Pareto-domina ambas as escalas)
-- Risco de contaminação: Não informado no resumo; risco provável de sobreposição entre dados de treino e o benchmark MATH, não avaliado no texto.
+- Conjunto de teste: Backtest de 52 semanas em 2025 com 15 ações europeias de grande capitalização.
+- Métrica: Retornos cumulativos líquidos e brutos, além de retornos ajustados ao risco.
+- Resultado: Retornos cumulativos de 58,03% líquido e 74,19% bruto, contra 34,18% e 37,25% para o MOM.
+- Referência: Momentum (MOM), superando também todos os outros benchmarks em retornos ajustados ao risco.
+- Risco de contaminação: O resumo não discute contaminação; o risco provável é vazamento de conhecimento prévio dos LLMs sobre preços e resultados de 2025, além de possível sobreajuste ao período de teste.
 
 ## Aplicação
-- Tarefa no Brasil: Fine-tuning de Qwen3-0.6B ou 1.7B com Budget-GRPO para resolver problemas do MATH-500 em português, usando provedores gratuitos como Colab ou Hugging Face Spaces
-- Recurso: GPU gratuita (Colab T4) e budget de 1k-4k tokens por resposta
-- Quando o ganho some: O ganho desaparece acima de 4k tokens ou em modelos 8B, onde o Overthinking Contagion Collapse persiste
-- Alternativa simples: Usar SelfSup-Budget-GRPO, que iguala Budget-GRPO (49.0% vs 49.2%) sem teacher rollouts nem labels de verdade
+- Tarefa no Brasil: Reproduzir a pipeline de 14 agentes LLM para revisar 15 ações brasileiras large-cap, com guardrails de evidência e regra determinística de pesos, em backtest de 52 semanas.
+- Recurso: API de LLM de baixo custo, dados de preços e fundamentals de ações brasileiras e orçamento próximo a EUR 22 para inferência.
+- Quando o ganho some: O ganho desaparece se o unsupported share subir acima de 10.6% na síntese ou se custos superarem EUR 0.03 por brief.
+- Alternativa simples: Usar um único agente LLM com prompt de evidência e regra determinística de pesos, sem comitê.
 
 ## Parecer
 APTO (confiança média)
 
-- Próximo passo verificável: Reproduzir Budget-GRPO em Qwen3-0.6B no Colab e medir MATH@2048; sucesso se atingir +15.8 pp em 3 seeds
+- Próximo passo verificável: Rodar backtest de 52 semanas em 15 ações brasileiras medindo cumulative return net vs MOM e unsupported share por camada; concluir se net supera MOM após custos.
 
-Feito: rodada 030 de Universidade IA
+Feito: rodada 031 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: Reproduzir Budget-GRPO em Qwen3-0.6B no Colab e medir MATH@2048; sucesso se atingir +15.8 pp em 3 seeds
+Próxima tarefa: Rodar backtest de 52 semanas em 15 ações brasileiras medindo cumulative return net vs MOM e unsupported share por camada; concluir se net supera MOM após custos.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.49677 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.49664 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.49216 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.48084 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.50755 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.50113 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47592 (arXiv, 2026-12-30)

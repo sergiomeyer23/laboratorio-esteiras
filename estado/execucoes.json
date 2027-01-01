@@ -1,71 +1,64 @@
 {
  "garimpo": {
-  "quando": "2027-01-01 15:54:13",
+  "quando": "2027-01-01 18:45:03",
   "resultado": "rodada gravada",
-  "detalhe": "030 modelos pequenos e provedores gratuitos",
+  "detalhe": "031 agentes e multiagentes",
   "arquivos": [
-   "agentes/garimpo/rodadas/030-20270101T1854Z.md"
+   "agentes/garimpo/rodadas/031-20270101T2145Z.md"
   ],
   "freeai": [
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
+    "segundos": 9.1,
+    "tokens": 4323
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.2,
+    "tokens": 4242
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 5.5,
+    "tokens": 1835
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 3.6,
+    "tokens": 1685
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 6.5,
+    "tokens": 2057
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
     "segundos": 6.3,
-    "tokens": 3649
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 4.9,
-    "tokens": 2554
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 5.0,
-    "tokens": 1781
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 7.2,
-    "tokens": 2114
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 4.4,
-    "tokens": 1959
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 4.1,
-    "tokens": 1828
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 3.3,
-    "tokens": 1611
+    "tokens": 1736
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 38.9
+  "segundos": 42.9
  },
  "laboratorio": {
-  "quando": "2027-01-01 15:51:39",
+  "quando": "2027-01-01 18:42:27",
   "resultado": "rodada fechada",
-  "detalhe": "rodada 029, tema transcrição e ditado em português com modelos abertos",
+  "detalhe": "rodada 030, tema previsão de demanda e reposição de estoque com código aberto",
   "arquivos": [
-   "agentes/laboratorio-ideias/rodadas/029-5-editor.md",
+   "agentes/laboratorio-ideias/rodadas/030-5-editor.md",
    "agentes/laboratorio-ideias/atual.md",
    "agentes/laboratorio-ideias/ordens.md"
   ],
@@ -74,108 +67,115 @@
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 6.8,
-    "tokens": 4349
+    "segundos": 6.1,
+    "tokens": 4215
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 5.2,
-    "tokens": 4368
+    "segundos": 5.4,
+    "tokens": 3658
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 4.8,
-    "tokens": 1919
+    "segundos": 5.9,
+    "tokens": 1912
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 4.4,
-    "tokens": 1915
+    "segundos": 3.1,
+    "tokens": 1663
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 6.8,
-    "tokens": 2024
+    "segundos": 9.0,
+    "tokens": 1906
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 8.7,
-    "tokens": 2400
+    "segundos": 6.5,
+    "tokens": 2344
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 40.9
+  "segundos": 46.8
  },
  "oficina": {
-  "quando": "2027-01-01 15:52:30",
+  "quando": "2027-01-01 18:43:22",
   "resultado": "rodada fechada",
-  "detalhe": "O025 Mercavel",
+  "detalhe": "O026 Caixa Fácil MEI",
   "arquivos": [
-   "agentes/oficina-ia/rodadas/025-4-direcao.md"
+   "agentes/oficina-ia/rodadas/026-4-direcao.md"
   ],
   "freeai": [
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 7.1,
-    "tokens": 4551
+    "segundos": 7.9,
+    "tokens": 4546
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 5.8,
-    "tokens": 4931
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 5.6,
-    "tokens": 1849
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 5.3,
-    "tokens": 1899
+    "segundos": 8.1,
+    "tokens": 4348
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
     "segundos": 6.2,
-    "tokens": 1934
+    "tokens": 4545
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 12.5,
-    "tokens": 2388
+    "segundos": 8.0,
+    "tokens": 2213
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 5.8,
+    "tokens": 1930
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 5.9,
+    "tokens": 2092
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 4.4,
+    "tokens": 1676
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 51.3
+  "segundos": 55.3
  },
  "arbitro": {
-  "quando": "2027-01-01 15:52:48",
+  "quando": "2027-01-01 18:43:35",
   "resultado": "duelo julgado",
-  "detalhe": "L029-O025: LABORATORIO",
+  "detalhe": "L030-O026: OFICINA",
   "arquivos": [
-   "agentes/arbitro-ia/rodadas/L029-O025.md",
+   "agentes/arbitro-ia/rodadas/L030-O026.md",
    "agentes/arbitro-ia/placar.md"
   ],
   "freeai": [
@@ -183,85 +183,85 @@
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 7.9,
-    "tokens": 2672
+    "segundos": 6.6,
+    "tokens": 2325
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 7.9,
-    "tokens": 2416
+    "segundos": 5.2,
+    "tokens": 2524
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 17.2
+  "segundos": 12.9
  },
  "universidade": {
-  "quando": "2027-01-01 15:53:11",
+  "quando": "2027-01-01 18:43:55",
+  "resultado": "rodada gravada",
+  "detalhe": "031 agentes e multiagentes",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/031-20270101T2143Z.md"
+  ],
+  "freeai": [
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 6.3,
+    "tokens": 2734
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 5.4,
+    "tokens": 1242
+   },
+   {
+    "status": 200,
+    "pedido": "cheaperinference/beam-contributor",
+    "modelo": "beam-contributor",
+    "segundos": 7.8,
+    "tokens": 1586
+   }
+  ],
+  "diretriz_injetada": true,
+  "segundos": 20.1
+ },
+ "observatorio": {
+  "quando": "2027-01-01 18:44:20",
   "resultado": "rodada gravada",
   "detalhe": "030 modelos pequenos e provedores gratuitos",
   "arquivos": [
-   "agentes/universidade-ia/rodadas/030-20270101T1853Z.md"
+   "agentes/observatorio/rodadas/030-20270101T2144Z.md"
   ],
   "freeai": [
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 8.2,
-    "tokens": 3066
+    "segundos": 4.2,
+    "tokens": 2842
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 6.4,
-    "tokens": 1697
+    "segundos": 6.5,
+    "tokens": 2626
    },
    {
     "status": 200,
     "pedido": "cheaperinference/beam-contributor",
     "modelo": "beam-contributor",
-    "segundos": 8.4,
-    "tokens": 1841
+    "segundos": 5.4,
+    "tokens": 2222
    }
   ],
   "diretriz_injetada": true,
-  "segundos": 23.4
- },
- "observatorio": {
-  "quando": "2027-01-01 15:53:34",
-  "resultado": "rodada gravada",
-  "detalhe": "029 RAG local barato",
-  "arquivos": [
-   "agentes/observatorio/rodadas/029-20270101T1853Z.md"
-  ],
-  "freeai": [
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 4.9,
-    "tokens": 2552
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 7.1,
-    "tokens": 3110
-   },
-   {
-    "status": 200,
-    "pedido": "cheaperinference/beam-contributor",
-    "modelo": "beam-contributor",
-    "segundos": 6.9,
-    "tokens": 2681
-   }
-  ],
-  "diretriz_injetada": true,
-  "segundos": 23.2
+  "segundos": 25.2
  },
  "dores": {
   "quando": "2027-01-01 15:54:54",
