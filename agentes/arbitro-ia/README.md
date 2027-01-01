@@ -16,7 +16,7 @@ Comparar a entrega mais recente do Laboratório de Ideias com a da Oficina de IA
 
 4 vezes por dia, logo após a Oficina, horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-31 18:25:34, sem confronto (faltam entregas novas dos dois lados).
+Situação: ativa. Última execução: 2026-12-31 21:28:47, duelo julgado (L027-O023: EMPATE).
 
 ## Régua aplicada pelo juiz
 
@@ -28,7 +28,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 19 entrega(s)
+- [rodadas/](rodadas/): 20 entrega(s)
 - [placar.md](placar.md): placar da disputa
 
 ## Últimos vereditos do juiz

@@ -1,30 +1,30 @@
-Injetado em: 2026-12-31 18:24:47 (Brasília)
+Injetado em: 2026-12-31 21:27:51 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-31 15:59:00 (Brasília), após julgar a entrega O021: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-31 18:58:26 (Brasília), após julgar a entrega O022: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Selecionar peça open-source 100% local (parser de PDF + regras ou modelo leve offline) para o Caixa Fácil MEI, corrigindo o enquadramento fiscal do MEI (controle de caixa e declaração anual, não lucro real).
+Propor funcionalidade testável para um dos 5 produtos baseada em formatos reais usados no Brasil (ex.: XML NF-e/NFS-e ou DANFE padrão), com concorrente de preço publicado.
 
 ## O que evitar
 
-Prometer execução local/on-device apoiada em repositório que exige API paga (Gemini) ou banco hospedado (Supabase), e atribuir apuração de lucro real ao MEI.
+Importar ferramentas de padrões fiscais europeus (ZUGFeRD, XRechnung, PDF/A-3) sem evidência de adoção no Brasil, ou entregar sem preço público que comprove gasto.
 
 ## Pergunta a responder
 
-Qual biblioteca open-source com licença conferida extrai e classifica transações de extratos bancários brasileiros em PDF 100% offline em computador comum, sem API paga?
+Qual funcionalidade concreta para um dos 5 produtos usa peça open-source com licença conferida, tem concorrente com preço publicado e pode ser testada com arquivos reais do Brasil?
 
 ## Motivos do último veredito
 
-- Contradição central: promete execução local on-device, mas a peça técnica escolhida depende de Google Gemini API paga e Supabase.
-- A fonte do problema descreve apenas recurso com Gemini em repositório genérico, sem comprovar a dor específica do MEI brasileiro.
-- Erro conceitual sobre o Brasil: MEI paga DAS fixo mensal e não apura lucro real para declarar o DAS.
-- Licença MIT, experimento com métrica e limite, e alternativa paga brasileira (Caixa MEI) foram bem documentados e verificados.
+- DANFE no Brasil raramente usa PDF/A-3 com XML embutido; jasy foca padrões europeus ZUGFeRD/XRechnung, criando desencaixe com o contexto brasileiro.
+- Alternativa paga citada (TribControl) não tem preço publicado e valida arquivos XML, não DANFE em PDF/A-3, enfraquecendo a evidência de pagamento.
+- Experimento usa apenas PDF/A-3 sintéticos, o que não valida compatibilidade com DANFEs reais recebidos por escritórios contábeis brasileiros.
+- Licença MIT conferida, fontes abertas na rodada e estrutura de experimento com métrica, meta e limite atendem aos requisitos formais da Oficina.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

@@ -1,17 +1,17 @@
-Gerado em: 2026-12-31 00:42:43 (Brasília)
+Gerado em: 2026-12-31 21:27:51 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 027
+Vale a partir da rodada 028
 
-## Ideia da rodada 026: darkzOGx/youtube-automation-agent (CONSERTAR)
+## Ideia da rodada 027: breezedeus/Pix2Text (SEGUIR)
 
-Decisão: CONSERTAR
+Decisão: SEGUIR
 
-- Motivo: A evidência de quem paga ainda é indireta: Make é uma ferramenta de automação genérica e não comprova demanda específica de criadores brasileiros de YouTube por vídeos narrados e Shorts.
-- Próximo passo verificável: Entrevistar 5 criadores brasileiros de YouTube que produzem vídeos narrados e Shorts para medir horas gastas em edição e disposição a pagar por automação local, com critério de conclusão: pelo menos 3 de 5 confirmarem dor recorrente e interesse em pagar.
+- Motivo: Professores de cursinho perdem tempo redigitando fórmulas de provas e apostilas, e a alternativa paga (ChatGPT Business) custa US$20/mês; Pix2Text roda localmente em computador comum sem API paga.
+- Próximo passo verificável: Instalar Pix2Text localmente e processar 30 imagens públicas de provas de matemática (ENEM/vestibulares) com fórmulas e tabelas, gerando Markdown com LaTeX e medindo a acurácia contra gabarito manual; concluir se pelo menos 85% das fórmulas são reconhecidas corretamente em 25 das 30 imagens.
 
 ## Reconferência na API do GitHub
-- Peça técnica: darkzOGx/youtube-automation-agent (https://github.com/darkzOGx/youtube-automation-agent)
+- Peça técnica: breezedeus/Pix2Text (https://github.com/breezedeus/Pix2Text)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-21, 5928 estrelas
+- Atividade: último envio em 2026-08-23, 3311 estrelas

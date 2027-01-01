@@ -19,7 +19,7 @@ Encontrar projetos de IA que uma pessoa sozinha, com pouco dinheiro e computador
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2026-12-31 18:24:47, pulado (FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://empresadigital.pt/servicos/inteligencia-artificial/assistente-ia).
+Situação: ativa. Última execução: 2026-12-31 21:27:51, rodada fechada (rodada 027, tema modelos pequenos rodando em computador comum).
 
 ## Régua aplicada pelo juiz
 
@@ -31,7 +31,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 26 entrega(s)
+- [rodadas/](rodadas/): 27 entrega(s)
 - [ranking.md](ranking.md): ranking das ideias
 - [ordens.md](ordens.md): ordem vigente do Engenheiro
 - [ordens/](ordens/): histórico de ordens

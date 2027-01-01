@@ -1,30 +1,30 @@
-Injetado em: 2026-12-31 15:43:00 (Brasília)
+Injetado em: 2026-12-31 21:30:13 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Lab Dores BR
 
-Atualizado em: 2026-12-30 22:02:09 (Brasília), após julgar a entrega 013: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-31 16:00:53 (Brasília), após julgar a entrega 014: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar dor operacional concreta de pequenos negócios brasileiros com evidência direta de gasto na categoria específica (preço de ferramenta dedicada ou relato de quem já paga e reclama de função ausente).
+Buscar dor paga e concreta em outro pequeno negócio brasileiro fora de oficinas, varejo, contabilidade e e-commerce, comprovando lacuna funcional em softwares pagos do nicho.
 
 ## O que evitar
 
-Evitar apoiar a dor em isca digital de planilha gratuita, usar preço de ERP genérico como prova de pagamento para tarefa pontual e listar repositórios sem conferir licença.
+Repetir oficinas mecânicas, apontar problemas que dependem só de disciplina da equipe ou citar preço de ERP completo sem provar que a função falta nele.
 
 ## Pergunta a responder
 
-Qual tarefa manual repetitiva de pequenos negócios no Brasil já tem software pago específico com preço publicado e relatos concretos de insatisfação ou falta de recurso?
+Qual tarefa manual repetitiva um pequeno negócio brasileiro ainda faz fora do sistema pago por ausência de recurso específico, e quanto já paga por alternativas?
 
 ## Motivos do último veredito
 
-- Dor real no varejo físico, mas baseada em página promocional de planilha gratuita, sem relato direto de lojista ou custo mensurado.
-- Descasamento na evidência de pagamento: citou preço de ERP genérico (R$ 59,90/mês) em vez de software pago específico de checklist.
-- A seção Vantagem propõe um modelo gratuito em planilha, enfraquecendo a tese de dor paga monetizável por uma pessoa sozinha.
-- Todas as URLs citadas foram abertas e conferidas, mas os dois repositórios GitHub listados não tiveram uso nem licença verificada.
+- Fontes citadas foram todas abertas e verificadas na rodada, trazendo dor concreta em oficinas brasileiras e preços publicados em reais.
+- Não comprova se os sistemas pagos citados já oferecem controle de garantia e retorno, nem se a dor vai além de disciplina operacional.
+- Repete o segmento de oficinas mecânicas visto na rodada 009, embora com recorte novo focado em retrabalho e classificação de retornos.
+- Apresenta decisão clara, experimento verificável com métricas e viabilidade para uma pessoa sozinha no Brasil, sem depender de peça externa sem licença.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

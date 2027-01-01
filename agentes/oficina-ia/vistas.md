@@ -21,3 +21,4 @@
 - O020 | Mercavel | Digitalizar NFC-e de fornecedores locais e normalizar o preço por quilo, litro ou unidade para comparar o custo de reposição entre atacadistas da cidade. | PENDENTE
 - O021 | Caixa Fácil MEI | Importação de extrato bancário em PDF com extração e categorização automática das transações em despesa pessoal versus despesa do negócio, executada localmente  | PENDENTE
 - O022 | Validador Fiscal NF-e/NFS-e | Validação local em lote de DANFE em PDF/A-3 com XML embutido, conferindo presença de bloco Signature e extração do XML sem envio a serviço externo, para escritó | PENDENTE
+- O023 | Ditado Técnico | ditado por voz offline com hotkey push-to-talk que insere o texto transcrito diretamente no campo ativo do sistema RIS/PACS usado pela clínica | RECOMENDAR TESTE

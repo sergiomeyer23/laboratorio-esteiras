@@ -1,50 +1,48 @@
-# Observatório · rodada 026
+# Observatório · rodada 027
 
-Tema do refoco: RAG local barato
-Gerado em: 2026-12-31 18:26:15 (Brasília)
+Tema do refoco: modelos pequenos e provedores gratuitos
+Gerado em: 2026-12-31 21:29:36 (Brasília)
 
 ## Sinal
-- On-time answer rate sobe de 39.9% para 56.1% (ganho de 16.2 pp) com ReTempo versus LangChain mesmo quando LangChain compartilha retrieval; speedup médio de 1.76x em três modelos de geração.
-- Fonte: https://arxiv.org/abs/2612.47942 — trecho conferido pelo código: "raises the on-time answer rate from 39.9% to 56.1%"
+- SLMs gratuitos/localmente geram dados sintéticos tabulares com 99.1% de amostras aceitas e utilidade downstream de 96.7% do score de dados reais sem DP (85.8% com epsilon=1), enquanto ataque de membership inference fica em AUC 0.48-0.51, próximo de aleatório.
+- Fonte: https://arxiv.org/abs/2612.48084 — trecho conferido pelo código: "Downstream utility reaches 96.7% of the real-data score without DP and 85.8% at epsilon=1"
 
 ## Consistência
-Pontual e condicionado: medido em índice de 10 milhões de vetores com retrieval em hardware físico e replay de trace de computação do modelo, não em ambiente local barato sem servidor dedicado; o ganho vem de agendamento deadline-aware e divisão CPU/DPU, não de redução de custo.
+consistente: 180 configurações em 8 SLMs e 4 benchmarks, com rejeição schema-aware por construção; o sinal explica-se pela validação de esquema tipado e não pela escala do modelo, já que um LLM de 20B não superou os SLMs.
 
 ## Ponte para o Brasil
-Advogados brasileiros precisam de sigilo profissional (OAB) e muitos escritórios pequenos não têm GPU nem budget para API paga; máquina típica é notebook com 8-16 GB RAM e CPU x86.
+A adoção no Brasil depende de dados tabulares sensíveis, como cadastro e crédito, e de capacidade local; SLMs como Phi podem rodar localmente, mas o SAGE foi avaliado em benchmarks públicos não brasileiros.
 
 ## Quem paga
-- Quem paga: escritórios de advocacia de médio porte que precisam responder clientes sobre processos com base em documentos internos sob LGPD
-- Por que pagaria (hipótese): dados processuais são sensíveis e não podem ser enviados a APIs externas; um RAG local evita vazamento e atende prazos processuais
-- Alternativa paga: MonoChat Growth (base de conhecimento com RAG e VectorDB)
-- Preço publicado: US$ 150 de crédito para o primeiro mês de Growth
-- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
+- Quem paga: Departamentos de ciência de dados de fintechs brasileiras sujeitas à LGPD
+- Por que pagaria (hipótese): Precisam gerar dados sintéticos tabulares válidos para treinar modelos de risco sem expor registros sensíveis, reduzindo dependência de API paga.
+- Alternativa paga: APIs de IA generativa do Google Cloud (Gemini) para tarefas de IA
+- Preço publicado: US$300 em créditos para novos clientes
+- Fonte: https://cloud.google.com/ai/apis?hl=pt-BR — trecho conferido pelo código: "Client novos ganham US$ 300 em créditos para executar, testar e implantar cargas de trabalho."
 
 ## Peça aberta para teste local
-- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-31, 6437 estrelas
+- Peça técnica: microsoft/PhiCookBook (https://github.com/microsoft/PhiCookBook)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-12-24, 3917 estrelas
 
 ## Contraprova
-Não há evidência de escritório brasileiro usando DPU ou serving deadline-aware como ReTempo; AutoRAG (Apache-2.0) já faz RAG local sem Docker, mas sem agendamento por prazo nem medição de on-time answer rate.
+Não há evidência de uso do SAGE nem de métricas de utilidade e privacidade em bases brasileiras; a alternativa paga citada é o Google Cloud Gemini, com US$300 em créditos para novos clientes.
 
 ## Direção
 DESCARTADO para teste local
 
-- Pergunta verificável: Um notebook de 8 GB RAM rodando AutoRAG consegue responder em até 10 s sobre um corpus de 500 PDFs jurídicos em português sem API paga?
-- Próximo passo verificável: Clonar AutoRAG, indexar 50 PDFs de contratos em português e medir tempo de resposta e acurácia em 20 perguntas; critério de conclusão é relatório com mediana de latência e taxa de acerto.
+- Pergunta verificável: Um SLM local gera tabela sintética de cadastro de crédito com 99,1% de amostras aceitas e utilidade downstream de pelo menos 85,8% do score de dados reais em uma base brasileira anonimizada?
+- Próximo passo verificável: Rodar Phi localmente com o PhiCookBook para gerar dados sintéticos de uma base de cadastro brasileira anonimizada e medir aceitação por schema e utilidade downstream; conclusão se a utilidade atingir pelo menos 85,8%.
 
-Feito: rodada 026 de Observatório
+Feito: rodada 027 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Clonar AutoRAG, indexar 50 PDFs de contratos em português e medir tempo de resposta e acurácia em 20 perguntas; critério de conclusão é relatório com mediana de latência e taxa de acerto.
+Próxima tarefa: Rodar Phi localmente com o PhiCookBook para gerar dados sintéticos de uma base de cadastro brasileira anonimizada e medir aceitação por schema e utilidade downstream; conclusão se a utilidade atingir pelo menos 85,8%.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47942 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47207 (arXiv, 2026-12-29)
-- https://pt.fastbots.ai/knowledge-base-chatbot (Página web, sem data)
-- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
-- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
-- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2026-12-31)
-- https://github.com/u14app/neo-chat (GitHub, 2026-12-20)
+- https://arxiv.org/abs/2612.49036 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.48084 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.44518 (arXiv, 2026-12-28)
+- https://arxiv.org/abs/2612.33432 (arXiv, 2026-12-20)
+- https://cloud.google.com/ai/apis?hl=pt-BR (Página web, sem data)
+- https://github.com/microsoft/PhiCookBook (GitHub, 2026-12-24)
+- https://github.com/breezedeus/Pix2Text (GitHub, 2026-08-23)

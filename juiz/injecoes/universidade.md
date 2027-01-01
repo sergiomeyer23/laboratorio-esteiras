@@ -1,30 +1,30 @@
-Injetado em: 2026-12-31 18:25:34 (Brasília)
+Injetado em: 2026-12-31 21:28:47 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2026-12-31 15:59:24 (Brasília), após julgar a entrega 026: APROVADO (nota 7/10)
+Atualizado em: 2026-12-31 18:58:49 (Brasília), após julgar a entrega 027: APROVADO (nota 9/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Priorizar artigos recentes nos três temas do refoco cujo resumo informe conjunto de teste nomeado, métricas quantitativas e execução real em hardware modesto (CPU ou GPU única comum).
+Manter o rigor metodológico e a verificação de resultados numéricos nos temas do refoco, ancorando a tarefa prática em datasets, exames ou rotinas concretas do Brasil em português.
 
 ## O que evitar
 
-Selecionar artigos de infraestrutura dependentes de hardware especializado (como DPU ou clusters grandes) ou com resumos que omitam o benchmark avaliado.
+Apenas traduzir a tarefa original do artigo sem adaptá-la a um cenário brasileiro específico e omitir risco de contaminação prévia no pré-treino de benchmarks públicos.
 
 ## Pergunta a responder
 
-Qual método recente de agentes, RAG local barato ou modelos pequenos apresenta ganho medido em benchmark nomeado e roda diretamente em CPU ou GPU modesta no Brasil?
+Qual artigo recente dos temas do refoco traz ganho ou limite mensurável com método reproduzível que possa ser testado diretamente em uma tarefa concreta em português no Brasil com hardware modesto?
 
 ## Motivos do último veredito
 
-- Artigo inédito sobre RAG com fonte aberta e verificada na rodada, sem repetição de rodadas anteriores.
-- Resultados quantitativos claros e conferidos: speedup de até 16,66x sobre LangChain e on-time rate de 39,9% para 56,1%.
-- Conjunto de teste e risco de contaminação ausentes no resumo foram declarados com honestidade, reduzindo pontos nos respectivos critérios.
-- Tarefa no Brasil é concreta, mas o método original depende de DPU e 10M vetores, limitando o ganho em recursos modestos.
+- Artigo recente e inédito em modelos pequenos, com fonte verificada e resultado negativo bem fundamentado em números e intervalo de confiança.
+- Método reproduzível, trazendo conjuntos de teste (MedQA e MedMCQA), métrica de acurácia e comparação contra camadas aleatórias e piso de ruído.
+- Aborda vazamento entre treino e teste via conjunto trancado e memorização, embora pudesse comentar risco de contaminação prévia no pré-treino.
+- Tarefa no Brasil é viável com recursos modestos, mas replica o experimento genérico sem ancorar em contexto brasileiro concreto como Revalida ou português.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===
