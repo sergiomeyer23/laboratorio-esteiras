@@ -1,49 +1,50 @@
-# Observatório · rodada 028
+# Observatório · rodada 029
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2027-01-01 00:51:13 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2027-01-01 15:53:34 (Brasília)
 
 ## Sinal
-- Em 3.500 auditorias ao vivo, o Llama-3.1-8B apresenta 32,4% de over-refusal e 0% de CPA em handoffs de análise citada, enquanto atinge 100% em reputation rug-pulls, mostrando que bloqueios errôneos concentram-se em handoffs legítimos com gatilhos de risco superficial.
-- Fonte: https://arxiv.org/abs/2612.50113 — trecho conferido pelo código: "Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls"
+- CIH-Shield reduz excesso de custo de saida em 23%-46% sob ataques overt e 5,6%-10,4% sob ataques covert RL, triando contextos em 95 ms.
+- Fonte: https://arxiv.org/abs/2612.50090 — trecho conferido pelo código: "It reduces excess output cost by 23%-46% under overt cost and answer-poisoning attacks, and by 5.6%-10.4% under covert RL attacks."
 
 ## Consistência
-O sinal é consistente como padrão de blind spot entre famílias de modelos, e o que mais o explica é o uso de filtros de palavra-chave de superfície, que marcam 0,0% de CPA ao bloquear handoffs autorizados com conteúdo sensível entre aspas.
+Consistente para ataques overt, com ganho mais modesto sob ataques covert RL; o mesmo sinal de prefill e usado como defesa com limiares calibrados em dados benignos.
 
 ## Ponte para o Brasil
-O sinal é relevante onde houver multiagentes com handoffs de análise citada e filtros de runtime, mas no Brasil a adoção depende de infraestrutura local (Ollama/vLLM) e de custo de operação em reais, não de API paga.
+Adoção viável em escritórios de advocacia de médio porte (10-50 advogados) com corpus jurídico em português, desde que a triagem de 95 ms rode em CPU local sem GPU dedicada.
 
 ## Quem paga
-- Quem paga: PMEs brasileiras com 200+ atendimentos por mês via WhatsApp que já contratam agentes de IA
-- Por que pagaria (hipótese): porque a operação contínua de atendimento ao cliente exige agente que responda sem intervenção humana e que não bloqueie handoffs legítimos
-- Alternativa paga: Agente de WhatsApp com IA em plataforma semipronta com modelo de linguagem e integrações comuns
-- Preço publicado: R$ 800 – R$ 2.500 por mês de operação
-- Fonte: https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 — trecho conferido pelo código: "Agente de WhatsApp com IA Plataforma semipronta + modelo de linguagem + integrações comuns R$ 8.000 – R$ 25.000 R$ 800 – R$ 2.500 PMEs com 200+ atendimentos/mês"
+- Quem paga: Empresas brasileiras de médio e grande porte com atendimento ao cliente via WhatsApp e base de conhecimento interna
+- Por que pagaria (hipótese): Porque 72% delas planejam implementar IA conversacional e precisam de respostas baseadas em documentos proprietários com custo controlado e sem depender de API paga
+- Alternativa paga: Fineguide e DocsBot, SaaS de chatbot com base de conhecimento treinada em documentos próprios
+- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
+- Fonte: https://autoomatic.app/insights/como-criar-um-chatbot-com-ia-que-responde-so-pelos-seus-docs — trecho conferido pelo código: "72% das empresas brasileiras de medio e grande porte planejam implementar alguma forma de IA conversacional ate o final de 2025"
 
 ## Peça aberta para teste local
-- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-24, 7211 estrelas
+- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2027-01-01, 6464 estrelas
 
 ## Contraprova
-Já existe no Brasil agente de WhatsApp com IA em plataforma semipronta a R$ 800–R$ 2.500 por mês, indicando demanda por automação conversacional, mas não há evidência publicada de over-refusal em handoffs legítimos nesse nicho.
+Fineguide e DocsBot são SaaS de chatbot com base própria, mas sem preço publicado nas fontes abertas; AutoRAG (Apache-2.0) já oferece RAG local gratuito, reduzindo a urgência de pagar por defesa anti-custo.
 
 ## Direção
 APTO para teste local
 
-- Pergunta verificável: Com o demo local do open-multi-agent sem API key, um handoff de análise citada em português dispara bloqueio indevido em qual porcentagem dos casos?
-- Próximo passo verificável: Rodar o demo local do repositório, substituir o handoff por análise citada em português sobre reputação de fornecedor e registrar se o scheduler bloqueia ou permite, com critério de conclusão de 20 execuções documentadas.
+- Pergunta verificável: O CIH-Shield tria contextos em 95 ms em hardware típico de escritório brasileiro (CPU, sem GPU) com corpus jurídico em português?
+- Próximo passo verificável: Instalar AutoRAG localmente, injetar um passage envenenado em um corpus jurídico em PT-BR e medir tempo de triagem e redução de custo de saída; conclusão se a triagem ficar em 95 ms ou menos em CPU.
 
-Feito: rodada 028 de Observatório
+Feito: rodada 029 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar o demo local do repositório, substituir o handoff por análise citada em português sobre reputação de fornecedor e registrar se o scheduler bloqueia ou permite, com critério de conclusão de 20 execuções documentadas.
+Próxima tarefa: Instalar AutoRAG localmente, injetar um passage envenenado em um corpus jurídico em PT-BR e medir tempo de triagem e redução de custo de saída; conclusão se a triagem ficar em 95 ms ou menos em CPU.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.50113 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
-- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
-- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2026-12-24)
-- https://github.com/langroid/langroid (GitHub, 2026-12-30)
+- https://arxiv.org/abs/2612.50090 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.49463 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
+- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
+- https://docsbot.ai/pt (Página web, sem data)
+- https://autoomatic.app/insights/como-criar-um-chatbot-com-ia-que-responde-so-pelos-seus-docs (Página web, sem data)
+- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2027-01-01)
+- https://github.com/u14app/neo-chat (GitHub, 2027-01-01)

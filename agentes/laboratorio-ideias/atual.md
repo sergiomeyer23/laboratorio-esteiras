@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 028
-Atualizado em: 2027-01-01 00:49:38 (Brasília)
+Rodadas cobertas: até 029
+Atualizado em: 2027-01-01 15:51:39 (Brasília)
 
-## Última rodada (028): extração de dados de notas fiscais e boletos com IA aberta
+## Última rodada (029): transcrição e ditado em português com modelos abertos
 
-Proposta: Ferramenta local de extração de dados de NF-e e boletos para oficinas mecânicas autônomas, sem API paga.
+Proposta: Ditado médico em tempo real rodando localmente para pronto-socorros brasileiros, transcrevendo laudos em português sem enviar áudio para a nuvem.
 
 ### Problema
-- Problema: Oficinas mecânicas autônomas recebem dezenas de notas fiscais de peças e boletos de fornecedores por mês e digitam manualmente os dados no sistema de gestão financeira.
-- Fonte: https://github.com/sifter-ai/sifter — trecho conferido pelo código: "Open-source document intelligence engine — schema-driven extraction, NL query, MCP server, Python and TypeScript SDKs. Self-hostable under MIT."
+- Problema: Médicos de pronto-socorro brasileiros ditam laudos em português e precisam de transcrição imediata, mas hesitam em enviar áudio de pacientes para serviços externos por causa da LGPD.
+- Fonte: https://github.com/alesaccoia/VoiceStreamAI — trecho conferido pelo código: "Near-Realtime audio transcription using self-hosted Whisper and WebSocket in Python/JS"
 
 ### Quem paga
-- Quem paga: Oficinas mecânicas autônomas que recebem NF-e e boletos de fornecedores
-- Por que pagaria (hipótese): Para eliminar horas de digitação manual e reduzir erro humano no lançamento financeiro
-- Alternativa paga: OMNI OCR para Notas Fiscais
-- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
-- Fonte: https://omnisistema.com/servicos/ocr-notas-fiscais — trecho conferido pelo código: "3h por dia em digitação manual média por colaborador"
+- Quem paga: Médicos de pronto-socorro brasileiros que ditam laudos e precisam de transcrição imediata sem enviar áudio de pacientes para a nuvem.
+- Por que pagaria (hipótese): Eles pagariam para acelerar a produção de laudos em português mantendo o áudio local e reduzindo risco de exposição de dados de pacientes.
+- Alternativa paga: TranscritorAi, serviço brasileiro de transcrição por assinatura.
+- Preço publicado: R$ 9,90/mês no plano Standard ou R$ 49,90/mês no plano Pro.
+- Fonte: https://transcritorai.com/planos — trecho conferido pelo código: "Standard Para uso leve e regular. R$ 9,90 /mês 100 transcrições por mês Criar conta e escolher"
 
 ### Vantagem
-- Alternativa simples: Digitar manualmente os campos de cada NF-e e boleto no sistema de gestão financeira da oficina.
-- Vantagem concreta: Extrai campos estruturados de NF-e e boletos em lote com schema inferido, permitindo consultas exatas por agregação em vez de busca por similaridade, sem API paga ao rodar localmente.
-- Maior risco: Depende de um LLM API key configurável e MongoDB no self-hosting, o que pode afastar oficinas sem suporte técnico.
+- Alternativa simples: Hoje o médico dita e uma secretária ou o próprio médico digita o laudo depois, ou envia áudio para um serviço de transcrição na nuvem, o que levanta preocupações com LGPD.
+- Vantagem concreta: Transcrição em tempo real no próprio computador, sem enviar áudio de pacientes para a nuvem, reduzindo latência e risco de vazamento de dados sensíveis.
+- Maior risco: Rodar Whisper localmente pode ser lento em computador comum sem GPU e a precisão em terminologia médica em português pode ser insuficiente sem ajuste.
 
 ### Viabilidade
-- Peça técnica: sifter-ai/sifter (https://github.com/sifter-ai/sifter)
+- Peça técnica: alesaccoia/VoiceStreamAI (https://github.com/alesaccoia/VoiceStreamAI)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-09-17, 55 estrelas
+- Atividade: último envio em 2026-08-13, 962 estrelas
 - Execução: misto
-- Requisitos: Docker Compose, MongoDB próprio e chave de API de LLM; self-hostable sob MIT
-- Menor versão para uma pessoa: A menor versão self-hosted roda o Sifter via Docker Compose com MongoDB próprio e extração schema-driven usando chave de LLM, processando NF-e e boletos em lote.
-- Prazo (estimativa): 2 semana(s)
+- Requisitos: Python 3.8+, transformers, pyannote.core, pyannote.audio, websockets, asyncio, sentence-transformers, faster-whisper, navegador com JavaScript e, para Pyannote VAD, token HuggingFace; alternativa sem token usa Silero VAD com modelo Whisper pequeno.
+- Menor versão para uma pessoa: Uma versão mínima roda um servidor Python local com WebSocket, VAD local e faster-whisper, exibindo a transcrição em tempo real no navegador.
+- Prazo (estimativa): 4 semana(s)
 
 ### Experimento
-- Entrada: 20 documentos sintéticos (10 NF-e e 10 boletos) gerados com campos conhecidos (fornecedor, número, data de emissão, valor total, CNPJ), sem dados reais de clientes
-- Saída esperada: registro estruturado por documento com os campos extraídos (fornecedor, número, data, valor, CNPJ) e status de extração
-- Métrica: taxa de acerto de campos extraídos por documento, comparada ao gabarito (ground truth)
-- Meta de sucesso: acerto >= 90% dos campos nos 20 documentos
-- Limite de reprovação: acerto < 75% dos campos nos 20 documentos
+- Entrada: 20 frases clínicas sintéticas em português geradas por TTS (voz brasileira), com texto de referência, totalizando ~3 minutos de áudio
+- Saída esperada: transcrição em texto exibida no navegador com marcação de tempo de cada segmento
+- Métrica: latência entre fim da fala e exibição da transcrição (segundos) e taxa de erro de palavras (WER) em português
+- Meta de sucesso: latência mediana < 4 s e WER <= 15% nas 20 frases
+- Limite de reprovação: latência mediana > 10 s ou WER > 30% em mais de 5 frases
 
 ### Decisão
 Decisão: CONSERTAR
 
-- Motivo: O produto depende de chave de API de LLM e MongoDB próprio, o que conflita com a preferência por execução local sem API paga e afasta oficinas mecânicas sem suporte técnico.
-- Próximo passo verificável: Simplificar o self-hosting removendo a dependência de MongoDB e testar extração em 20 documentos sintéticos (10 NF-e e 10 boletos) com meta de acerto >= 90% dos campos.
+- Motivo: A proposta promete execução local sem nuvem, mas depende de token HuggingFace para Pyannote VAD e o experimento usa áudio sintético por TTS em vez de ditado real, não validando precisão em terminologia médica nem a experiência prática.
+- Próximo passo verificável: Substituir Pyannote VAD por Silero VAD (sem token externo) e gravar 5 ditados reais de médico com consentimento para comparar WER contra as 20 frases sintéticas, verificando se a latência mediana permanece abaixo de 4 s em computador comum sem GPU.
 
 ## Ranking
 

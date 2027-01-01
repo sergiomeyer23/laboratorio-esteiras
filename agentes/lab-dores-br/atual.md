@@ -1,43 +1,45 @@
-# Lab Dores BR · execução 015
+# Lab Dores BR · execução 016
 
-Público: pequena construtora
-Gerado em: 2026-12-31 21:31:27 (Brasília)
+Público: escritório de contabilidade
+Gerado em: 2027-01-01 15:54:54 (Brasília)
 
 ## Dor
-- Tarefa: Solicitações feitas por WhatsApp, e-mail, planilhas ou até verbalmente
-- Custo para o negócio: Atrasos, retrabalho, erros de compra, falhas de aprovação e perda de controle financeiro
-- Fonte: https://blog.vivaworks.com.br/como-organizar-requisi%C3%A7%C3%B5es-em-construtoras-e-eliminar-retrabalho-nas-obras — trecho conferido pelo código: "Solicitações feitas por WhatsApp, e-mail, planilhas ou até verbalmente geram atrasos, retrabalho, erros de compra"
+- Tarefa: Corrigir lançamentos, revisar obrigações acessórias e refazer conciliações
+- Custo para o negócio: perda de tempo e da oportunidade de oferecer consultoria estratégica ao cliente
+- Fonte: https://www.tron.com.br/blog/o-fim-do-retrabalho-na-contabilidade-como-estruturar-a-automacao — trecho conferido pelo código: "Corrigir lançamentos, revisar obrigações acessórias, refazer conciliações e lidar com erros"
 
 ## Quem paga
-- Quem paga: gestores de pequenas construtoras que sofrem com retrabalho em compras e aprovações
-- Por que pagaria (hipótese): porque a desorganização das requisições gera atrasos, retrabalho e perda de controle financeiro nas obras
-- Alternativa paga: sistemas de fluxo de requisições digitais para construtoras (citados genericamente na fonte)
-- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
-- Fonte: https://blog.vivaworks.com.br/como-organizar-requisi%C3%A7%C3%B5es-em-construtoras-e-eliminar-retrabalho-nas-obras — trecho conferido pelo código: "Solicitações feitas por WhatsApp, e-mail, planilhas ou até verbalmente geram atrasos"
+- Quem paga: Escritórios de contabilidade brasileiros com carteira enxuta, de até 15 clientes
+- Por que pagaria (hipótese): Para automatizar lançamentos, obrigações acessórias e conciliações e liberar tempo para consultoria estratégica ao cliente
+- Alternativa paga: Ultracontador, sistema contábil com plano Essencial
+- Preço publicado: R$ 297 /mês
+- Fonte: https://ultracontador.com.br/precos — trecho conferido pelo código: "Essencial Para o escritório com carteira enxuta que quer tudo em ordem. R$ 297 /mês"
 
 ## Vantagem
-- Alternativa simples: Hoje as solicitações são feitas por WhatsApp, e-mail, planilhas ou verbalmente, sem campos obrigatórios nem rastreio de aprovação.
-- Vantagem concreta: Um fluxo estruturado com perguntas obrigatórias e rastreabilidade reduz pedidos duplicados, informações incompletas e retrabalho entre obra e escritório.
-- Maior risco: O maior risco é a equipe continuar usando canais informais se o mapeamento de processos e aprovações não for adotado na rotina.
+- Alternativa simples: Hoje o escritório corrige lançamentos, revisa obrigações acessórias e refaz conciliações manualmente, conferindo a mesma guia várias vezes quando os dados do cliente não vêm integrados.
+- Vantagem concreta: Estruturar processos automatizados elimina gargalos operacionais e reduz falhas humanas, devolvendo tempo para a consultoria estratégica ao cliente em vez de retrabalho.
+- Maior risco: O maior risco é de adoção: se os dados do cliente continuarem fragmentados ou analógicos, a automação não elimina o retrabalho e exige reorganização de processos antes de escalar.
 
 ## Experimento
-- Entrada: 50 requisições sintéticas: 25 com campos obrigatórios faltantes ou duplicadas e 25 completas e únicas, simulando obra e escritório.
-- Saída esperada: contagem de requisições aprovadas de primeira sem retrabalho em cada grupo.
-- Métrica: taxa de aprovação de primeira (first-pass approval rate) por grupo.
-- Meta de sucesso: grupo estruturado com taxa >= 90% de aprovação de primeira.
-- Limite de reprovação: grupo estruturado com taxa < 75% reprova a proposta.
+- Entrada: 100 lançamentos sintéticos de extrato bancário e 100 obrigações acessórias sintéticas (ex.: SPED fiscal simulado), totalizando 200 itens de teste.
+- Saída esperada: Lista de inconsistências detectadas automaticamente e sugestões de conciliação/revisão para cada item.
+- Métrica: Percentual de itens que não exigem correção manual após a automação.
+- Meta de sucesso: acerto >= 85% dos itens sem retrabalho manual.
+- Limite de reprovação: acerto < 60% dos itens sem retrabalho manual.
 
 ## Decisão
 Decisão: INVESTIGAR
 
-- Motivo: Dor concreta e experimento desenhado, mas nenhuma alternativa paga com preço publicado foi identificada nas fontes para validar disposição a pagar.
-- Próximo passo verificável: Identificar pelo menos 3 sistemas brasileiros de requisição para construtoras com preço publicado e comparar funcionalidades com o fluxo proposto; critério de conclusão: tabela com nome, preço e funcionalidades coletadas de fontes oficiais.
+- Motivo: Dor concreta de retrabalho manual em lançamentos, obrigações acessórias e conciliações em escritórios com até 15 clientes, com alternativa paga publicada (Ultracontador Essencial a R$ 297/mês) e métrica de acerto verificável.
+- Próximo passo verificável: Processar os 200 itens sintéticos (100 lançamentos de extrato e 100 obrigações acessórias) e medir o percentual que não exige correção manual; concluir se o acerto atinge a meta de 85%.
 
 Feito: dor levantada
 Pendente: executar o próximo passo.
-Próxima tarefa: Identificar pelo menos 3 sistemas brasileiros de requisição para construtoras com preço publicado e comparar funcionalidades com o fluxo proposto; critério de conclusão: tabela com nome, preço e funcionalidades coletadas de fontes oficiais.
+Próxima tarefa: Processar os 200 itens sintéticos (100 lançamentos de extrato e 100 obrigações acessórias) e medir o percentual que não exige correção manual; concluir se o acerto atinge a meta de 85%.
 
 ## Páginas abertas nesta rodada
-- https://blog.vivaworks.com.br/como-organizar-requisi%C3%A7%C3%B5es-em-construtoras-e-eliminar-retrabalho-nas-obras (Página web, sem data)
-- https://github.com/alibaba/ROCK (GitHub, 2026-12-31)
-- https://github.com/alexgrebeshok-coder/ai-pmo-skills (GitHub, 2026-02-20)
+- https://www.tron.com.br/blog/o-fim-do-retrabalho-na-contabilidade-como-estruturar-a-automacao (Página web, sem data)
+- https://www.ledware.com.br/2026/04/29/quanto-custa-sistema-contabil-escritorio-2026-faixas-preco-roi (Página web, sem data)
+- https://ultracontador.com.br/precos (Página web, sem data)
+- https://github.com/browser-act/skills (GitHub, 2026-11-04)
+- https://github.com/andrewdwallo/erpsaas (GitHub, 2026-03-05)

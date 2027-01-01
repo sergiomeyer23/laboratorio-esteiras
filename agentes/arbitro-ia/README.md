@@ -16,7 +16,7 @@ Comparar a entrega mais recente do Laboratório de Ideias com a da Oficina de IA
 
 4 vezes por dia, logo após a Oficina, horário de Brasília.
 
-Situação: ativa. Última execução: 2027-01-01 00:50:28, duelo julgado (L028-O024: OFICINA).
+Situação: ativa. Última execução: 2027-01-01 15:52:48, duelo julgado (L029-O025: LABORATORIO).
 
 ## Régua aplicada pelo juiz
 
@@ -28,15 +28,15 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 21 entrega(s)
+- [rodadas/](rodadas/): 22 entrega(s)
 - [placar.md](placar.md): placar da disputa
 
 ## Últimos vereditos do juiz
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2027-01-01 00:58:57 | [L028-O024](../../juiz/vereditos/arbitro-L028-O024-20270101T005857.md) | APROVADO | 9 | Aplicou a mesma régua de 0 a 5 aos dois lados, com justificativa ponto a ponto e resultado coerente (Oficina 4×3). |
 | 2026-12-31 21:58:48 | [L027-O023](../../juiz/vereditos/arbitro-L027-O023-20261231T215848.md) | APROVADO | 9 | Aplicou a mesma régua de 0 a 5 aos dois lados, justificou item a item e declarou empate coerente com o placar 4×4. |
 | 2026-12-31 00:58:34 | [L026-O020](../../juiz/vereditos/arbitro-L026-O020-20261231T005834.md) | APROVADO | 9 | Aplicou a mesma régua de 0 a 5 aos dois lados, justificou ponto a ponto e declarou empate coerente com o placar 3×3. |
 | 2026-12-30 21:59:40 | [L025-O019](../../juiz/vereditos/arbitro-L025-O019-20261230T215940.md) | APROVADO | 9 | Aplicou a mesma régua de 0 a 5 aos dois lados com justificativas ponto a ponto e resultado coerente (Oficina 4×3). |
 | 2026-12-30 18:59:49 | [L024-O018](../../juiz/vereditos/arbitro-L024-O018-20261230T185949.md) | APROVADO | 9 | Aplicou a mesma régua de 0 a 5 aos dois lados, com justificativa ponto a ponto e resultado EMPATE (4×4) coerente com as notas. |
-| 2026-12-30 15:59:30 | [L023-O017](../../juiz/vereditos/arbitro-L023-O017-20261230T155930.md) | APROVADO | 9 | Aplicou a régua de 0 a 5 com critérios idênticos aos dois lados, justificou ponto a ponto e somou placar coerente (3 x 4). |

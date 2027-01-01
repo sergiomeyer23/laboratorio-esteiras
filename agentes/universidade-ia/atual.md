@@ -1,37 +1,37 @@
-# Universidade IA · rodada 029
+# Universidade IA · rodada 030
 
-Tema do refoco: RAG local barato
-Gerado em: 2027-01-01 00:50:50 (Brasília)
+Tema do refoco: modelos pequenos e provedores gratuitos
+Gerado em: 2027-01-01 15:53:11 (Brasília)
 
 ## Triagem
-- Artigo: Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation (preprint arXiv, 2026-12-31)
-- Proposta: O artigo propõe ler sinais de raciocínio estendido a partir de ativações de prefill antes da decodificação, extraindo duas direções quase ortogonais de Conflict-Induced Hesitation (CIH) para atacar custo de inferência em RAG (HARP) e defender (CIH-Shield) contextos recuperados.
-- Fonte: https://arxiv.org/abs/2612.50090 — trecho conferido pelo código: "accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy"
+- Artigo: Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery (preprint arXiv, 2026-12-31)
+- Proposta: Diagnostica Overthinking Contagion Collapse na destilação on-policy de um teacher verbose de 4B em modelos pequenos (0.6B-8B) e propõe recuperação via zero-teacher length-aware RL com Budget-GRPO.
+- Fonte: https://arxiv.org/abs/2612.49677 — trecho conferido pelo código: "Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B)"
 
 ## Método
-- Conjunto de teste: held-out reasoning queries e cinco modelos frontier não vistos (não nomeados no resumo)
-- Métrica: amplificação de custo de saída (comprimento da cadeia de raciocínio) e acurácia de resposta
-- Resultado: HARP acelera scoring de recompensa em 106,6x e RL completo em 5,69x igualando o baseline; CIH-Shield reduz custo excessivo em 23%-46% sob ataques overt e 5,6%-10,4% sob ataques covert RL
-- Referência: baseline de recompensa decodificada (decoded-reward baseline)
-- Risco de contaminação: risco provável moderado: as direções CIH vêm de um modelo proxy open-weight e são aplicadas a modelos frontier não vistos, mas o resumo não detalha divisão de dados nem medidas anti-leakage
+- Conjunto de teste: MATH@2048 (3 seeds)
+- Métrica: accuracy em pontos percentuais
+- Resultado: Budget-GRPO eleva MATH@2048 em +15.8 pp (0.6B) e +23.9 pp (1.7B); SelfSup-Budget-GRPO empata em 49.0% vs. 49.2%.
+- Referência: baselines de RL publicados (Arora & Zanette Pareto-domina ambas as escalas)
+- Risco de contaminação: Não informado no resumo; risco provável de sobreposição entre dados de treino e o benchmark MATH, não avaliado no texto.
 
 ## Aplicação
-- Tarefa no Brasil: Implementar o CIH-Shield como filtro de contextos recuperados em um pipeline RAG local com modelo open-weight, calibrando thresholds benignos para bloquear passagens suspeitas antes da geração.
-- Recurso: Modelo open-weight com acesso às ativações de prefill, direções CIH congeladas e infraestrutura capaz de executar triagem em cerca de 95 ms por contexto.
-- Quando o ganho some: O ganho de 23%-46% de redução de custo excessivo desaparece quando o ataque não induz hesitação por conflito ou quando o modelo-alvo não apresenta projeções CIH alinhadas às direções extraídas.
-- Alternativa simples: Adotar limites simples de comprimento de resposta, timeout de geração e cache de resultados para conter custo de inferência sem análise de ativações.
+- Tarefa no Brasil: Fine-tuning de Qwen3-0.6B ou 1.7B com Budget-GRPO para resolver problemas do MATH-500 em português, usando provedores gratuitos como Colab ou Hugging Face Spaces
+- Recurso: GPU gratuita (Colab T4) e budget de 1k-4k tokens por resposta
+- Quando o ganho some: O ganho desaparece acima de 4k tokens ou em modelos 8B, onde o Overthinking Contagion Collapse persiste
+- Alternativa simples: Usar SelfSup-Budget-GRPO, que iguala Budget-GRPO (49.0% vs 49.2%) sem teacher rollouts nem labels de verdade
 
 ## Parecer
 APTO (confiança média)
 
-- Próximo passo verificável: Configurar o screening em 95 ms sobre um conjunto local de contextos recuperados e medir a redução percentual do custo excessivo de saída em relação ao baseline sem filtro.
+- Próximo passo verificável: Reproduzir Budget-GRPO em Qwen3-0.6B no Colab e medir MATH@2048; sucesso se atingir +15.8 pp em 3 seeds
 
-Feito: rodada 029 de Universidade IA
+Feito: rodada 030 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: Configurar o screening em 95 ms sobre um conjunto local de contextos recuperados e medir a redução percentual do custo excessivo de saída em relação ao baseline sem filtro.
+Próxima tarefa: Reproduzir Budget-GRPO em Qwen3-0.6B no Colab e medir MATH@2048; sucesso se atingir +15.8 pp em 3 seeds
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.50090 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.49463 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.49677 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.49664 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.49216 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.48084 (arXiv, 2026-12-30)

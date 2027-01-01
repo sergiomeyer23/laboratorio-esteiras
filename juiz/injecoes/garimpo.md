@@ -1,30 +1,30 @@
-Injetado em: 2027-01-01 00:51:13 (Brasília)
+Injetado em: 2027-01-01 15:53:34 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2026-12-31 22:00:32 (Brasília), após julgar a entrega 028: AJUSTAR (nota 6/10)
+Atualizado em: 2027-01-01 01:00:36 (Brasília), após julgar a entrega 029: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositórios pouco visíveis nos temas do refoco com execução e requisitos conferidos, voltados a PMEs ou profissionais brasileiros pagantes.
+Buscar repositórios pouco visíveis fora do nicho jurídico/contábil, apurando preço publicado de alternativas pagas brasileiras e verificando suporte real ao português.
 
 ## O que evitar
 
-Mirar bancos e fintechs, deixar requisitos de execução sem checagem ou usar preço de produto diferente do problema resolvido.
+Repetir escritórios de advocacia e contabilidade como cliente padrão ou deixar preço de alternativa paga sem apuração nas fontes abertas.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível do refoco roda em computador comum com custo mínimo e tem alternativa paga diretamente comparável para PMEs no Brasil?
+Qual repositório pouco visível de agentes, RAG local ou SLM suporta português de forma comprovada e compete com ferramenta paga de preço público no Brasil?
 
 ## Motivos do último veredito
 
-- Alvo em bancos e fintechs não cabe para uma pessoa sozinha com pouco dinheiro.
-- Execução e requisitos não documentados impedem validar uso em computador comum.
-- Preço citado é de chatbot para PMEs, desalinhado de depuração de falhas para bancos.
-- Experimento referencia dataset Who&When no Hugging Face sem abrir nem verificar a URL.
+- Repositório pouco visível (211 estrelas), licença MIT conferida na API e todas as fontes citadas foram abertas na rodada.
+- Aderente ao refoco de RAG local barato, com execução em CPU, experimento mensurável e próximo passo verificável.
+- Alternativa paga citada (DocsBot) é genérica e sem preço publicado apurado, enfraquecendo a evidência de disposição a pagar no nicho.
+- Repete o nicho de advocacia e contabilidade das rodadas 026 e 027 e não avalia suporte do ModernBERT/SPLADE ao português jurídico.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===
