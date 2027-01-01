@@ -4,119 +4,119 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 14,
-   "aprovadas": 3,
+   "julgamentos": 15,
+   "aprovadas": 4,
    "ajustes": 10,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "028",
-    "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2027-01-01 00:58:32",
-    "motivo": "Contradição interna: promete ferramenta local sem API paga, mas a peça técnica exige chave de API de LLM e MongoDB."
+    "entrega": "029",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2027-01-01 15:58:49",
+    "motivo": "Aderente ao tema de transcrição em português, com licença MIT conferida e fontes reais abertas na rodada."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 14,
+   "julgamentos": 15,
    "aprovadas": 6,
-   "ajustes": 4,
+   "ajustes": 5,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O024",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2027-01-01 00:58:57",
-    "motivo": "Funcionalidade inédita e bem escopada para Reposição de Estoque, executável localmente por uma pessoa em Python com CSV."
+    "entrega": "O025",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2027-01-01 15:59:14",
+    "motivo": "A peça técnica handle-mcp exige contas em lojas dinamarquesas, sem integração ou dados verificados de atacadistas brasileiros."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 15,
+   "julgamentos": 16,
    "aprovadas": 6,
-   "ajustes": 8,
+   "ajustes": 9,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "029",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2027-01-01 01:00:36",
-    "motivo": "Repositório pouco visível (211 estrelas), licença MIT conferida na API e todas as fontes citadas foram abertas na rodada."
+    "entrega": "030",
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2027-01-01 16:00:47",
+    "motivo": "Parsec é otimizador de agentes para Claude Code e APIs pagas, não de modelos pequenos ou provedores gratuitos como declarado."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 15,
+   "julgamentos": 16,
    "aprovadas": 4,
-   "ajustes": 9,
+   "ajustes": 10,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "028",
-    "veredito": "APROVADO",
-    "nota": 7,
-    "quando": "2027-01-01 01:00:10",
-    "motivo": "Sinal novo e relevante em agentes e multiagentes, com todas as 3 fontes abertas na rodada e licença MIT conferida na peça técnica."
+    "entrega": "029",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2027-01-01 16:00:19",
+    "motivo": "Desalinhamento entre o sinal (CIH-Shield, defesa contra ataques) e a peça técnica (AutoRAG), misturados no próximo passo sem código ou licença do CIH-Shield."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 16,
-   "aprovadas": 10,
+   "julgamentos": 17,
+   "aprovadas": 11,
    "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "029",
+    "entrega": "030",
     "veredito": "APROVADO",
     "nota": 8,
-    "quando": "2027-01-01 00:59:41",
-    "motivo": "Artigo novo e aderente ao tema RAG local barato, com fonte aberta e verificada na rodada."
+    "quando": "2027-01-01 15:59:55",
+    "motivo": "Artigo inédito, aderente ao tema de modelos pequenos, com URL aberta verificada e números centrais conferidos no resumo."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 12,
-   "aprovadas": 7,
+   "julgamentos": 13,
+   "aprovadas": 8,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L028-O024",
+    "entrega": "L029-O025",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2027-01-01 00:59:17",
-    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, com justificativa ponto a ponto e resultado coerente (Oficina 4×3)."
+    "quando": "2027-01-01 15:59:33",
+    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados com justificativa ponto a ponto e resultado coerente (4 a 3)."
    }
   },
   "dores": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 6,
+   "julgamentos": 7,
    "aprovadas": 2,
-   "ajustes": 4,
+   "ajustes": 5,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "015",
+    "entrega": "016",
     "veredito": "AJUSTAR",
     "nota": 6,
-    "quando": "2026-12-31 22:00:58",
-    "motivo": "Dor concreta e inédita para pequenas construtoras brasileiras, aplicável a uma pessoa sozinha e com próximo passo verificável."
+    "quando": "2027-01-01 16:01:19",
+    "motivo": "Dor ampla demais (lançamentos, conciliação e obrigações acessórias juntos) e extraída de blog promocional, sem relato concreto de tarefa pontual ou lacuna."
    }
   }
  },
@@ -135,7 +135,8 @@
    "025",
    "026",
    "027",
-   "028"
+   "028",
+   "029"
   ],
   "oficina": [
    "O011",
@@ -151,7 +152,8 @@
    "O021",
    "O022",
    "O023",
-   "O024"
+   "O024",
+   "O025"
   ],
   "garimpo": [
    "013",
@@ -168,7 +170,8 @@
    "026",
    "027",
    "028",
-   "029"
+   "029",
+   "030"
   ],
   "observatorio": [
    "012",
@@ -185,7 +188,8 @@
    "025",
    "026",
    "027",
-   "028"
+   "028",
+   "029"
   ],
   "universidade": [
    "013",
@@ -203,7 +207,8 @@
    "026",
    "027",
    "028",
-   "029"
+   "029",
+   "030"
   ],
   "arbitro": [
    "L013-O011",
@@ -217,7 +222,8 @@
    "L025-O019",
    "L026-O020",
    "L027-O023",
-   "L028-O024"
+   "L028-O024",
+   "L029-O025"
   ],
   "dores": [
    "009",
@@ -225,7 +231,8 @@
    "012",
    "013",
    "014",
-   "015"
+   "015",
+   "016"
   ]
  }
 }

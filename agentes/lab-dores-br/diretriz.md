@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Lab Dores BR
 
-Atualizado em: 2026-12-31 22:00:58 (Brasília), após julgar a entrega 015: AJUSTAR (nota 6/10)
+Atualizado em: 2027-01-01 16:01:19 (Brasília), após julgar a entrega 016: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Comprovar disposição a pagar em pequenas construtoras coletando pelo menos 3 sistemas brasileiros concorrentes com preços públicos e funcionalidades de requisição de obra.
+Recortar uma única tarefa manual repetitiva ou função ausente em software pago de pequenos negócios brasileiros, com relato direto de usuários (fóruns, Reclame Aqui, avaliações).
 
 ## O que evitar
 
-Basear dor e pagamento em um único artigo de blog genérico ou abrir repositórios irrelevantes sem verificar preços e alternativas pagas reais.
+Dores genéricas retiradas de blogs de marketing de ERPs, agrupar múltiplos processos complexos (como SPED e conciliação) e soluções vagas.
 
 ## Pergunta a responder
 
-Quais 3 sistemas brasileiros de gestão de compras/requisições para pequenas construtoras publicam preços, quanto custam e quais funções críticas ainda deixam descobertas?
+Qual tarefa única e repetitiva falha ou falta em um sistema pago usado por pequenos negócios brasileiros, com relatos reais de usuários dispostos a pagar?
 
 ## Motivos do último veredito
 
-- Dor concreta e inédita para pequenas construtoras brasileiras, aplicável a uma pessoa sozinha e com próximo passo verificável.
-- Falta evidência de quem paga: nenhuma alternativa paga concreta foi nomeada nem houve preço publicado nas fontes abertas.
-- Apoia-se em uma única fonte de blog sem data, repetida para dor e pagamento, sem comprovação de gasto real.
-- Repositórios abertos na rodada não foram utilizados nem tiveram licença conferida, sem agregar evidência à entrega.
+- Dor ampla demais (lançamentos, conciliação e obrigações acessórias juntos) e extraída de blog promocional, sem relato concreto de tarefa pontual ou lacuna.
+- Vantagem concreta ficou genérica ('estruturar processos automatizados') e o escopo com SPED fiscal e conciliação é pesado para uma pessoa sozinha.
+- Preço publicado (Ultracontador R$ 297/mês) é de ERP completo, sem evidenciar qual função falta nele para justificar pagamento à parte.
+- Fontes citadas foram todas abertas e verificadas, e o público (escritório contábil) não repete rodadas anteriores.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

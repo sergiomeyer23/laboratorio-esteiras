@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2027-01-01 01:00:10 (Brasília), após julgar a entrega 028: APROVADO (nota 7/10)
+Atualizado em: 2027-01-01 16:00:19 (Brasília), após julgar a entrega 029: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Trazer achado novo com peça técnica aberta ainda não usada nas rodadas recentes e comprador brasileiro diretamente ligado ao problema medido no sinal.
+Buscar sinais de RAG local barato com repositório aberto e licença conferida do próprio método do paper, aplicáveis a pessoa sozinha ou microempresa brasileira, com preço publicado de alternativa paga.
 
 ## O que evitar
 
-Repetir open-multi-agent e o mesmo recorte genérico de PMEs com bot de WhatsApp da rodada 025, ou sugerir vLLM sem comprovar uso em PC comum.
+Parear paper sem código verificado com repositório não relacionado no próximo passo, alternar o perfil de cliente entre seções e listar concorrentes sem apurar preços.
 
 ## Pergunta a responder
 
-Qual técnica aberta de RAG local barato, SLM ou multiagentes inédito resolve uma dor paga específica no Brasil rodando em computador comum sem GPU?
+Qual técnica de RAG local barato com implementação aberta licenciada entrega ganho mensurável em CPU comum e substitui uma ferramenta paga com preço público no Brasil?
 
 ## Motivos do último veredito
 
-- Sinal novo e relevante em agentes e multiagentes, com todas as 3 fontes abertas na rodada e licença MIT conferida na peça técnica.
-- Próximo passo verificável e objetivo, com pergunta mensurável e critério de conclusão de 20 execuções locais.
-- Recicla a peça open-multi-agent e o mesmo bloco de Quem paga de WhatsApp da rodada 025, com encaixe fraco no problema de handoffs.
-- Ponte para o Brasil cita vLLM sem detalhar viabilidade real em computador comum para uma pessoa sozinha.
+- Desalinhamento entre o sinal (CIH-Shield, defesa contra ataques) e a peça técnica (AutoRAG), misturados no próximo passo sem código ou licença do CIH-Shield.
+- Incoerência de público: a ponte cita escritórios de advocacia médios, enquanto Quem paga aponta empresas médias e grandes com WhatsApp.
+- Evidência de pagamento fraca: alternativas pagas sem preço publicado e dado genérico de 2025 sobre chatbot, não sobre defesa anti-custo.
+- Foco em ataques covert RL e médias/grandes empresas distancia a entrega da aplicabilidade prática para uma pessoa sozinha no Brasil.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

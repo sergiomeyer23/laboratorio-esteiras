@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2027-01-01 01:00:36 (Brasília), após julgar a entrega 029: APROVADO (nota 8/10)
+Atualizado em: 2027-01-01 16:00:47 (Brasília), após julgar a entrega 030: AJUSTAR (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar repositórios pouco visíveis fora do nicho jurídico/contábil, apurando preço publicado de alternativas pagas brasileiras e verificando suporte real ao português.
+Garimpar repositórios pouco visíveis alinhados de fato ao tema escolhido da rodada, testáveis localmente com baixo custo ou provedores gratuitos.
 
 ## O que evitar
 
-Repetir escritórios de advocacia e contabilidade como cliente padrão ou deixar preço de alternativa paga sem apuração nas fontes abertas.
+Classificar ferramentas voltadas a APIs pagas ou Claude Code como modelos pequenos/gratuitos e propor experimentos caros como 40 rodadas de SWE-bench.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível de agentes, RAG local ou SLM suporta português de forma comprovada e compete com ferramenta paga de preço público no Brasil?
+Qual repositório pouco visível e com licença aberta resolve uma dor concreta no Brasil rodando de fato em SLM local ou provedor gratuito?
 
 ## Motivos do último veredito
 
-- Repositório pouco visível (211 estrelas), licença MIT conferida na API e todas as fontes citadas foram abertas na rodada.
-- Aderente ao refoco de RAG local barato, com execução em CPU, experimento mensurável e próximo passo verificável.
-- Alternativa paga citada (DocsBot) é genérica e sem preço publicado apurado, enfraquecendo a evidência de disposição a pagar no nicho.
-- Repete o nicho de advocacia e contabilidade das rodadas 026 e 027 e não avalia suporte do ModernBERT/SPLADE ao português jurídico.
+- Parsec é otimizador de agentes para Claude Code e APIs pagas, não de modelos pequenos ou provedores gratuitos como declarado.
+- Fontes citadas foram abertas na rodada e a licença MIT do repositório foi conferida na API do GitHub.
+- Recorte brasileiro é genérico e o experimento de 40 rodadas no SWE-bench Verified pesa no orçamento de uma pessoa sozinha.
+- Alternativa paga citada (Kimi K3.1 Pro) mostra gasto em tokens, mas não corresponde ao ecossistema Claude Code do repositório.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
