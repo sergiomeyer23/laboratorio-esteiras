@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2027-01-01 16:00:47 (Brasília), após julgar a entrega 030: AJUSTAR (nota 7/10)
+Atualizado em: 2027-01-01 19:00:43 (Brasília), após julgar a entrega 031: AJUSTAR (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositórios pouco visíveis alinhados de fato ao tema escolhido da rodada, testáveis localmente com baixo custo ou provedores gratuitos.
+Garimpar repositório público pouco visível de agentes ou multiagentes com licença conferida que execute localmente (ex.: Ollama ou modelo open-source), aplicável a pequenos negócios brasileiros.
 
 ## O que evitar
 
-Classificar ferramentas voltadas a APIs pagas ou Claude Code como modelos pequenos/gratuitos e propor experimentos caros como 40 rodadas de SWE-bench.
+Evitar peças dependentes de APIs externas pagas sem execução local e evitar citar preços de ferramentas de outro nicho como alternativa paga.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível e com licença aberta resolve uma dor concreta no Brasil rodando de fato em SLM local ou provedor gratuito?
+Qual repositório pouco visível de agentes ou multiagentes roda localmente em computador comum e possui alternativa paga diretamente comparável no mesmo nicho brasileiro?
 
 ## Motivos do último veredito
 
-- Parsec é otimizador de agentes para Claude Code e APIs pagas, não de modelos pequenos ou provedores gratuitos como declarado.
-- Fontes citadas foram abertas na rodada e a licença MIT do repositório foi conferida na API do GitHub.
-- Recorte brasileiro é genérico e o experimento de 40 rodadas no SWE-bench Verified pesa no orçamento de uma pessoa sozinha.
-- Alternativa paga citada (Kimi K3.1 Pro) mostra gasto em tokens, mas não corresponde ao ecossistema Claude Code do repositório.
+- Repositório aderente ao refoco de multiagentes, com licença Apache-2.0 conferida e todas as URLs abertas e verificadas na rodada.
+- Alternativa paga citada (Atendente.AI, atendimento) é incompatível com o problema de ML preditivo, deixando sem evidência real de quem paga.
+- Peça exige APIs externas pagas e o modo mínimo não executa código, reduzindo viabilidade para pessoa só com pouco dinheiro.
+- Descarte foi honesto e trouxe experimento e próximo passo verificável, mas a próxima rodada precisa achar peça executável localmente.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
