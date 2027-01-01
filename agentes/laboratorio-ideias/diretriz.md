@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-31 21:58:18 (Brasília), após julgar a entrega 027: APROVADO (nota 8/10)
+Atualizado em: 2027-01-01 00:58:32 (Brasília), após julgar a entrega 028: AJUSTAR (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Avançar para o próximo tema da fila do Laboratório de Ideias (como extração de notas fiscais/boletos) trazendo preço publicado de concorrente direto do nicho e verificando suporte nativo ao português.
+Buscar peça open-source com licença permissiva que rode 100% local (sem API paga nem banco pesado) para extrair dados de boletos e DANFEs em PDF ou imagem no Brasil.
 
 ## O que evitar
 
-Usar planos genéricos de IA (como ChatGPT Business) como referência única de preço e propor ferramentas que exijam instalação técnica complexa sem plano de empacotamento simples.
+Propor ferramentas que exijam chave de API paga ou infraestrutura pesada (MongoDB e Docker complexo) chamando-as de locais sem custo, ou ignorar que NF-e já tem XML.
 
 ## Pergunta a responder
 
-Qual repositório com licença permissiva conferida resolve uma dor recorrente em português no Brasil com preço de concorrente direto publicado e instalação viável para usuário não técnico?
+Qual ferramenta aberta roda em computador comum sem API paga para extrair boletos e PDFs fiscais no Brasil, e quanto pequenos negócios pagam hoje por alternativas?
 
 ## Motivos do último veredito
 
-- Aderência total ao tema de modelos pequenos locais, com peça técnica ativa, licença MIT conferida e todas as fontes abertas na rodada.
-- Próximo passo concreto e verificável, com experimento definido em 30 provas de ENEM/vestibular, métrica clara, meta e limite de reprovação.
-- Referência de preço usa ChatGPT Business (genérico) em vez de concorrente direto de OCR matemático como o próprio Mathpix citado.
-- Faltou confirmar suporte real do OCR local ao português e como reduzir a barreira de instalação técnica para professores.
+- Contradição interna: promete ferramenta local sem API paga, mas a peça técnica exige chave de API de LLM e MongoDB.
+- Próximo passo ignora a dependência de API de LLM e não verifica suporte a modelos locais leves ou custo real.
+- Alternativa paga citada não tem preço publicado e falta evidência de disposição a pagar de oficinas mecânicas autônomas.
+- Licença MIT conferida, fontes verificadas e experimento bem definido, mas NF-e já possui XML estruturado no Brasil.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

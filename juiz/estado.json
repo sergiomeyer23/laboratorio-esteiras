@@ -4,102 +4,102 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 13,
+   "julgamentos": 14,
    "aprovadas": 3,
-   "ajustes": 9,
+   "ajustes": 10,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "027",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-31 21:58:18",
-    "motivo": "Aderência total ao tema de modelos pequenos locais, com peça técnica ativa, licença MIT conferida e todas as fontes abertas na rodada."
+    "entrega": "028",
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2027-01-01 00:58:32",
+    "motivo": "Contradição interna: promete ferramenta local sem API paga, mas a peça técnica exige chave de API de LLM e MongoDB."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 13,
-   "aprovadas": 5,
+   "julgamentos": 14,
+   "aprovadas": 6,
    "ajustes": 4,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O023",
+    "entrega": "O024",
     "veredito": "APROVADO",
     "nota": 8,
-    "quando": "2026-12-31 21:58:48",
-    "motivo": "Funcionalidade clara para o Ditado Técnico, com execução local, licença MIT conferida e experimento contendo métrica, meta e limite de reprovação."
+    "quando": "2027-01-01 00:58:57",
+    "motivo": "Funcionalidade inédita e bem escopada para Reposição de Estoque, executável localmente por uma pessoa em Python com CSV."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 14,
-   "aprovadas": 5,
+   "julgamentos": 15,
+   "aprovadas": 6,
    "ajustes": 8,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "028",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-31 22:00:32",
-    "motivo": "Alvo em bancos e fintechs não cabe para uma pessoa sozinha com pouco dinheiro."
+    "entrega": "029",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2027-01-01 01:00:36",
+    "motivo": "Repositório pouco visível (211 estrelas), licença MIT conferida na API e todas as fontes citadas foram abertas na rodada."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 14,
-   "aprovadas": 3,
+   "julgamentos": 15,
+   "aprovadas": 4,
    "ajustes": 9,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "027",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-31 22:00:02",
-    "motivo": "Evidência de quem paga é fraca: US$300 em créditos promocionais do Google Cloud não comprova preço real nem gasto com dados sintéticos."
+    "entrega": "028",
+    "veredito": "APROVADO",
+    "nota": 7,
+    "quando": "2027-01-01 01:00:10",
+    "motivo": "Sinal novo e relevante em agentes e multiagentes, com todas as 3 fontes abertas na rodada e licença MIT conferida na peça técnica."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 15,
-   "aprovadas": 9,
+   "julgamentos": 16,
+   "aprovadas": 10,
    "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "028",
+    "entrega": "029",
     "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2026-12-31 21:59:40",
-    "motivo": "Artigo recente em agentes e multiagentes, com URL aberta na rodada e trecho central conferido sem repetição de trabalhos anteriores."
+    "nota": 8,
+    "quando": "2027-01-01 00:59:41",
+    "motivo": "Artigo novo e aderente ao tema RAG local barato, com fonte aberta e verificada na rodada."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 11,
-   "aprovadas": 6,
+   "julgamentos": 12,
+   "aprovadas": 7,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L027-O023",
+    "entrega": "L028-O024",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-31 21:59:15",
-    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, justificou item a item e declarou empate coerente com o placar 4×4."
+    "quando": "2027-01-01 00:59:17",
+    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, com justificativa ponto a ponto e resultado coerente (Oficina 4×3)."
    }
   },
   "dores": {
@@ -134,7 +134,8 @@
    "024",
    "025",
    "026",
-   "027"
+   "027",
+   "028"
   ],
   "oficina": [
    "O011",
@@ -149,7 +150,8 @@
    "O020",
    "O021",
    "O022",
-   "O023"
+   "O023",
+   "O024"
   ],
   "garimpo": [
    "013",
@@ -165,7 +167,8 @@
    "025",
    "026",
    "027",
-   "028"
+   "028",
+   "029"
   ],
   "observatorio": [
    "012",
@@ -181,7 +184,8 @@
    "024",
    "025",
    "026",
-   "027"
+   "027",
+   "028"
   ],
   "universidade": [
    "013",
@@ -198,7 +202,8 @@
    "025",
    "026",
    "027",
-   "028"
+   "028",
+   "029"
   ],
   "arbitro": [
    "L013-O011",
@@ -211,7 +216,8 @@
    "L024-O018",
    "L025-O019",
    "L026-O020",
-   "L027-O023"
+   "L027-O023",
+   "L028-O024"
   ],
   "dores": [
    "009",

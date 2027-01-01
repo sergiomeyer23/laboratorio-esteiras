@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2026-12-31 21:58:48 (Brasília), após julgar a entrega O023: APROVADO (nota 8/10)
+Atualizado em: 2027-01-01 00:58:57 (Brasília), após julgar a entrega O024: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Na próxima rodada da Oficina de IA, escolher um dos outros produtos (ex.: Reposição de Estoque ou Mercavel) e incluir métrica de qualidade junto ao ganho de tempo.
+Propor funcionalidade testável para outro produto da lista (ex.: Mercavel ou Caixa Fácil MEI) com experimento que combine sensibilidade e limite de falsos positivos.
 
 ## O que evitar
 
-Usar README de ferramenta como prova da dor brasileira, escolher concorrente genérico sem aderência local ou medir velocidade ignorando taxa de erro e retrabalho.
+Usar repositório técnico como fonte da dor de mercado ou métricas unilaterais (como só recall) que podem ser burladas por excesso de alertas.
 
 ## Pergunta a responder
 
-Qual funcionalidade testável para outro dos 5 produtos tem dor comprovada em fonte brasileira, concorrente pago local e experimento que mede eficiência com qualidade?
+Qual funcionalidade local de baixo custo resolve uma dor documentada de um dos outros 4 produtos com métrica balanceada de sucesso e reprovação?
 
 ## Motivos do último veredito
 
-- Funcionalidade clara para o Ditado Técnico, com execução local, licença MIT conferida e experimento contendo métrica, meta e limite de reprovação.
-- Todas as URLs citadas foram abertas na rodada, mas o README do OpenWhispr não comprova a dor clínica brasileira em RIS/PACS.
-- A alternativa paga (EchoInk Pro em USD) é genérica e não evidencia preço ou demanda específica do setor médico brasileiro.
-- O experimento mede apenas tempo bruto de ditado, sem contabilizar taxa de erro em termos técnicos nem tempo de revisão.
+- Funcionalidade inédita e bem escopada para Reposição de Estoque, executável localmente por uma pessoa em Python com CSV.
+- Licença MIT conferida na API do GitHub e alternativa paga brasileira publicada com preço verificado (GestãoClick).
+- Experimento define métrica, meta e reprovação, mas avalia só recall sem limitar falsos positivos na detecção de anomalias.
+- Seção Problema cita o repositório técnico em vez de fonte direta sobre a dor no varejo brasileiro.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
