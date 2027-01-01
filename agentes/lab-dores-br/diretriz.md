@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Lab Dores BR
 
-Atualizado em: 2026-12-31 16:00:53 (Brasília), após julgar a entrega 014: APROVADO (nota 8/10)
+Atualizado em: 2026-12-31 22:00:58 (Brasília), após julgar a entrega 015: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar dor paga e concreta em outro pequeno negócio brasileiro fora de oficinas, varejo, contabilidade e e-commerce, comprovando lacuna funcional em softwares pagos do nicho.
+Comprovar disposição a pagar em pequenas construtoras coletando pelo menos 3 sistemas brasileiros concorrentes com preços públicos e funcionalidades de requisição de obra.
 
 ## O que evitar
 
-Repetir oficinas mecânicas, apontar problemas que dependem só de disciplina da equipe ou citar preço de ERP completo sem provar que a função falta nele.
+Basear dor e pagamento em um único artigo de blog genérico ou abrir repositórios irrelevantes sem verificar preços e alternativas pagas reais.
 
 ## Pergunta a responder
 
-Qual tarefa manual repetitiva um pequeno negócio brasileiro ainda faz fora do sistema pago por ausência de recurso específico, e quanto já paga por alternativas?
+Quais 3 sistemas brasileiros de gestão de compras/requisições para pequenas construtoras publicam preços, quanto custam e quais funções críticas ainda deixam descobertas?
 
 ## Motivos do último veredito
 
-- Fontes citadas foram todas abertas e verificadas na rodada, trazendo dor concreta em oficinas brasileiras e preços publicados em reais.
-- Não comprova se os sistemas pagos citados já oferecem controle de garantia e retorno, nem se a dor vai além de disciplina operacional.
-- Repete o segmento de oficinas mecânicas visto na rodada 009, embora com recorte novo focado em retrabalho e classificação de retornos.
-- Apresenta decisão clara, experimento verificável com métricas e viabilidade para uma pessoa sozinha no Brasil, sem depender de peça externa sem licença.
+- Dor concreta e inédita para pequenas construtoras brasileiras, aplicável a uma pessoa sozinha e com próximo passo verificável.
+- Falta evidência de quem paga: nenhuma alternativa paga concreta foi nomeada nem houve preço publicado nas fontes abertas.
+- Apoia-se em uma única fonte de blog sem data, repetida para dor e pagamento, sem comprovação de gasto real.
+- Repositórios abertos na rodada não foram utilizados nem tiveram licença conferida, sem agregar evidência à entrega.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

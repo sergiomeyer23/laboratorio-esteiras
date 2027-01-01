@@ -4,119 +4,119 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 12,
-   "aprovadas": 2,
+   "julgamentos": 13,
+   "aprovadas": 3,
    "ajustes": 9,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "026",
-    "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2026-12-31 00:58:08",
-    "motivo": "Peça MIT verificada e aderente ao tema de agentes de automação, sem repetir achados anteriores e com experimento concreto."
+    "entrega": "027",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-31 21:58:18",
+    "motivo": "Aderência total ao tema de modelos pequenos locais, com peça técnica ativa, licença MIT conferida e todas as fontes abertas na rodada."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 12,
-   "aprovadas": 4,
+   "julgamentos": 13,
+   "aprovadas": 5,
    "ajustes": 4,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O022",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2026-12-31 18:58:26",
-    "motivo": "DANFE no Brasil raramente usa PDF/A-3 com XML embutido; jasy foca padrões europeus ZUGFeRD/XRechnung, criando desencaixe com o contexto brasileiro."
+    "entrega": "O023",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2026-12-31 21:58:48",
+    "motivo": "Funcionalidade clara para o Ditado Técnico, com execução local, licença MIT conferida e experimento contendo métrica, meta e limite de reprovação."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 13,
+   "julgamentos": 14,
    "aprovadas": 5,
-   "ajustes": 7,
+   "ajustes": 8,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "027",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-31 18:59:38",
-    "motivo": "Repositório recente e pouco visível (vegaml) adere bem ao tema de modelos pequenos locais e tem licença Apache-2.0 conferida."
+    "entrega": "028",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-31 22:00:32",
+    "motivo": "Alvo em bancos e fintechs não cabe para uma pessoa sozinha com pouco dinheiro."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 13,
+   "julgamentos": 14,
    "aprovadas": 3,
-   "ajustes": 8,
+   "ajustes": 9,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "026",
+    "entrega": "027",
     "veredito": "AJUSTAR",
     "nota": 6,
-    "quando": "2026-12-31 18:59:15",
-    "motivo": "Sinal central (ReTempo com DPU e 10M vetores) foge de RAG local barato e não roda em notebook comum brasileiro."
+    "quando": "2026-12-31 22:00:02",
+    "motivo": "Evidência de quem paga é fraca: US$300 em créditos promocionais do Google Cloud não comprova preço real nem gasto com dados sintéticos."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 14,
-   "aprovadas": 8,
+   "julgamentos": 15,
+   "aprovadas": 9,
    "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "027",
+    "entrega": "028",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-31 18:58:49",
-    "motivo": "Artigo recente e inédito em modelos pequenos, com fonte verificada e resultado negativo bem fundamentado em números e intervalo de confiança."
+    "quando": "2026-12-31 21:59:40",
+    "motivo": "Artigo recente em agentes e multiagentes, com URL aberta na rodada e trecho central conferido sem repetição de trabalhos anteriores."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 10,
-   "aprovadas": 5,
+   "julgamentos": 11,
+   "aprovadas": 6,
    "ajustes": 2,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L026-O020",
+    "entrega": "L027-O023",
     "veredito": "APROVADO",
     "nota": 9,
-    "quando": "2026-12-31 00:58:57",
-    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, justificou ponto a ponto e declarou empate coerente com o placar 3×3."
+    "quando": "2026-12-31 21:59:15",
+    "motivo": "Aplicou a mesma régua de 0 a 5 aos dois lados, justificou item a item e declarou empate coerente com o placar 4×4."
    }
   },
   "dores": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 5,
+   "julgamentos": 6,
    "aprovadas": 2,
-   "ajustes": 3,
+   "ajustes": 4,
    "reprovadas": 0,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "014",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2026-12-31 16:00:53",
-    "motivo": "Fontes citadas foram todas abertas e verificadas na rodada, trazendo dor concreta em oficinas brasileiras e preços publicados em reais."
+    "entrega": "015",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2026-12-31 22:00:58",
+    "motivo": "Dor concreta e inédita para pequenas construtoras brasileiras, aplicável a uma pessoa sozinha e com próximo passo verificável."
    }
   }
  },
@@ -133,7 +133,8 @@
    "023",
    "024",
    "025",
-   "026"
+   "026",
+   "027"
   ],
   "oficina": [
    "O011",
@@ -147,7 +148,8 @@
    "O019",
    "O020",
    "O021",
-   "O022"
+   "O022",
+   "O023"
   ],
   "garimpo": [
    "013",
@@ -162,7 +164,8 @@
    "024",
    "025",
    "026",
-   "027"
+   "027",
+   "028"
   ],
   "observatorio": [
    "012",
@@ -177,7 +180,8 @@
    "023",
    "024",
    "025",
-   "026"
+   "026",
+   "027"
   ],
   "universidade": [
    "013",
@@ -193,7 +197,8 @@
    "024",
    "025",
    "026",
-   "027"
+   "027",
+   "028"
   ],
   "arbitro": [
    "L013-O011",
@@ -205,14 +210,16 @@
    "L023-O017",
    "L024-O018",
    "L025-O019",
-   "L026-O020"
+   "L026-O020",
+   "L027-O023"
   ],
   "dores": [
    "009",
    "011",
    "012",
    "013",
-   "014"
+   "014",
+   "015"
   ]
  }
 }

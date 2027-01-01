@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2026-12-31 18:59:15 (Brasília), após julgar a entrega 026: AJUSTAR (nota 6/10)
+Atualizado em: 2026-12-31 22:00:02 (Brasília), após julgar a entrega 027: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Buscar sinais de RAG local barato desenhados para CPU e 8-16 GB de RAM (como busca híbrida leve, SQLite/BM25 ou embeddings quantizados) aplicados a um nicho brasileiro diferente de advocacia.
+Buscar sinais de modelos pequenos ou provedores gratuitos com código aberto licenciado do próprio método e uso direto por uma pessoa sozinha ou PME brasileira.
 
 ## O que evitar
 
-Evitar artigos dependentes de DPU ou servidores dedicados, repetir escritórios de advocacia sob LGPD (rodada 023), propor teste desconectado do sinal descartado e citar créditos promocionais como preço.
+Citar créditos promocionais gratuitos como preço de alternativa paga, mirar departamentos enterprise de fintechs ou contradizer a direção DESCARTADO propondo executar o teste.
 
 ## Pergunta a responder
 
-Qual técnica recente de RAG local realmente reduz RAM ou latência em notebook comum (8-16 GB), com peça aberta licenciada coerente com o sinal e alternativa paga em reais para um nicho brasileiro inédito?
+Qual modelo pequeno ou provedor gratuito possui implementação aberta com licença conferida e alternativa paga com preço real no Brasil aplicável por uma pessoa sozinha?
 
 ## Motivos do último veredito
 
-- Sinal central (ReTempo com DPU e 10M vetores) foge de RAG local barato e não roda em notebook comum brasileiro.
-- Contradição na direção: descarta o sinal para teste local, mas propõe testar AutoRAG sem relação com o mecanismo do artigo.
-- Ponte para o Brasil e público-alvo (escritórios de advocacia sob LGPD) repetem o mesmo recorte já usado na rodada 023.
-- Evidência de preço cita apenas crédito promocional de US$ 150 no MonoChat, sem plano recorrente em reais para o nicho.
+- Evidência de quem paga é fraca: US$300 em créditos promocionais do Google Cloud não comprova preço real nem gasto com dados sintéticos.
+- Público-alvo (departamentos de dados de fintechs) foge do recorte de produto executável e vendável por uma pessoa sozinha no Brasil.
+- Contradição na direção: marca DESCARTADO para teste local, mas define como próxima tarefa rodar o teste localmente com PhiCookBook.
+- Peça técnica licenciada (PhiCookBook) é genérica e não implementa o método SAGE do sinal, cuja licença de código não foi verificada.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
