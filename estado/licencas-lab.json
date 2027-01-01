@@ -138,5 +138,6 @@
  "cp1": "MIT",
  "Local_Pdf_Chat_RAG": "MIT",
  "youtube-automation-agent": "MIT",
- "Pix2Text": "MIT"
+ "Pix2Text": "MIT",
+ "sifter": "MIT"
 }

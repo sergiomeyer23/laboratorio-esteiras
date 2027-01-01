@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 023
-Atualizado em: 2026-12-31 21:28:34 (Brasília)
+Última rodada examinada: 024
+Atualizado em: 2027-01-01 00:50:16 (Brasília)
 
-Rodada O023
-Produto alvo: Ditado Técnico
+Rodada O024
+Produto alvo: Reposição de Estoque
 
-Funcionalidade proposta: ditado por voz offline com hotkey push-to-talk que insere o texto transcrito diretamente no campo ativo do sistema RIS/PACS usado pela clínica
+Funcionalidade proposta: Detecção de anomalias de demanda por SKU com Isolation Forest para ajustar estoque de segurança em picos atípicos.
 
 ## Problema
-- Problema: radiologistas e patologistas brasileiros perdem tempo digitando laudos em sistemas RIS/PACS, aumentando fila de exames e fadiga
-- Fonte: https://github.com/OpenWhispr/openwhispr — trecho conferido pelo código: "Press a hotkey, speak, and your words appear at your cursor."
+- Problema: Pequenos varejistas brasileiros com vendas irregulares, como lojas de conveniência, sofrem ruptura em picos inesperados e perda de vendas.
+- Fonte: https://github.com/aasimansari1/Sales-Forecasting-System — trecho conferido pelo código: "Monthly seasonality bars, day-of-week radar, Isolation Forest anomaly detection table."
 
 ## Quem paga
-- Quem paga: clínicas de diagnóstico por imagem e radiologistas/patologistas no Brasil que ditam laudos em sistemas RIS/PACS
-- Por que pagaria (hipótese): reduzir tempo de digitação manual de laudos, diminuir fila de exames e fadiga em rotinas de alto volume
-- Alternativa paga: EchoInk Pro, ditado por voz com IA usado como alternativa paga para profissionais
-- Preço publicado: $99 /mês, cobrado anualmente (plano Pro da EchoInk)
-- Fonte: https://echoink.io/pt/pricing — trecho conferido pelo código: "$99 /mês, cobrado anualmente Palavras ilimitadas Tudo do plano Grátis"
+- Quem paga: pequenos varejistas brasileiros com vendas irregulares, como lojas de conveniência
+- Por que pagaria (hipótese): porque sofrem ruptura em picos inesperados e perda de vendas, e já pagam por software de gestão de estoque
+- Alternativa paga: GestãoClick, sistema de reposição de estoque integrado com vendas
+- Preço publicado: Planos a partir de R$ 119 /mês no plano anual
+- Fonte: https://gestaoclick.com.br/segmentos/sistema-de-reposicao-de-estoque — trecho conferido pelo código: "Planos a partir de R$ 119 /mês no plano anual · Teste grátis por 10 dias, sem cartão"
 
 ## Vantagem
-- Alternativa simples: Radiologistas e patologistas digitam laudos manualmente nos campos do RIS/PACS ou usam ditado pago como EchoInk Pro.
-- Vantagem concreta: Ditado offline com hotkey push-to-talk insere o texto transcrito diretamente no campo ativo do sistema, reduzindo digitação e mantendo áudio local.
-- Maior risco: A acurácia em termos técnicos e a compatibilidade com diferentes sistemas RIS/PACS podem limitar a adoção.
+- Alternativa simples: Hoje o varejista usa média móvel simples ou contagem manual, sem distinguir picos atípicos de demanda normal por SKU.
+- Vantagem concreta: Identifica automaticamente anomalias de demanda por SKU e recalcula o estoque de segurança, reduzindo ruptura em picos inesperados.
+- Maior risco: Exige histórico de vendas suficiente por SKU e integração com o sistema de gestão; roda localmente sob licença MIT, sem API paga.
 
 ## Viabilidade
-- Peça técnica: OpenWhispr/openwhispr (https://github.com/OpenWhispr/openwhispr)
+- Peça técnica: aasimansari1/Sales-Forecasting-System (https://github.com/aasimansari1/Sales-Forecasting-System)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-31, 14515 estrelas
+- Atividade: último envio em 2026-08-23, 82 estrelas
 - Execução: local
-- Requisitos: Electron, React, TypeScript, better-sqlite3, whisper.cpp, sherpa-onnx e onnxruntime para modelos locais; opção cloud com API keys próprias
-- Menor versão para uma pessoa: Usa o OpenWhispr local com hotkey push-to-talk e modelo Whisper/Parakeet para transcrever offline e inserir o texto no campo ativo do RIS/PACS.
-- Prazo (estimativa): 2 semana(s)
+- Requisitos: Docker recomendado, backend e frontend em desenvolvimento local, TensorFlow/Keras em CPU, XGBoost, Prophet, ARIMA, upload de CSV/XLSX
+- Menor versão para uma pessoa: A menor versão executa Isolation Forest sobre histórico de vendas em CSV para detectar picos atípicos de demanda e ajustar estoque de segurança, rodando localmente em Python sem API paga.
+- Prazo (estimativa): 4 semana(s)
 
 ## Experimento
-- Entrada: 30 laudos radiológicos sintéticos (frases estruturadas de TC de tórax/abdome) em áudio gravado por um locutor brasileiro, com texto de referência e tempo de digitação manual medido para os mesmos 30 textos
-- Saída esperada: texto transcrito inserido no campo ativo do RIS/PACS simulado para cada laudo, com tempo total registrado por laudo
-- Métrica: tempo médio por laudo (segundos) comparando ditado com hotkey push-to-talk versus digitação manual
-- Meta de sucesso: tempo médio com ditado <= 60% do tempo médio de digitação manual (redução >= 40%)
-- Limite de reprovação: tempo médio com ditado > 80% do tempo médio de digitação manual (redução < 20%)
+- Entrada: Histórico sintético de 60 dias para 5 SKUs, com 10 picos atípicos injetados manualmente.
+- Saída esperada: Flags de anomalia por dia e SKU e estoque de segurança recalculado para SKUs com pico.
+- Métrica: Recall de detecção dos picos atípicos injetados.
+- Meta de sucesso: Recall >= 80% dos picos injetados detectados.
+- Limite de reprovação: Recall < 60% reprova a proposta.
 
 ## Decisão
 Decisão: RECOMENDAR TESTE
 
-- Motivo: Há nicho brasileiro específico (radiologistas/patologistas em clínicas de diagnóstico por imagem), evidência de quem paga e alternativa paga com preço publicado (EchoInk Pro $99/mês), execução local sem API paga e experimento com métrica e meta realista (redução >= 40% do tempo).
-- Próximo passo verificável: Executar o experimento com 30 laudos radiológicos sintéticos medindo tempo médio por laudo com ditado push-to-talk versus digitação manual; critério de conclusão: redução de tempo >= 40% (tempo com ditado <= 60% do manual).
+- Motivo: A proposta é local, mensurável e atende a dor de varejistas brasileiros com vendas irregulares, com alternativa paga publicada.
+- Próximo passo verificável: Executar o experimento com histórico sintético de 60 dias para 5 SKUs e 10 picos atípicos, medindo recall de detecção; conclusão quando o recall atingir pelo menos 80%.
 
-Feito: análise para Ditado Técnico
+Feito: análise para Reposição de Estoque
 Pendente: executar o próximo passo.
-Próxima tarefa: Executar o experimento com 30 laudos radiológicos sintéticos medindo tempo médio por laudo com ditado push-to-talk versus digitação manual; critério de conclusão: redução de tempo >= 40% (tempo com ditado <= 60% do manual).
+Próxima tarefa: Executar o experimento com histórico sintético de 60 dias para 5 SKUs e 10 picos atípicos, medindo recall de detecção; conclusão quando o recall atingir pelo menos 80%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/OpenWhispr/openwhispr (GitHub, 2026-12-31)
-- https://github.com/peteonrails/voxtype (GitHub, 2026-12-31)
-- https://github.com/amicalhq/amical (GitHub, 2026-12-30)
-- https://github.com/hehehai/VoxtMini (GitHub, 2026-12-31)
-- https://echoink.io/pt/pricing (Página web, sem data)
-- https://saytotype.ai/pt (Página web, sem data)
-- https://panawe.com/pt-br (Página web, sem data)
+- https://github.com/aasimansari1/Sales-Forecasting-System (GitHub, 2026-08-23)
+- https://github.com/frePPLe/odoo (GitHub, 2026-12-23)
+- https://github.com/shreyamalogi/Industrial-Demand-Forecasting-Pipeline (GitHub, 2026-02-03)
+- https://github.com/Ashok-777/Demand-Forecasting-in-Retail (GitHub, 2026-01-23)
+- https://contluc.com/guias/planilha-controle-de-estoque (Página web, sem data)
+- https://gestaoclick.com.br/segmentos/sistema-de-reposicao-de-estoque (Página web, sem data)
+- https://www.administrefacil.com.br/modelos-de-documentos/797-modelo-de-planilha-para-controle-de-estoques-tempo-para-reposicao-de-estoque (Página web, sem data)

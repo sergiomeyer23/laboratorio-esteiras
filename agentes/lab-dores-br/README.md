@@ -35,8 +35,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2026-12-31 22:00:32 | [015](../../juiz/vereditos/dores-015-20261231T220032.md) | AJUSTAR | 6 | Dor concreta e inédita para pequenas construtoras brasileiras, aplicável a uma pessoa sozinha e com próximo passo verificável. |
 | 2026-12-31 16:00:19 | [014](../../juiz/vereditos/dores-014-20261231T160019.md) | APROVADO | 8 | Fontes citadas foram todas abertas e verificadas na rodada, trazendo dor concreta em oficinas brasileiras e preços publicados em reais. |
 | 2026-12-30 22:01:38 | [013](../../juiz/vereditos/dores-013-20261230T220138.md) | AJUSTAR | 6 | Dor real no varejo físico, mas baseada em página promocional de planilha gratuita, sem relato direto de lojista ou custo mensurado. |
 | 2026-12-30 16:01:14 | [012](../../juiz/vereditos/dores-012-20261230T160114.md) | AJUSTAR | 7 | Contradição interna: 'Quem paga' cita preço da LojaVirtual, mas 'Decisão' afirma que o preço não foi apurado e manda verificá-lo. |
 | 2026-12-29 23:47:22 | [011](../../juiz/vereditos/dores-011-20261229T234722.md) | APROVADO | 8 | Dor concreta e repetitiva de pequenos escritórios contábeis brasileiros, com fontes reais abertas na rodada e sem repetição. |
-| 2026-12-29 19:14:07 | [009](../../juiz/vereditos/dores-009-20261229T191407.md) | AJUSTAR | 6 | O valor de R$ 120/mês citado para assinatura de planilha não aparece comprovado no trecho extraído da fonte. |

@@ -1,48 +1,49 @@
-# Observatório · rodada 027
+# Observatório · rodada 028
 
-Tema do refoco: modelos pequenos e provedores gratuitos
-Gerado em: 2026-12-31 21:29:36 (Brasília)
+Tema do refoco: agentes e multiagentes
+Gerado em: 2027-01-01 00:51:13 (Brasília)
 
 ## Sinal
-- SLMs gratuitos/localmente geram dados sintéticos tabulares com 99.1% de amostras aceitas e utilidade downstream de 96.7% do score de dados reais sem DP (85.8% com epsilon=1), enquanto ataque de membership inference fica em AUC 0.48-0.51, próximo de aleatório.
-- Fonte: https://arxiv.org/abs/2612.48084 — trecho conferido pelo código: "Downstream utility reaches 96.7% of the real-data score without DP and 85.8% at epsilon=1"
+- Em 3.500 auditorias ao vivo, o Llama-3.1-8B apresenta 32,4% de over-refusal e 0% de CPA em handoffs de análise citada, enquanto atinge 100% em reputation rug-pulls, mostrando que bloqueios errôneos concentram-se em handoffs legítimos com gatilhos de risco superficial.
+- Fonte: https://arxiv.org/abs/2612.50113 — trecho conferido pelo código: "Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls"
 
 ## Consistência
-consistente: 180 configurações em 8 SLMs e 4 benchmarks, com rejeição schema-aware por construção; o sinal explica-se pela validação de esquema tipado e não pela escala do modelo, já que um LLM de 20B não superou os SLMs.
+O sinal é consistente como padrão de blind spot entre famílias de modelos, e o que mais o explica é o uso de filtros de palavra-chave de superfície, que marcam 0,0% de CPA ao bloquear handoffs autorizados com conteúdo sensível entre aspas.
 
 ## Ponte para o Brasil
-A adoção no Brasil depende de dados tabulares sensíveis, como cadastro e crédito, e de capacidade local; SLMs como Phi podem rodar localmente, mas o SAGE foi avaliado em benchmarks públicos não brasileiros.
+O sinal é relevante onde houver multiagentes com handoffs de análise citada e filtros de runtime, mas no Brasil a adoção depende de infraestrutura local (Ollama/vLLM) e de custo de operação em reais, não de API paga.
 
 ## Quem paga
-- Quem paga: Departamentos de ciência de dados de fintechs brasileiras sujeitas à LGPD
-- Por que pagaria (hipótese): Precisam gerar dados sintéticos tabulares válidos para treinar modelos de risco sem expor registros sensíveis, reduzindo dependência de API paga.
-- Alternativa paga: APIs de IA generativa do Google Cloud (Gemini) para tarefas de IA
-- Preço publicado: US$300 em créditos para novos clientes
-- Fonte: https://cloud.google.com/ai/apis?hl=pt-BR — trecho conferido pelo código: "Client novos ganham US$ 300 em créditos para executar, testar e implantar cargas de trabalho."
+- Quem paga: PMEs brasileiras com 200+ atendimentos por mês via WhatsApp que já contratam agentes de IA
+- Por que pagaria (hipótese): porque a operação contínua de atendimento ao cliente exige agente que responda sem intervenção humana e que não bloqueie handoffs legítimos
+- Alternativa paga: Agente de WhatsApp com IA em plataforma semipronta com modelo de linguagem e integrações comuns
+- Preço publicado: R$ 800 – R$ 2.500 por mês de operação
+- Fonte: https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 — trecho conferido pelo código: "Agente de WhatsApp com IA Plataforma semipronta + modelo de linguagem + integrações comuns R$ 8.000 – R$ 25.000 R$ 800 – R$ 2.500 PMEs com 200+ atendimentos/mês"
 
 ## Peça aberta para teste local
-- Peça técnica: microsoft/PhiCookBook (https://github.com/microsoft/PhiCookBook)
+- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-24, 3917 estrelas
+- Atividade: último envio em 2026-12-24, 7211 estrelas
 
 ## Contraprova
-Não há evidência de uso do SAGE nem de métricas de utilidade e privacidade em bases brasileiras; a alternativa paga citada é o Google Cloud Gemini, com US$300 em créditos para novos clientes.
+Já existe no Brasil agente de WhatsApp com IA em plataforma semipronta a R$ 800–R$ 2.500 por mês, indicando demanda por automação conversacional, mas não há evidência publicada de over-refusal em handoffs legítimos nesse nicho.
 
 ## Direção
-DESCARTADO para teste local
+APTO para teste local
 
-- Pergunta verificável: Um SLM local gera tabela sintética de cadastro de crédito com 99,1% de amostras aceitas e utilidade downstream de pelo menos 85,8% do score de dados reais em uma base brasileira anonimizada?
-- Próximo passo verificável: Rodar Phi localmente com o PhiCookBook para gerar dados sintéticos de uma base de cadastro brasileira anonimizada e medir aceitação por schema e utilidade downstream; conclusão se a utilidade atingir pelo menos 85,8%.
+- Pergunta verificável: Com o demo local do open-multi-agent sem API key, um handoff de análise citada em português dispara bloqueio indevido em qual porcentagem dos casos?
+- Próximo passo verificável: Rodar o demo local do repositório, substituir o handoff por análise citada em português sobre reputação de fornecedor e registrar se o scheduler bloqueia ou permite, com critério de conclusão de 20 execuções documentadas.
 
-Feito: rodada 027 de Observatório
+Feito: rodada 028 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar Phi localmente com o PhiCookBook para gerar dados sintéticos de uma base de cadastro brasileira anonimizada e medir aceitação por schema e utilidade downstream; conclusão se a utilidade atingir pelo menos 85,8%.
+Próxima tarefa: Rodar o demo local do repositório, substituir o handoff por análise citada em português sobre reputação de fornecedor e registrar se o scheduler bloqueia ou permite, com critério de conclusão de 20 execuções documentadas.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.49036 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.48084 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.44518 (arXiv, 2026-12-28)
-- https://arxiv.org/abs/2612.33432 (arXiv, 2026-12-20)
-- https://cloud.google.com/ai/apis?hl=pt-BR (Página web, sem data)
-- https://github.com/microsoft/PhiCookBook (GitHub, 2026-12-24)
-- https://github.com/breezedeus/Pix2Text (GitHub, 2026-08-23)
+- https://arxiv.org/abs/2612.50113 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
+- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
+- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
+- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
+- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2026-12-24)
+- https://github.com/langroid/langroid (GitHub, 2026-12-30)

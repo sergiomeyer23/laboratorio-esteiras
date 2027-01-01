@@ -22,3 +22,4 @@
 | 026 | RAG local barato | rodadas/026-20261231T1843Z.md | 2026-12-31 15:43:00 |
 | 027 | modelos pequenos e provedores gratuitos | rodadas/027-20261231T2126Z.md | 2026-12-31 18:26:57 |
 | 028 | agentes e multiagentes | rodadas/028-20270101T0030Z.md | 2026-12-31 21:30:13 |
+| 029 | RAG local barato | rodadas/029-20270101T0351Z.md | 2027-01-01 00:51:50 |

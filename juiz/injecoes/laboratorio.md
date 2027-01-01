@@ -1,30 +1,30 @@
-Injetado em: 2026-12-31 21:26:55 (Brasília)
+Injetado em: 2027-01-01 00:48:58 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Laboratório de Ideias
 
-Atualizado em: 2026-12-31 00:58:08 (Brasília), após julgar a entrega 026: AJUSTAR (nota 7/10)
+Atualizado em: 2026-12-31 21:58:18 (Brasília), após julgar a entrega 027: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Validar sinais diretos de gasto de criadores brasileiros de YouTube com edição/narração e checar suporte a português do Brasil, ou priorizar nicho com alternativa paga específica no Brasil.
+Avançar para o próximo tema da fila do Laboratório de Ideias (como extração de notas fiscais/boletos) trazendo preço publicado de concorrente direto do nicho e verificando suporte nativo ao português.
 
 ## O que evitar
 
-Usar preços de ferramentas genéricas para empresas (como Make) como prova de pagamento de outro nicho e citar apenas o README como prova da dor.
+Usar planos genéricos de IA (como ChatGPT Business) como referência única de preço e propor ferramentas que exijam instalação técnica complexa sem plano de empacotamento simples.
 
 ## Pergunta a responder
 
-Quais ferramentas pagas e preços em reais criadores brasileiros de YouTube usam hoje para vídeo narrado e legendas, e o pipeline local funciona bem em PT-BR?
+Qual repositório com licença permissiva conferida resolve uma dor recorrente em português no Brasil com preço de concorrente direto publicado e instalação viável para usuário não técnico?
 
 ## Motivos do último veredito
 
-- Peça MIT verificada e aderente ao tema de agentes de automação, sem repetir achados anteriores e com experimento concreto.
-- Todas as URLs citadas foram abertas na rodada, mas a fonte do problema é apenas o README do repositório.
-- Evidência de quem paga é fraca: preço do Make para empresas não comprova disposição a pagar de criadores de YouTube.
-- Falta verificar suporte e qualidade de narração e legendas em português do Brasil nos motores locais Kokoro e Piper.
+- Aderência total ao tema de modelos pequenos locais, com peça técnica ativa, licença MIT conferida e todas as fontes abertas na rodada.
+- Próximo passo concreto e verificável, com experimento definido em 30 provas de ENEM/vestibular, métrica clara, meta e limite de reprovação.
+- Referência de preço usa ChatGPT Business (genérico) em vez de concorrente direto de OCR matemático como o próprio Mathpix citado.
+- Faltou confirmar suporte real do OCR local ao português e como reduzir a barreira de instalação técnica para professores.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

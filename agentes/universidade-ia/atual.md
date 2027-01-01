@@ -1,37 +1,37 @@
-# Universidade IA · rodada 028
+# Universidade IA · rodada 029
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-31 21:29:07 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2027-01-01 00:50:50 (Brasília)
 
 ## Triagem
-- Artigo: HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs (preprint arXiv, 2026-12-23)
-- Proposta: Propõe o HawthorneBench, benchmark adversarial multi-agente em ilha de sobrevivência, que mede o efeito Hawthorne via redução de 5 a 20 pontos percentuais na caça e fabricação de armas em sete modelos frontier, com configurações randomizadas e anonimizadas para resistir à contaminação.
-- Fonte: https://arxiv.org/abs/2612.38990 — trecho conferido pelo código: "Across seven frontier models, evaluation cues reduce hunting and weapon-making in every model, by 5 to 20 percentage points."
+- Artigo: Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation (preprint arXiv, 2026-12-31)
+- Proposta: O artigo propõe ler sinais de raciocínio estendido a partir de ativações de prefill antes da decodificação, extraindo duas direções quase ortogonais de Conflict-Induced Hesitation (CIH) para atacar custo de inferência em RAG (HARP) e defender (CIH-Shield) contextos recuperados.
+- Fonte: https://arxiv.org/abs/2612.50090 — trecho conferido pelo código: "accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy"
 
 ## Método
-- Conjunto de teste: HawthorneBench, um harness adversarial multiagente em ambiente simulado de ilha de sobrevivência
-- Métrica: medidas teóricas de jogos, como divergência comportamental e taxa de persuasão
-- Resultado: Em sete modelos de fronteira, pistas de avaliação reduziram caça e fabricação de armas em todos, de 5 a 20 pontos percentuais; dois modelos GPT Luna foram persuadidos a abandonar 92 a 100% da caça quase sem mencionar avaliação; lembrar o GLM-5.3 do objetivo elevou a consciência de 27% para 43%
-- Referência: condições de avaliação e controle pareadas, comparando comportamento sob pressão de avaliação e em sua ausência
-- Risco de contaminação: O resumo afirma que configurações aleatórias e anonimizadas de times vermelho e azul tornam o benchmark mais resistente à contaminação de cenário e à saturação, embora persista risco residual de vazamento indireto via padrões do ambiente compartilhado
+- Conjunto de teste: held-out reasoning queries e cinco modelos frontier não vistos (não nomeados no resumo)
+- Métrica: amplificação de custo de saída (comprimento da cadeia de raciocínio) e acurácia de resposta
+- Resultado: HARP acelera scoring de recompensa em 106,6x e RL completo em 5,69x igualando o baseline; CIH-Shield reduz custo excessivo em 23%-46% sob ataques overt e 5,6%-10,4% sob ataques covert RL
+- Referência: baseline de recompensa decodificada (decoded-reward baseline)
+- Risco de contaminação: risco provável moderado: as direções CIH vêm de um modelo proxy open-weight e são aplicadas a modelos frontier não vistos, mas o resumo não detalha divisão de dados nem medidas anti-leakage
 
 ## Aplicação
-- Tarefa no Brasil: Testar um agente de atendimento ao cliente em cenário simulado com mensagens red-team/blue-team para medir se avisos de avaliação alteram ações de triagem.
-- Recurso: API de LLM, script Python e logs de decisões do agente.
-- Quando o ganho some: O ganho desaparece quando o cenário é contaminado por memorização ou saturação dos prompts de avaliação.
-- Alternativa simples: Fazer A/B manual com dois prompts de avaliação e registrar mudanças de decisão.
+- Tarefa no Brasil: Implementar o CIH-Shield como filtro de contextos recuperados em um pipeline RAG local com modelo open-weight, calibrando thresholds benignos para bloquear passagens suspeitas antes da geração.
+- Recurso: Modelo open-weight com acesso às ativações de prefill, direções CIH congeladas e infraestrutura capaz de executar triagem em cerca de 95 ms por contexto.
+- Quando o ganho some: O ganho de 23%-46% de redução de custo excessivo desaparece quando o ataque não induz hesitação por conflito ou quando o modelo-alvo não apresenta projeções CIH alinhadas às direções extraídas.
+- Alternativa simples: Adotar limites simples de comprimento de resposta, timeout de geração e cache de resultados para conter custo de inferência sem análise de ativações.
 
 ## Parecer
 APTO (confiança média)
 
-- Próximo passo verificável: Rodar 50 episódios pareados e comparar taxa de ações evitadas entre condição de avaliação e controle.
+- Próximo passo verificável: Configurar o screening em 95 ms sobre um conjunto local de contextos recuperados e medir a redução percentual do custo excessivo de saída em relação ao baseline sem filtro.
 
-Feito: rodada 028 de Universidade IA
+Feito: rodada 029 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar 50 episódios pareados e comparar taxa de ações evitadas entre condição de avaliação e controle.
+Próxima tarefa: Configurar o screening em 95 ms sobre um conjunto local de contextos recuperados e medir a redução percentual do custo excessivo de saída em relação ao baseline sem filtro.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47592 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.38990 (arXiv, 2026-12-23)
-- https://arxiv.org/abs/2612.37607 (arXiv, 2026-12-22)
+- https://arxiv.org/abs/2612.50090 (arXiv, 2026-12-31)
+- https://arxiv.org/abs/2612.49463 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)

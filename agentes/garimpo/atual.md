@@ -1,57 +1,57 @@
-# Garimpo · rodada 028
+# Garimpo · rodada 029
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2026-12-31 21:30:13 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2027-01-01 00:51:50 (Brasília)
 
-Descoberta: O repositório implementa o benchmark do artigo da ICML 2025 sobre atribuição automática de falhas em sistemas multiagentes, servindo para estudar como identificar qual agente e em qual passo uma tarefa falhou.
+Descoberta: O verbatim-rag implementa RAG extrativo que retorna trechos literais com citações da fonte, reduzindo alucinação e permitindo auditoria; serve para estudar como construir respostas rastreáveis em setores regulados.
 
 ## Problema
-- Problema: Empresas brasileiras que operam chatbots e fluxos multiagentes de atendimento (bancos, e-commerce, telefonia) gastam horas depurando manualmente logs para descobrir qual agente causou um erro na jornada do cliente.
-- Fonte: https://github.com/ag2ai/Agents_Failure_Attribution — trecho conferido pelo código: "Given a failed task, the goal failure attribution is to automatically identify the agent and step responsible for the failure."
+- Problema: Escritórios de contabilidade e advocacia no Brasil precisam responder perguntas sobre normas da Receita Federal, CVM ou LGPD com citação exata do dispositivo legal, mas chatbots generativos inventam referências; a alternativa paga é DocsBot/Fineguide (SaaS por assinatura).
+- Fonte: https://github.com/KRLabsOrg/verbatim-rag — trecho conferido pelo código: "Provenance-first extractive RAG: retrieve documents, select answer-relevant passages, and return source excerpts with citations instead of freely rewriting the evidence."
 
 ## Quem paga
-- Quem paga: Bancos e fintechs brasileiras que operam chatbots de atendimento multiagente no WhatsApp e precisam depurar falhas de jornada
-- Por que pagaria (hipótese): Porque a depuração manual de logs multiagentes consome horas de engenharia e atrasa correções em fluxos de atendimento ao cliente
-- Alternativa paga: Agente de WhatsApp com IA em plataforma semipronta com modelo de linguagem e integrações comuns
-- Preço publicado: R$ 8.000 – R$ 25.000 de implementação e R$ 800 – R$ 2.500 de operação mensal
-- Fonte: https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 — trecho conferido pelo código: "Agente de WhatsApp com IA Plataforma semipronta + modelo de linguagem + integrações comuns R$ 8.000 – R$ 25.000 R$ 800 – R$ 2.500 PMEs com 200+ atendimentos/mês"
+- Quem paga: Escritórios de contabilidade e advocacia brasileiros que respondem consultas sobre normas da Receita Federal, CVM ou LGPD
+- Por que pagaria (hipótese): Precisam citar o dispositivo legal exato e evitar referências inventadas por chatbots generativos
+- Alternativa paga: DocsBot (SaaS de chatbot treinado em documentos)
+- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
+- Fonte: https://docsbot.ai/pt — trecho conferido pelo código: "Confiado por mais de 3.000 empresas! Casos de uso"
 
 ## Vantagem
-- Alternativa simples: Hoje a equipe de operações lê logs e traça manualmente qual agente falhou em cada jornada, consumindo horas por incidente.
-- Vantagem concreta: O benchmark automatiza a identificação do agente e do passo decisivo do erro, reduzindo a depuração manual e acelerando a iteração do sistema multiagente.
-- Maior risco: Exige adaptação do stack local e anotações próprias para treinar ou avaliar o método, além de depender de logs estruturados compatíveis com o benchmark.
+- Alternativa simples: Hoje a equipe copia e cola trechos de normas manualmente ou usa chatbot generativo que inventa referências legais, sem rastreabilidade ao dispositivo original.
+- Vantagem concreta: Retorna trechos literais com citação exata da fonte, reduzindo alucinação e permitindo auditoria, com execução local em CPU via SPLADE e ModelSpanExtractor sem API paga.
+- Maior risco: A provenance não garante verdade: retrieval pode ser incompleto, a fonte pode estar errada e o extrator pode escolher passagem irrelevante, além de não haver TLS, autenticação ou tenancy para produção.
 
 ## Viabilidade
-- Peça técnica: ag2ai/Agents_Failure_Attribution (https://github.com/ag2ai/Agents_Failure_Attribution)
+- Peça técnica: KRLabsOrg/verbatim-rag (https://github.com/KRLabsOrg/verbatim-rag)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-10-30, 399 estrelas
-- Execução: não documentado
-- Requisitos: não documentado no trecho fornecido (menciona método AutoFA e modelos, sem detalhar dependências)
-- Menor versão para uma pessoa: A menor versão executa o benchmark Who&When para atribuir falhas em trajetórias multiagente, usando o método AutoFA e anotações de agente e passo responsáveis.
-- Prazo (estimativa): 4 semana(s)
+- Atividade: último envio em 2026-12-03, 211 estrelas
+- Execução: misto
+- Requisitos: Docker; Python com dependências openai, pydantic, rapidfuzz, jinja2 e typing_extensions; modelos locais SPLADE e ModelSpanExtractor (ModernBERT) com pesos disponíveis; docling e chonkie para processamento de documentos.
+- Menor versão para uma pessoa: A menor versão usa SPLADE para recuperação, ModelSpanExtractor para selecionar spans verbatim e renderização estática, sem chamadas de API generativa, executável em CPU.
+- Prazo (estimativa): 3 semana(s)
 
 ## Experimento
-- Entrada: Subset público de 20 tarefas anotadas do benchmark Who&When (Hugging Face) com trajetórias multiagentes falhas
-- Saída esperada: Agente responsável e passo decisivo identificados para cada tarefa, com explicação em linguagem natural
-- Métrica: Acurácia de atribuição conjunta de agente e passo decisivo
-- Meta de sucesso: Acurácia >= 80% nas 20 tarefas do subset público
-- Limite de reprovação: Acurácia < 60% nas 20 tarefas do subset público
+- Entrada: 50 perguntas sintéticas sobre artigos da LGPD (Lei 13.709/2018) e instruções normativas da Receita Federal públicas, com a resposta esperada sendo um span literal do dispositivo.
+- Saída esperada: Para cada pergunta, um trecho literal citado com o identificador do artigo ou seção de origem, ou a indicação de ausência de evidência.
+- Métrica: Taxa de respostas verbatim com citação correta, ou seja, span exato presente no documento fonte e referência de dispositivo correta.
+- Meta de sucesso: Acerto >= 95% nas 50 perguntas e 0% de referências inventadas.
+- Limite de reprovação: Acerto < 80% ou qualquer referência inventada invalida a proposta.
 
 ## Decisão
 Decisão: APTO
 
-- Motivo: Meta realista e entrada pública verificável com critério de sucesso definido
-- Próximo passo verificável: Baixar o subset público de 20 tarefas anotadas do Who&When no Hugging Face e executar o benchmark AutoFA medindo acurácia de atribuição conjunta; conclusão quando acurácia >= 80%
+- Motivo: Projeto tem métrica objetiva (>=95% de acerto em 50 perguntas, 0% referências inventadas) e execução local sem API paga via SPLADE e ModelSpanExtractor.
+- Próximo passo verificável: Montar corpus de 50 perguntas sintéticas sobre artigos da LGPD e instruções normativas da Receita Federal, rodar pipeline completo e registrar taxa de spans verbatim com citação correta.
 
-Feito: rodada 028 de Garimpo
+Feito: rodada 029 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Baixar o subset público de 20 tarefas anotadas do Who&When no Hugging Face e executar o benchmark AutoFA medindo acurácia de atribuição conjunta; conclusão quando acurácia >= 80%
+Próxima tarefa: Montar corpus de 50 perguntas sintéticas sobre artigos da LGPD e instruções normativas da Receita Federal, rodar pipeline completo e registrar taxa de spans verbatim com citação correta.
 
 ## Páginas abertas nesta rodada
-- https://github.com/ag2ai/Agents_Failure_Attribution (GitHub, 2026-10-30)
-- https://github.com/autogluon/autogluon-assistant (GitHub, 2026-09-01)
-- https://github.com/nlpodyssey/openai-agents-go (GitHub, 2026-11-28)
-- https://github.com/AIFrontierLab/AgentArk (GitHub, 2026-10-29)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://algoritmodiario.com/quanto-custa-agente-de-ia-2026 (Página web, sem data)
-- https://www.retellai.com/pt/blog/ai-voice-agent-pricing-full-cost-breakdown-platform-comparison-roi-analysis (Página web, sem data)
+- https://github.com/software-mansion-labs/react-native-rag (GitHub, 2026-11-19)
+- https://github.com/amscotti/local-LLM-with-RAG (GitHub, 2026-07-11)
+- https://github.com/KRLabsOrg/verbatim-rag (GitHub, 2026-12-03)
+- https://github.com/tg-prplx/vellium (GitHub, 2026-12-29)
+- https://docsbot.ai/pt (Página web, sem data)
+- https://fineguide.ai/pt/knowledge-base (Página web, sem data)
+- https://www.jotform.com/pt/ai/agents/chatbot-base-de-conhecimento (Página web, sem data)
