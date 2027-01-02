@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2027-01-01 22:00:46 (Brasília), após julgar a entrega 032: AJUSTAR (nota 6/10)
+Atualizado em: 2027-01-02 01:00:32 (Brasília), após julgar a entrega 033: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Priorizar artigos de RAG genuinamente local e de baixo custo (indexação leve, CPU/GPU modesta) com baseline explícito no resumo e aplicação prática no Brasil.
+Avançar para o próximo tema do refoco (agentes e multiagentes) com artigo aberto recente, métricas comparáveis, tamanho dos modelos informado quando constar no resumo e análise de contaminação.
 
 ## O que evitar
 
-Evitar artigos de RAG apenas em nichos clínicos dependentes de dados restritos (como PSG) sem evidência de custo reduzido nem referência de comparação.
+Evitar copiar literalmente os volumes do benchmark como tarefa no Brasil e evitar propor próximos passos cujo critério de sucesso contradiga o baseline mais forte relatado no próprio artigo.
 
 ## Pergunta a responder
 
-Qual método recente de RAG local barato supera uma baseline explícita em benchmark aberto e pode ser reproduzido em hardware modesto no Brasil?
+Qual método recente em agentes e multiagentes supera baselines simples com ganho mensurável e vira tarefa prática viável no Brasil com recursos modestos?
 
 ## Motivos do último veredito
 
-- Artigo inédito de fonte aberta com métricas numéricas verificadas, mas foca RAG clínico sem abordar execução local ou baixo custo.
-- Conjunto de teste e métricas estão claros, porém falta linha de base no resumo, o que limita a avaliação comparativa.
-- Risco de contaminação ausente no resumo, mas a entrega faz avaliação honesta de possível vazamento envolvendo PubMed e o dataset.
-- Tarefa no Brasil replica o pipeline clínico dependente de PSG, sem adaptar o método para cenário brasileiro com recursos modestos.
+- Artigo recente no tema de modelos pequenos, com fonte verificada na rodada e sem repetição de trabalhos anteriores.
+- Resultados quantitativos claros em macro F1 com intervalo de confiança, conjunto de teste e baselines bem descritos.
+- Avaliação honesta do risco de contaminação diante da ausência de protocolo explícito no resumo, justificando nota parcial.
+- Tarefa Brasil adapta o domínio para português, mas replica números do paper e propõe meta que contradiz o baseline vencedor.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

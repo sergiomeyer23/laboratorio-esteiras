@@ -4,102 +4,102 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 17,
+   "julgamentos": 18,
    "aprovadas": 5,
-   "ajustes": 11,
+   "ajustes": 12,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "031",
+    "entrega": "032",
     "veredito": "AJUSTAR",
     "nota": 6,
-    "quando": "2027-01-01 21:59:16",
-    "motivo": "A peça marieai/marie-ai usa arquitetura agentic com DAGs e LLM/VLLM, contradizendo a proposta de rodar em computador comum sem API paga."
+    "quando": "2027-01-02 00:59:14",
+    "motivo": "A peça escolhida gera apenas Markdown por extração bruta; falta definir o motor local de RAG/chatbot exigido pela proposta e pelo experimento."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 17,
-   "aprovadas": 7,
+   "julgamentos": 18,
+   "aprovadas": 8,
    "ajustes": 6,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O027",
-    "veredito": "AJUSTAR",
-    "nota": 5,
-    "quando": "2027-01-01 21:59:47",
-    "motivo": "A biblioteca horstoeko/invoicesuite trata faturas europeias (XRechnung, ZUGFeRD, Factur-X), não NF-e/SEFAZ, invalidando a escolha técnica central."
+    "entrega": "O028",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2027-01-02 00:59:43",
+    "motivo": "Funcionalidade testável e bem delimitada para o Ditado Técnico, com experimento claro contendo métrica, meta e limite de reprovação."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 18,
+   "julgamentos": 19,
    "aprovadas": 7,
-   "ajustes": 10,
+   "ajustes": 11,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "032",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2027-01-01 22:01:46",
-    "motivo": "Aderente ao refoco em RAG local barato, com repositório público pouco visível, licença MIT conferida e ambas as URLs verificadas na rodada."
+    "entrega": "033",
+    "veredito": "AJUSTAR",
+    "nota": 5,
+    "quando": "2027-01-02 01:01:22",
+    "motivo": "Treinar RNN/LM do zero para extrair campos de NF-e não faz sentido prático no Brasil, onde a NF-e já vem em XML estruturado."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 18,
-   "aprovadas": 5,
+   "julgamentos": 19,
+   "aprovadas": 6,
    "ajustes": 11,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "031",
+    "entrega": "032",
     "veredito": "APROVADO",
-    "nota": 7,
-    "quando": "2027-01-01 22:01:18",
-    "motivo": "Aderente ao refoco de agentes e multiagentes, sem repetição, com licença MIT conferida na API do GitHub e próximo passo verificável."
+    "nota": 8,
+    "quando": "2027-01-02 01:00:56",
+    "motivo": "Dentro do refoco RAG local barato, sem repetição, com todas as 3 fontes abertas e licença Apache-2.0 do AutoRAG conferida."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 19,
-   "aprovadas": 12,
+   "julgamentos": 20,
+   "aprovadas": 13,
    "ajustes": 4,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "032",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2027-01-01 22:00:46",
-    "motivo": "Artigo inédito de fonte aberta com métricas numéricas verificadas, mas foca RAG clínico sem abordar execução local ou baixo custo."
+    "entrega": "033",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2027-01-02 01:00:32",
+    "motivo": "Artigo recente no tema de modelos pequenos, com fonte verificada na rodada e sem repetição de trabalhos anteriores."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 15,
+   "julgamentos": 16,
    "aprovadas": 9,
-   "ajustes": 3,
+   "ajustes": 4,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L031-O027",
+    "entrega": "L032-O028",
     "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2027-01-01 22:00:19",
-    "motivo": "Reabriu todas as quatro fontes, conferiu licenças MIT e auditou corretamente a falta de preços publicados e de fontes brasileiras nos dois lados."
+    "nota": 6,
+    "quando": "2027-01-02 01:00:05",
+    "motivo": "Aplicou dois pesos em fonte brasileira: zerou O028 por usar GitHub internacional, mas deu 1 a L032 citando apenas fonte do GitHub."
    }
   },
   "dores": {
@@ -138,7 +138,8 @@
    "028",
    "029",
    "030",
-   "031"
+   "031",
+   "032"
   ],
   "oficina": [
    "O011",
@@ -157,7 +158,8 @@
    "O024",
    "O025",
    "O026",
-   "O027"
+   "O027",
+   "O028"
   ],
   "garimpo": [
    "013",
@@ -177,7 +179,8 @@
    "029",
    "030",
    "031",
-   "032"
+   "032",
+   "033"
   ],
   "observatorio": [
    "012",
@@ -197,7 +200,8 @@
    "028",
    "029",
    "030",
-   "031"
+   "031",
+   "032"
   ],
   "universidade": [
    "013",
@@ -218,7 +222,8 @@
    "029",
    "030",
    "031",
-   "032"
+   "032",
+   "033"
   ],
   "arbitro": [
    "L013-O011",
@@ -235,7 +240,8 @@
    "L028-O024",
    "L029-O025",
    "L030-O026",
-   "L031-O027"
+   "L031-O027",
+   "L032-O028"
   ],
   "dores": [
    "009",

@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2027-01-01 21:59:47 (Brasília), após julgar a entrega O027: AJUSTAR (nota 5/10)
+Atualizado em: 2027-01-02 00:59:43 (Brasília), após julgar a entrega O028: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Propor funcionalidade inédita para o Validador Fiscal NF-e/NFS-e usando peça técnica brasileira (ex.: bibliotecas SPED/NF-e ou padrão SEFAZ) com preço publicado de alternativa paga.
+Propor funcionalidade testável para outro dos 5 produtos da Oficina (ex.: Mercavel, Caixa Fácil MEI ou Reposição de Estoque) com preço publicado em reais e teste em hardware comum.
 
 ## O que evitar
 
-Usar bibliotecas europeias (XRechnung, ZUGFeRD, Factur-X) para NF-e brasileira, repetir validação genérica de XSD/assinatura (O014/O022) ou omitir preço publicado.
+Deixar o campo de preço publicado sem valor quando a fonte traz tarifa, depender de concorrente apenas europeu ou exigir GPU dedicada no experimento.
 
 ## Pergunta a responder
 
-Qual biblioteca open-source com licença conferida resolve uma dor específica de NF-e/NFS-e no Brasil com alternativa paga de preço público comprovado?
+Qual funcionalidade enxuta para um dos 5 produtos resolve uma dor com alternativa paga em reais no Brasil e pode ser validada localmente em CPU comum?
 
 ## Motivos do último veredito
 
-- A biblioteca horstoeko/invoicesuite trata faturas europeias (XRechnung, ZUGFeRD, Factur-X), não NF-e/SEFAZ, invalidando a escolha técnica central.
-- Fontes desalinhadas: horstoeko/invoicesuite não comprova o problema brasileiro e tffiscal.com/pt cita e-commerce, sem preço publicado para escritórios contábeis.
-- Há sobreposição parcial com O014 e O022 na validação local de XSD e assinatura de NF-e, reduzindo a novidade.
-- Estrutura da Oficina cumprida: produto alvo válido, licença MIT conferida e experimento claro com métrica, meta e limite.
+- Funcionalidade testável e bem delimitada para o Ditado Técnico, com experimento claro contendo métrica, meta e limite de reprovação.
+- Todas as fontes citadas foram abertas na rodada e a peça técnica amicalhq/amical possui licença MIT conferida.
+- Campo 'Preço publicado' ficou como não apurado apesar do preço em euros na fonte, sem evidência de gasto no mercado brasileiro.
+- Requisitos de GPU Metal/Vulkan e teste apenas com áudio sintético deixam em aberto o desempenho em PCs comuns de clínicas brasileiras.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

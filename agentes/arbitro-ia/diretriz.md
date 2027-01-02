@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Árbitro de IA
 
-Atualizado em: 2027-01-01 22:00:19 (Brasília), após julgar a entrega L031-O027: AJUSTAR (nota 7/10)
+Atualizado em: 2027-01-02 01:00:05 (Brasília), após julgar a entrega L032-O028: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Exigir coerência estrita entre as objeções técnicas levantadas e a pontuação de viabilidade e vantagem nos dois lados do duelo.
+Aplicar rigor idêntico aos dois lados nos cinco critérios, comprovando na página reaberta se a fonte do problema é realmente brasileira e se o preço citado existe.
 
 ## O que evitar
 
-Conceder ponto de viabilidade técnica quando a biblioteca conferida não atende ao domínio brasileiro ou padrão exigido pela proposta.
+Aceitar repositório internacional do GitHub como fonte brasileira de um lado enquanto reprova o mesmo erro no outro, ou escrever objeções condicionais sem checar a página aberta.
 
 ## Pergunta a responder
 
-A peça técnica auditada realmente resolve o problema brasileiro proposto sem exigir reescrita estrutural, mantendo o mesmo rigor para ambos os lados?
+Cada ponto concedido em fonte brasileira e em preço publicado foi confirmado diretamente no texto da página reaberta, sob exatamente a mesma exigência para Laboratório e Oficina?
 
 ## Motivos do último veredito
 
-- Reabriu todas as quatro fontes, conferiu licenças MIT e auditou corretamente a falta de preços publicados e de fontes brasileiras nos dois lados.
-- Incoerência no critério de viabilidade da Oficina: deu ponto apesar de registrar que a biblioteca atende padrões europeus e não NF-e brasileira.
-- Essa pontuação benevolente na Oficina quebrou a simetria de rigor frente ao Laboratório e alterou o resultado do duelo de empate para vitória.
-- Também aceitou vantagem concreta nos dois lados mesmo sem preço de alternativa paga e com peças técnicas inadequadas ao escopo proposto.
+- Aplicou dois pesos em fonte brasileira: zerou O028 por usar GitHub internacional, mas deu 1 a L032 citando apenas fonte do GitHub.
+- Na objeção de L032, escreveu 'caso não seja verificável' sobre o preço do TotalBot, mesmo tendo reaberto a página na rodada.
+- Todas as 4 URLs foram abertas, licenças MIT foram conferidas nos dois lados e o placar (5x3) está coerente com as notas.
+- Faltou auditar se a fonte de L032 realmente comprova o problema de corretores brasileiros no WhatsApp antes de conceder o ponto.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
