@@ -15,7 +15,8 @@ Régua de 0 a 5, mesmos cinco critérios para os dois lados.
 | L028-O024 | OFICINA | 2027-01-01 00:50:28 |
 | L029-O025 | LABORATORIO | 2027-01-01 15:52:48 |
 | L030-O026 | OFICINA | 2027-01-01 18:43:35 |
+| L031-O027 | OFICINA | 2027-01-01 21:42:40 |
 
 ## Totais
 
-Laboratório: 1 · Oficina: 10 · Empates: 12
+Laboratório: 1 · Oficina: 11 · Empates: 12

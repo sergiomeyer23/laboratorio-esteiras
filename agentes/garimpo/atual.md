@@ -1,57 +1,57 @@
-# Garimpo · rodada 031
+# Garimpo · rodada 032
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2027-01-01 18:45:03 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2027-01-01 21:44:16 (Brasília)
 
-Descoberta: O repositório implementa um sistema multiagente que automatiza fluxos completos de machine learning multimodal, transformando dados brutos em soluções de ML sem intervenção humana; serve para estudar como agentes coordenam etapas de um pipeline de ML.
+Descoberta: O repositório executa RAG agêntico local com Ollama e LanceDB para perguntar documentos; serve de estudo para montar um assistente interno offline.
 
 ## Problema
-- Problema: Cooperativas agropecuárias e pequenas indústrias brasileiras possuem dados operacionais (vendas, clima, estoque) mas não têm cientistas de dados nem orçamento para projetos sob medida, deixando análises preditivas sem execução.
-- Fonte: https://github.com/autogluon/autogluon-assistant — trecho conferido pelo código: "automates end-to-end multimodal machine learning or deep learning workflows by transforming raw multimodal data into high-quality ML solutions with zero human intervention"
+- Problema: Escritórios contábeis pequenos no Brasil gastam tempo respondendo dúvidas repetidas sobre obrigações acessórias e documentos internos; o RAG local evita enviar dados sensíveis para APIs pagas, embora alternativas pagas como DocsBot e MonoChat existam sem preço mensal publicado nas fontes.
+- Fonte: https://github.com/amscotti/local-LLM-with-RAG — trecho conferido pelo código: "We use Ollama to create embeddings with nomic-embed-text stored in LanceDB for vector search."
 
 ## Quem paga
-- Quem paga: cooperativas agropecuárias e pequenas indústrias brasileiras com dados operacionais mas sem cientista de dados
-- Por que pagaria (hipótese): para obter análises preditivas sem contratar cientista de dados nem pagar projetos sob medida
-- Alternativa paga: Atendente.AI Starter (agente de IA para atendimento e automação)
-- Preço publicado: R$ 99 /mês cobrado anualmente (Starter)
-- Fonte: https://www.atendente.ai/precos — trecho conferido pelo código: "Starter O essencial para começar a atender com IA R$ 99 /mês cobrado anualmente"
+- Quem paga: Escritórios contábeis pequenos que lidam com obrigações acessórias e documentos internos sensíveis.
+- Por que pagaria (hipótese): Eles precisam responder perguntas repetitivas da equipe sem enviar dados sensíveis para APIs pagas externas.
+- Alternativa paga: MonoChat, base de conhecimento de IA para treinar chatbot com documentos.
+- Preço publicado: US$ 150 de crédito para o primeiro mês de Growth.
+- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
 
 ## Vantagem
-- Alternativa simples: Dados operacionais ficam em planilhas e análises preditivas não são executadas por falta de cientista de dados e orçamento.
-- Vantagem concreta: O sistema automatiza todo o pipeline de ML multimodal a partir de dados brutos, sem intervenção humana, usando agentes LLM para coordenar etapas.
-- Maior risco: Depende de provedores externos de LLM (OpenAI, Anthropic, Bedrock, SageMaker) e o chat mode não executa código; precisão não validada em dados agropecuários brasileiros.
+- Alternativa simples: Hoje, funcionários de escritórios contábeis pequenos consultam documentos internos e respondem dúvidas repetidas manualmente, possivelmente com busca simples ou perguntando a colegas.
+- Vantagem concreta: Para escritórios contábeis pequenos, o repositório permite perguntar documentos localmente com Ollama e LanceDB, evitando enviar dados sensíveis para APIs pagas, enquanto o agente decide quando buscar.
+- Maior risco: O maior risco é depender de modelos Ollama com suporte confiável a tool calling e de baixar modelos na primeira execução, além de o projeto ser um sandbox experimental.
 
 ## Viabilidade
-- Peça técnica: autogluon/autogluon-assistant (https://github.com/autogluon/autogluon-assistant)
-- Licença: Apache-2.0 (conferida na API do GitHub)
-- Atividade: último envio em 2026-09-01, 320 estrelas
-- Execução: depende de serviço externo
-- Requisitos: Python; provedor LLM externo (Bedrock, OpenAI, Anthropic ou SageMaker); interfaces CLI, Python API, WebUI ou MCP; container Docker anunciado como em breve
-- Menor versão para uma pessoa: A menor versão funcional é o modo chat `mlzero chat`, que oferece orientação de ML sem execução de código usando um provedor LLM externo.
-- Prazo (estimativa): 4 semana(s)
+- Peça técnica: amscotti/local-LLM-with-RAG (https://github.com/amscotti/local-LLM-with-RAG)
+- Licença: MIT (conferida na API do GitHub)
+- Atividade: último envio em 2026-07-11, 290 estrelas
+- Execução: local
+- Requisitos: Ollama 0.13.5 ou superior, UV, Python, modelo com suporte a tool calling, download inicial dos modelos do Ollama e bibliotecas Pydantic AI, LanceDB e MarkItDown
+- Menor versão para uma pessoa: Clonar o repositório, rodar uv sync e iniciar o Streamlit local para selecionar modelo e pasta de documentos e conversar com eles.
+- Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 150 linhas sintéticas de classificação binária com 6 atributos numéricos e categóricos, divididas em treino e teste
-- Saída esperada: modelo treinado gerado pelo pipeline multiagente e previsões no conjunto de teste
-- Métrica: acurácia do modelo no conjunto de teste, sem edição humana do código gerado
-- Meta de sucesso: acurácia >= 80%
-- Limite de reprovação: acurácia < 60% ou falha em gerar modelo executável
+- Entrada: 20 perguntas sintéticas sobre obrigações acessórias (10 que exigem consulta ao documento, 10 gerais), baseadas em manuais públicos da Receita Federal/SPED.
+- Saída esperada: Respostas geradas pelo agente com indicação de quando buscou documentos e trecho recuperado.
+- Métrica: Taxa de acerto nas respostas e taxa de decisão correta de buscar documentos (tool calling).
+- Meta de sucesso: Acerto >= 80% e decisão correta de busca >= 80%.
+- Limite de reprovação: Acerto < 60% ou decisão correta de busca < 60%.
 
 ## Decisão
-Decisão: DESCARTADO
+Decisão: APTO
 
-- Motivo: O repositório depende de provedores externos de LLM pagos (OpenAI, Anthropic, Bedrock, SageMaker) e não roda localmente sem API paga, contrariando a diretriz de preferência por execução local; o chat mode sequer executa código e a alternativa paga citada (Atendente.AI) é de atendimento, não comparável ao problema de ML preditivo.
-- Próximo passo verificável: Selecionar um repositório de agentes/multiagentes que execute localmente com modelo open-source (ex.: via Ollama) e reavaliar com o mesmo nicho de cooperativas agropecuárias, medindo acurácia >= 80% em 150 linhas sintéticas de classificação binária sem edição humana.
+- Motivo: Experimento proposto é viável com métricas claras e ambiente local executável.
+- Próximo passo verificável: Clonar o repositório, rodar uv sync e iniciar o Streamlit local com 20 perguntas sintéticas sobre obrigações acessórias, registrando taxa de acerto >=80% e decisão correta de busca >=80%.
 
-Feito: rodada 031 de Garimpo
+Feito: rodada 032 de Garimpo
 Pendente: executar o próximo passo.
-Próxima tarefa: Selecionar um repositório de agentes/multiagentes que execute localmente com modelo open-source (ex.: via Ollama) e reavaliar com o mesmo nicho de cooperativas agropecuárias, medindo acurácia >= 80% em 150 linhas sintéticas de classificação binária sem edição humana.
+Próxima tarefa: Clonar o repositório, rodar uv sync e iniciar o Streamlit local com 20 perguntas sintéticas sobre obrigações acessórias, registrando taxa de acerto >=80% e decisão correta de busca >=80%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/autogluon/autogluon-assistant (GitHub, 2026-09-01)
-- https://github.com/nlpodyssey/openai-agents-go (GitHub, 2026-11-28)
-- https://github.com/AIFrontierLab/AgentArk (GitHub, 2026-10-29)
-- https://github.com/Luciole-Studio/Misaka-Agent (GitHub, 2026-12-31)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://www.atendente.ai/precos (Página web, sem data)
-- https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 (Página web, sem data)
+- https://github.com/software-mansion-labs/react-native-rag (GitHub, 2026-11-19)
+- https://github.com/amscotti/local-LLM-with-RAG (GitHub, 2026-07-11)
+- https://github.com/tg-prplx/vellium (GitHub, 2026-12-29)
+- https://github.com/microsoft-foundry/Foundry-Local-Lab (GitHub, 2026-12-20)
+- https://docsbot.ai/pt (Página web, sem data)
+- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
+- https://www.jotform.com/pt/ai/agents/chatbot-base-de-conhecimento (Página web, sem data)

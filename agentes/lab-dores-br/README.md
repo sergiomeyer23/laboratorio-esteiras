@@ -16,7 +16,7 @@ Levantar dores pagas e concretas de pequenos negócios brasileiros: tarefas manu
 
 2 vezes por dia (08h17 e 16h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2027-01-01 15:54:54, entrega gravada (escritório de contabilidade).
+Situação: ativa. Última execução: 2027-01-01 21:45:19, pulado (FreeAI: validação falhou em quem-paga: url fora da lista de fontes abertas permitidas: https://tray.com.br/planos-precos, https://www.lojavirtual.com.br/planos).
 
 ## Régua aplicada pelo juiz
 

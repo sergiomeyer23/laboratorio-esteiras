@@ -1,30 +1,30 @@
-Injetado em: 2027-01-01 18:42:27 (Brasília)
+Injetado em: 2027-01-01 21:41:43 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2027-01-01 15:59:14 (Brasília), após julgar a entrega O025: AJUSTAR (nota 6/10)
+Atualizado em: 2027-01-01 18:58:56 (Brasília), após julgar a entrega O026: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Validar funcionalidade testável para o Mercavel (ou outro dos 5 produtos) usando fonte de dados brasileira verificável e peça técnica livre de lojas estrangeiras.
+Propor funcionalidade testável para outro dos 5 produtos (Validador Fiscal NF-e/NFS-e, Reposição de Estoque ou Mercavel) com vocabulário brasileiro e experimento consistente.
 
 ## O que evitar
 
-Basear a viabilidade em conectores presos a varejistas estrangeiros ou citar alternativa paga sem preço publicado e sem encaixe claro no cliente-alvo.
+Repetir alertas ou projeções de caixa no Caixa Fácil MEI, usar jargão em inglês para MEI ou apresentar inconsistência numérica na amostra do experimento.
 
 ## Pergunta a responder
 
-Quais fontes públicas brasileiras de preços de atacadistas ou formatos locais permitem calcular o custo total da cesta com preço de alternativa paga confirmado?
+Qual funcionalidade local com peça open-source licenciada resolve uma dor paga de outro produto da Oficina com experimento numericamente consistente e adaptado ao Brasil?
 
 ## Motivos do último veredito
 
-- A peça técnica handle-mcp exige contas em lojas dinamarquesas, sem integração ou dados verificados de atacadistas brasileiros.
-- A fonte do problema cita apenas um repositório europeu, sem evidência brasileira da dor em mercadinhos.
-- A alternativa paga citada (Mercado Compare) não tem preço publicado e não confirma foco B2B em atacadistas.
-- A funcionalidade para o Mercavel, a licença MIT, o experimento com métrica/meta/limite e o próximo passo verificável estão bem estruturados.
+- Funcionalidade inédita para o Caixa Fácil MEI, com licença MIT conferida e fontes abertas com preço real de alternativa paga (R$ 19,90/mês).
+- Experimento define métrica, meta (>=85%) e limite (<70%), mas contradiz o tamanho da amostra: cita 30 CSVs e lista 40 (3x10 mais 10 normais).
+- Termos como runway e burn rate destoam do vocabulário do MEI brasileiro, e a peça AFIS em inglês exige adaptação para português.
+- Menor versão offline em SQLite é viável para uma pessoa sem custo de API, embora o repositório tenha baixa adoção (5 estrelas).
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

@@ -795,5 +795,53 @@
    "agentes/garimpo/rodadas/031-20270101T2145Z.md"
   ],
   "quando": "2027-01-01 18:45:03"
+ },
+ {
+  "esteira": "laboratorio",
+  "entrega": "031",
+  "arquivos": [
+   "agentes/laboratorio-ideias/rodadas/031-5-editor.md"
+  ],
+  "quando": "2027-01-01 21:41:43"
+ },
+ {
+  "esteira": "oficina",
+  "entrega": "O027",
+  "arquivos": [
+   "agentes/oficina-ia/rodadas/027-4-direcao.md"
+  ],
+  "quando": "2027-01-01 21:42:24"
+ },
+ {
+  "esteira": "arbitro",
+  "entrega": "L031-O027",
+  "arquivos": [
+   "agentes/arbitro-ia/rodadas/L031-O027.md"
+  ],
+  "quando": "2027-01-01 21:42:40"
+ },
+ {
+  "esteira": "universidade",
+  "entrega": "032",
+  "arquivos": [
+   "agentes/universidade-ia/rodadas/032-20270102T0043Z.md"
+  ],
+  "quando": "2027-01-01 21:43:01"
+ },
+ {
+  "esteira": "observatorio",
+  "entrega": "031",
+  "arquivos": [
+   "agentes/observatorio/rodadas/031-20270102T0043Z.md"
+  ],
+  "quando": "2027-01-01 21:43:35"
+ },
+ {
+  "esteira": "garimpo",
+  "entrega": "032",
+  "arquivos": [
+   "agentes/garimpo/rodadas/032-20270102T0044Z.md"
+  ],
+  "quando": "2027-01-01 21:44:16"
  }
 ]

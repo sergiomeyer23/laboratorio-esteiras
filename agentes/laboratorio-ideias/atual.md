@@ -1,49 +1,49 @@
 # Resumo do Laboratório de Ideias
 
-Rodadas cobertas: até 030
-Atualizado em: 2027-01-01 18:42:27 (Brasília)
+Rodadas cobertas: até 031
+Atualizado em: 2027-01-01 21:41:43 (Brasília)
 
-## Última rodada (030): previsão de demanda e reposição de estoque com código aberto
+## Última rodada (031): classificação de documentos em português com modelos abertos
 
-Proposta: Ferramenta local de previsão de demanda para pequenas lojas de autopeças do interior do Brasil, rodando ARIMA/SARIMA a partir do histórico de vendas em CSV.
+Proposta: Classificador local de documentos jurídicos em português para escritórios de advocacia brasileiros de pequeno porte, rodando em computador comum sem API paga.
 
 ### Problema
-- Problema: Lojas de autopeças de cidades pequenas perdem vendas por ruptura de estoque de itens de giro alto e imobilizam capital em peças paradas, porque planejam reposição por feeling ou planilha.
-- Fonte: https://github.com/AmirhosseinHonardoust/Demand-Forecasting — trecho conferido pelo código: "select an ARIMA/SARIMA model by AIC over a small grid"
+- Problema: Escritórios de advocacia brasileiros de pequeno porte recebem dezenas de petições, contratos e procurações por semana e perdem horas classificando manualmente por tipo de ação e cliente, atrasando prazos processuais.
+- Fonte: https://github.com/marieai/marie-ai — trecho conferido pelo código: "Complex data extraction and orchestration framework designed for processing unstructured documents. It integrates AI-powered document pipelines (GenAI, LLM, VLLM) into your applications, supporting various tasks such as document cleanup, optical character recognition (OCR), classification, splitting, named entity recognition, and form processing"
 
 ### Quem paga
-- Quem paga: donos ou gestores de pequenas lojas de autopeças do interior que já investem em ferramentas de estoque e reposição
-- Por que pagaria (hipótese): porque ruptura de itens de giro alto e capital parado em peças são problemas diretos de reposição, e a previsão de demanda ajuda a manter estoque enxuto
-- Alternativa paga: plataforma Datup de planejamento de demanda e gestão de inventário com IA
-- Preço publicado: não apurado
-- Fonte: https://datup.ai/pt/blog/planejamento-de-demanda — trecho conferido pelo código: "A Datup integra seus dados e usa deep learning para prever a demanda"
+- Quem paga: escritórios de advocacia brasileiros de pequeno porte
+- Por que pagaria (hipótese): precisam classificar petições, contratos e procurações rapidamente para cumprir prazos processuais
+- Alternativa paga: Folderit, software de gestão eletrônica de documentos (GED)
+- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
+- Fonte: https://www.folderit.com/pt-br — trecho conferido pelo código: "Software de gestão eletrônica de documentos (GED)"
 
 ### Vantagem
-- Alternativa simples: Hoje a reposição é feita por feeling ou planilha, sem previsão estatística nem intervalo de confiança para cada item de giro alto.
-- Vantagem concreta: Gera previsão ARIMA/SARIMA com intervalo de confiança e backtest rolling-origin rodando localmente sem API paga, mantendo o histórico de vendas em CSV dentro da loja.
-- Maior risco: O repositório usa dados sintéticos e avisa que não é sistema de produção, então o maior risco é adotar sem validar com dados reais da loja e sem revisão de domínio.
+- Alternativa simples: Hoje o escritório classifica manualmente cada petição, contrato e procuração por tipo de ação e cliente, consumindo horas que atrasam prazos processuais.
+- Vantagem concreta: O classificador local automatiza a triagem em português sem API paga, rodando no computador comum do escritório e liberando horas para prazos.
+- Maior risco: A arquitetura agentic com DAGs e SLAs do Marie-AI pode exigir configuração e recursos além de um computador comum, dificultando a adoção por um solo desenvolvedor.
 
 ### Viabilidade
-- Peça técnica: AmirhosseinHonardoust/Demand-Forecasting (https://github.com/AmirhosseinHonardoust/Demand-Forecasting)
+- Peça técnica: marieai/marie-ai (https://github.com/marieai/marie-ai)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-08-10, 33 estrelas
-- Execução: local
-- Requisitos: Python com dependências do requirements.txt (statsmodels/pandas) e CLI demand-forecast; sem API paga citada
-- Menor versão para uma pessoa: Script Python local lê histórico de vendas em CSV, seleciona ARIMA/SARIMA por AIC e gera previsão de 90 dias com intervalo de confiança
-- Prazo (estimativa): 3 semana(s)
+- Atividade: último envio em 2026-12-31, 98 estrelas
+- Execução: misto
+- Requisitos: Python; pipelines GenAI/LLM/VLLM; agentes para OCR, classificação, NER e transformação; orquestração por DAGs e jobs (hardware mínimo não documentado)
+- Menor versão para uma pessoa: Menor versão: pipeline local de OCR e classificação de documentos jurídicos em português usando os agentes da Marie-AI orquestrados por DAGs, com LLM/VLLM possivelmente externo ou em GPU.
+- Prazo (estimativa): 6 semana(s)
 
 ### Experimento
-- Entrada: Série sintética diária de 365 dias de vendas de 20 SKUs de autopeças (padrão do repositório), split 80/20, sem dados reais de clientes.
-- Saída esperada: Previsão de 30 dias com intervalo de confiança e comparação contra baseline naive/seasonal naive.
-- Métrica: MAPE e RMSE do modelo ARIMA/SARIMA selecionado por AIC versus baseline naive na janela de validação.
-- Meta de sucesso: MAPE do ARIMA/SARIMA <= 15% e melhoria de pelo menos 10 pontos percentuais sobre o baseline naive.
-- Limite de reprovação: MAPE do ARIMA/SARIMA >= 30% ou melhoria menor que 5 pontos percentuais sobre o baseline naive.
+- Entrada: 200 documentos jurídicos em português sintéticos ou públicos (petições iniciais, contestações, recursos, procurações e contratos), sem dados reais de clientes
+- Saída esperada: classe do tipo de ação e cliente associado para cada documento
+- Métrica: acurácia de classificação por tipo de ação, ligada à redução de triagem manual
+- Meta de sucesso: acerto >= 90% na classificação de tipo de ação em documentos do nicho
+- Limite de reprovação: acerto < 75% na classificação de tipo de ação em documentos do nicho
 
 ### Decisão
 Decisão: CONSERTAR
 
-- Motivo: O conceito é viável e o nicho tem dor real, mas o repositório usa dados sintéticos e não é sistema de produção, exigindo validação com dados reais antes de uso.
-- Próximo passo verificável: Obter histórico de vendas em CSV de pelo menos uma loja de autopeças real (mínimo 12 meses de vendas diárias de 20 SKUs de giro alto), rodar o pipeline ARIMA/SARIMA localmente e comparar MAPE contra baseline naive numa janela de validação de 30 dias; considerar validado se MAPE <= 15% e melhoria >= 10 pontos percentuais.
+- Motivo: A arquitetura agentic com DAGs e LLM/VLLM do Marie-AI pode exigir recursos além de um computador comum, comprometendo a viabilidade para um solo desenvolvedor.
+- Próximo passo verificável: Prototipar uma versão mínima com classificador de texto fine-tuned local (ex.: BERTimbau) sobre 200 documentos sintéticos e medir acurácia de tipo de ação antes de adotar a arquitetura agentic completa.
 
 ## Ranking
 

@@ -1,37 +1,37 @@
-# Universidade IA · rodada 031
+# Universidade IA · rodada 032
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2027-01-01 18:43:55 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2027-01-01 21:43:01 (Brasília)
 
 ## Triagem
-- Artigo: FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation (preprint arXiv, 2026-12-31)
-- Proposta: FIRMAS é um sistema multiagente de revisão de investimentos quantamental com 14 agentes LLM, onde cada afirmação é vinculada a evidências recuperadas e guardrails verificam notas e relatórios. Um backtest de 52 semanas em 15 ações europeias de grande capitalização mostra melhora na seleção por momentum e superação do benchmark MOM após custos de transação.
-- Fonte: https://arxiv.org/abs/2612.50755 — trecho conferido pelo código: "Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM."
+- Artigo: xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models (preprint arXiv, 2026-12-30)
+- Proposta: O xSleep-RAG conecta scores de doença de um modelo de sono com literatura clínica via recuperação e reranking, gerando explicações com citações.
+- Fonte: https://arxiv.org/abs/2612.47513 — trecho conferido pelo código: "xSleep-RAG achieved 79.40% citation recall, 60.92% citation precision, and 68.94% citation F1."
 
 ## Método
-- Conjunto de teste: Backtest de 52 semanas em 2025 com 15 ações europeias de grande capitalização.
-- Métrica: Retornos cumulativos líquidos e brutos, além de retornos ajustados ao risco.
-- Resultado: Retornos cumulativos de 58,03% líquido e 74,19% bruto, contra 34,18% e 37,25% para o MOM.
-- Referência: Momentum (MOM), superando também todos os outros benchmarks em retornos ajustados ao risco.
-- Risco de contaminação: O resumo não discute contaminação; o risco provável é vazamento de conhecimento prévio dos LLMs sobre preços e resultados de 2025, além de possível sobreajuste ao período de teste.
+- Conjunto de teste: Sleep Heart Health Study dataset
+- Métrica: Acurácia de extração de doença, acurácia de vinculação de entidades médicas e recall/precisão/F1 de citação
+- Resultado: Extração de doença alcançou 98,92% de acurácia; vinculação de entidades médicas alcançou 100% entre consultas corretamente extraídas; com os cinco artigos mais bem ranqueados, recall de citação foi 79,40%, precisão 60,92% e F1 68,94%.
+- Referência: Não informado no resumo.
+- Risco de contaminação: O resumo não discute contaminação; há risco provável de vazamento indireto, pois o modelo pré-treinado e os artigos recuperados do PubMed podem conter informações sobre o Sleep Heart Health Study.
 
 ## Aplicação
-- Tarefa no Brasil: Reproduzir a pipeline de 14 agentes LLM para revisar 15 ações brasileiras large-cap, com guardrails de evidência e regra determinística de pesos, em backtest de 52 semanas.
-- Recurso: API de LLM de baixo custo, dados de preços e fundamentals de ações brasileiras e orçamento próximo a EUR 22 para inferência.
-- Quando o ganho some: O ganho desaparece se o unsupported share subir acima de 10.6% na síntese ou se custos superarem EUR 0.03 por brief.
-- Alternativa simples: Usar um único agente LLM com prompt de evidência e regra determinística de pesos, sem comitê.
+- Tarefa no Brasil: Implementar um protótipo que recebe o score de doença de um modelo de sono e gera explicação com citações via recuperação de abstracts do PubMed.
+- Recurso: Acesso a PSG, idade e sexo, endpoint de embeddings/reranking e API do PubMed.
+- Quando o ganho some: O ganho desaparece quando a extração da doença falha ou os abstracts recuperados não sustentam o score, incluindo risco de contaminação por artigos irrelevantes.
+- Alternativa simples: Manter busca manual no PubMed e explicação curta baseada apenas no score e em três abstracts selecionados.
 
 ## Parecer
 APTO (confiança média)
 
-- Próximo passo verificável: Rodar backtest de 52 semanas em 15 ações brasileiras medindo cumulative return net vs MOM e unsupported share por camada; concluir se net supera MOM após custos.
+- Próximo passo verificável: Testar em 50 consultas rotuladas e verificar extração de doença ≥98,92% e F1 de citação ≥68,94%.
 
-Feito: rodada 031 de Universidade IA
+Feito: rodada 032 de Universidade IA
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar backtest de 52 semanas em 15 ações brasileiras medindo cumulative return net vs MOM e unsupported share por camada; concluir se net supera MOM após custos.
+Próxima tarefa: Testar em 50 consultas rotuladas e verificar extração de doença ≥98,92% e F1 de citação ≥68,94%.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.50755 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.50113 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.47592 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.49463 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47207 (arXiv, 2026-12-29)

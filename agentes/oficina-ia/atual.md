@@ -1,60 +1,60 @@
 # Resumo da Oficina de IA
 
-Última rodada examinada: 026
-Atualizado em: 2027-01-01 18:43:22 (Brasília)
+Última rodada examinada: 027
+Atualizado em: 2027-01-01 21:42:24 (Brasília)
 
-Rodada O026
-Produto alvo: Caixa Fácil MEI
+Rodada O027
+Produto alvo: Validador Fiscal NF-e/NFS-e
 
-Funcionalidade proposta: Painel de alertas financeiros em linguagem natural que identifica runway curto, margem negativa e burn rate atípico para o MEI, com recomendações de ação
+Funcionalidade proposta: Módulo PHP de validação local em lote de XML de NF-e contra o XSD oficial da SEFAZ, extraindo e conferindo a assinatura digital sem chamada a API paga, para escritórios contábeis.
 
 ## Problema
-- Problema: MEI brasileiro sem contador dedicado não interpreta indicadores como runway e burn rate, descobrindo crises de caixa tarde; apps pagos como Caixa MEI (R$19,90/mês) e Ferramentas Financeiras (R$39,90/mês) oferecem controle mas sem alertas interpretativos locais
-- Fonte: https://github.com/afild/AFIS — trecho conferido pelo código: "flags financial red flags (low runway, negative margin, unusual burn), and provides actionable recommendations"
+- Problema: Escritórios contábeis recebem milhares de XML de NF-e e dependem de APIs pagas (NFE.io, TF Fiscal) para validar, gerando custo recorrente.
+- Fonte: https://github.com/horstoeko/invoicesuite — trecho conferido pelo código: "Extensible PHP library for creating, reading and validating electronic invoices such as XRechnung, ZUGFeRD and Factur-X"
 
 ## Quem paga
-- Quem paga: MEI prestador de serviço que mistura conta pessoal e do negócio e não tem contador dedicado
-- Por que pagaria (hipótese): já paga por apps de controle financeiro com diagnóstico e alertas para evitar sustos de caixa
-- Alternativa paga: Caixa MEI (controle financeiro com assistente MEI e diagnóstico)
-- Preço publicado: R$ 19,90 /mês (plano mensal)
-- Fonte: https://caixamei.app/planos — trecho conferido pelo código: "Mensal Comece hoje e cancele quando quiser. R$ 19,90 /mês"
+- Quem paga: Escritórios contábeis que recebem milhares de XML de NF-e e precisam validar em lote
+- Por que pagaria (hipótese): Evitam custo recorrente com APIs pagas como NFE.io e TF Fiscal para validar assinatura e schema de NF-e
+- Alternativa paga: NFE.io Consulta de Notas Fiscais / TF Fiscal API de conformidade fiscal
+- Preço publicado: não apurado (nenhum preço publicado nas fontes abertas)
+- Fonte: https://www.tffiscal.com/pt — trecho conferido pelo código: "TF Fiscal oferece a empresas que operam no Brasil plataformas de e-commerce"
 
 ## Vantagem
-- Alternativa simples: Hoje o MEI costuma controlar fluxo de caixa em planilha ou não monitorar indicadores, descobrindo crise de caixa apenas quando o saldo acaba.
-- Vantagem concreta: O painel gera alertas em linguagem natural sobre runway, margem e burn rate rodando localmente sem assinatura, enquanto Caixa MEI cobra R$19,90/mês pelo controle e diagnóstico.
-- Maior risco: O MEI pode não manter dados de entrada corretos ao misturar gastos pessoais e do negócio, e heurísticas offline podem gerar alertas imprecisos sem validação contábil.
+- Alternativa simples: Validar XML de NF-e manualmente ou enviar lote a APIs pagas como NFE.io ou TF Fiscal, gerando custo por consulta.
+- Vantagem concreta: Validação offline em lote contra XSD oficial da SEFAZ e verificação de assinatura digital sem chamadas a API paga, reduzindo custo recorrente para escritórios contábeis.
+- Maior risco: Manter XSDs e regras da SEFAZ atualizados localmente e garantir extração correta da assinatura digital em volumes altos.
 
 ## Viabilidade
-- Peça técnica: afild/AFIS (https://github.com/afild/AFIS)
+- Peça técnica: horstoeko/invoicesuite (https://github.com/horstoeko/invoicesuite)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-07-20, 5 estrelas
-- Execução: misto
-- Requisitos: Python 3.10, FastAPI, SQLite local, Chart.js; LLM Mode opcional via API key Anthropic Claude; Offline Mode rule-based sem API key
-- Menor versão para uma pessoa: Menor versão usa o Offline Mode determinístico (heurísticas rule-based) do AFIS sobre SQLite local para gerar alertas em linguagem natural de runway, margem negativa e burn rate atípico, sem API externa.
+- Atividade: último envio em 2026-12-31, 49 estrelas
+- Execução: local
+- Requisitos: PHP, Composer ou PHAR do horstoeko/invoicesuite, extensão openssl do PHP, XSD oficial da SEFAZ baixado localmente
+- Menor versão para uma pessoa: Script PHP que carrega o XML de NF-e, valida contra o XSD da SEFAZ local e verifica a assinatura digital via openssl sem chamada a API paga.
 - Prazo (estimativa): 2 semana(s)
 
 ## Experimento
-- Entrada: 30 arquivos CSV sintéticos de MEI fictício, 10 por cenário rotulado (runway curto, margem negativa, burn rate atípico) mais 10 casos normais, com 6 a 12 meses de transações cada
-- Saída esperada: alertas em linguagem natural gerados pelo Offline Mode do AFIS para cada caso
-- Métrica: acurácia de detecção de alertas corretos versus rótulo conhecido do cenário
-- Meta de sucesso: acurácia >= 85%
-- Limite de reprovação: acurácia < 70%
+- Entrada: 20 XMLs sintéticos de NF-e (10 válidos + 10 inválidos: 5 com erro de schema XSD e 5 com assinatura digital inválida)
+- Saída esperada: lista de 20 resultados com status válido/inválido e motivo (erro XSD ou falha de assinatura)
+- Métrica: taxa de acerto na classificação offline em lote frente à validação de referência
+- Meta de sucesso: acerto >= 95%
+- Limite de reprovação: acerto < 80%
 
 ## Decisão
-Decisão: RECOMENDAR TESTE
+Decisão: PENDENTE
 
-- Motivo: O experimento é bem definido com 30 CSVs sintéticos rotulados por cenário e meta de acurácia >= 85%, usando apenas heurísticas offline sem API paga, o que permite validação rápida e de baixo custo.
-- Próximo passo verificável: Gerar os 30 arquivos CSV sintéticos de MEI fictício (10 por cenário rotulado mais 10 normais) e rodar o Offline Mode do AFIS sobre eles, registrando acurácia de detecção versus rótulo conhecido; conclusão quando acurácia >= 85% ou < 70%.
+- Motivo: O experimento está bem definido com 20 XMLs sintéticos, meta de acerto >= 95% e limite < 80%, permitindo validar a proposta de forma mensurável. (Rebaixado pelo código: sem preço publicado que comprove gasto.)
+- Próximo passo verificável: Executar o script PHP com os 20 XMLs sintéticos (10 válidos + 10 inválidos) e registrar a taxa de acerto frente à validação de referência; concluir se acerto >= 95%.
 
-Feito: análise para Caixa Fácil MEI
+Feito: análise para Validador Fiscal NF-e/NFS-e
 Pendente: executar o próximo passo.
-Próxima tarefa: Gerar os 30 arquivos CSV sintéticos de MEI fictício (10 por cenário rotulado mais 10 normais) e rodar o Offline Mode do AFIS sobre eles, registrando acurácia de detecção versus rótulo conhecido; conclusão quando acurácia >= 85% ou < 70%.
+Próxima tarefa: Executar o script PHP com os 20 XMLs sintéticos (10 válidos + 10 inválidos) e registrar a taxa de acerto frente à validação de referência; concluir se acerto >= 95%.
 
 ## Páginas abertas nesta rodada
-- https://github.com/mativallej/ai-expense-tracker-n8n (GitHub, 2026-10-29)
-- https://github.com/gupta-ritik/ExpenseTracker (GitHub, 2026-11-26)
-- https://github.com/yelinaung/expense-bot (GitHub, 2027-01-01)
-- https://github.com/afild/AFIS (GitHub, 2026-07-20)
-- https://caixamei.app/planos (Página web, sem data)
-- https://ferramentasfinanceiras.com.br/mei (Página web, sem data)
-- https://www.balancinho.com.br (Página web, sem data)
+- https://github.com/ZUGFeRD/mustangproject (GitHub, 2027-01-01)
+- https://github.com/itplr-kosit/xrechnung-testsuite (GitHub, 2026-12-23)
+- https://github.com/horstoeko/invoicesuite (GitHub, 2026-12-31)
+- https://github.com/Securibox/facturx (GitHub, 2026-12-31)
+- https://loja.serpro.gov.br/consulta-nf-e/product/consultanfe (Página web, sem data)
+- https://www.tffiscal.com/pt (Página web, sem data)
+- https://nfe.io/consulta-nota-fiscal (Página web, sem data)

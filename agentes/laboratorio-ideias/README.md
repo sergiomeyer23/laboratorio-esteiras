@@ -19,7 +19,7 @@ Encontrar projetos de IA que uma pessoa sozinha, com pouco dinheiro e computador
 
 4 vezes por dia (08h17, 12h17, 16h17 e 20h17), horário de Brasília.
 
-Situação: ativa. Última execução: 2027-01-01 18:42:27, rodada fechada (rodada 030, tema previsão de demanda e reposição de estoque com código aberto).
+Situação: ativa. Última execução: 2027-01-01 21:41:43, rodada fechada (rodada 031, tema classificação de documentos em português com modelos abertos).
 
 ## Régua aplicada pelo juiz
 
@@ -31,7 +31,7 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 - [atual.md](atual.md): resumo atual
 - [diretriz.md](diretriz.md): diretriz vigente do juiz
-- [rodadas/](rodadas/): 30 entrega(s)
+- [rodadas/](rodadas/): 31 entrega(s)
 - [ranking.md](ranking.md): ranking das ideias
 - [ordens.md](ordens.md): ordem vigente do Engenheiro
 - [ordens/](ordens/): histórico de ordens
@@ -44,8 +44,8 @@ Texto completo em [juiz/regras.md](../../juiz/regras.md).
 
 | Quando | Entrega | Veredito | Nota | Motivo principal |
 |---|---|---|---|---|
+| 2027-01-01 18:57:51 | [030](../../juiz/vereditos/laboratorio-030-20270101T185751.md) | APROVADO | 8 | Aderente ao tema de previsão de demanda, com licença MIT conferida e 100% das fontes abertas na rodada. |
 | 2027-01-01 15:58:24 | [029](../../juiz/vereditos/laboratorio-029-20270101T155824.md) | APROVADO | 8 | Aderente ao tema de transcrição em português, com licença MIT conferida e fontes reais abertas na rodada. |
 | 2027-01-01 00:57:59 | [028](../../juiz/vereditos/laboratorio-028-20270101T005759.md) | AJUSTAR | 7 | Contradição interna: promete ferramenta local sem API paga, mas a peça técnica exige chave de API de LLM e MongoDB. |
 | 2026-12-31 21:57:53 | [027](../../juiz/vereditos/laboratorio-027-20261231T215753.md) | APROVADO | 8 | Aderência total ao tema de modelos pequenos locais, com peça técnica ativa, licença MIT conferida e todas as fontes abertas na rodada. |
 | 2026-12-31 00:57:32 | [026](../../juiz/vereditos/laboratorio-026-20261231T005732.md) | AJUSTAR | 7 | Peça MIT verificada e aderente ao tema de agentes de automação, sem repetir achados anteriores e com experimento concreto. |
-| 2026-12-30 21:58:38 | [025](../../juiz/vereditos/laboratorio-025-20261230T215838.md) | AJUSTAR | 7 | Tema aderente, licença MIT conferida, fontes abertas na rodada e experimento bem definido com metas claras. |

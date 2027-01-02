@@ -1,17 +1,17 @@
-Gerado em: 2027-01-01 18:42:27 (Brasília)
+Gerado em: 2027-01-01 21:41:43 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 031
+Vale a partir da rodada 032
 
-## Ideia da rodada 030: AmirhosseinHonardoust/Demand-Forecasting (CONSERTAR)
+## Ideia da rodada 031: marieai/marie-ai (CONSERTAR)
 
 Decisão: CONSERTAR
 
-- Motivo: O conceito é viável e o nicho tem dor real, mas o repositório usa dados sintéticos e não é sistema de produção, exigindo validação com dados reais antes de uso.
-- Próximo passo verificável: Obter histórico de vendas em CSV de pelo menos uma loja de autopeças real (mínimo 12 meses de vendas diárias de 20 SKUs de giro alto), rodar o pipeline ARIMA/SARIMA localmente e comparar MAPE contra baseline naive numa janela de validação de 30 dias; considerar validado se MAPE <= 15% e melhoria >= 10 pontos percentuais.
+- Motivo: A arquitetura agentic com DAGs e LLM/VLLM do Marie-AI pode exigir recursos além de um computador comum, comprometendo a viabilidade para um solo desenvolvedor.
+- Próximo passo verificável: Prototipar uma versão mínima com classificador de texto fine-tuned local (ex.: BERTimbau) sobre 200 documentos sintéticos e medir acurácia de tipo de ação antes de adotar a arquitetura agentic completa.
 
 ## Reconferência na API do GitHub
-- Peça técnica: AmirhosseinHonardoust/Demand-Forecasting (https://github.com/AmirhosseinHonardoust/Demand-Forecasting)
+- Peça técnica: marieai/marie-ai (https://github.com/marieai/marie-ai)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-08-10, 33 estrelas
+- Atividade: último envio em 2026-12-31, 98 estrelas
