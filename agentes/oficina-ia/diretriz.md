@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Oficina de IA
 
-Atualizado em: 2027-01-01 18:58:56 (Brasília), após julgar a entrega O026: APROVADO (nota 8/10)
+Atualizado em: 2027-01-01 21:59:47 (Brasília), após julgar a entrega O027: AJUSTAR (nota 5/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Propor funcionalidade testável para outro dos 5 produtos (Validador Fiscal NF-e/NFS-e, Reposição de Estoque ou Mercavel) com vocabulário brasileiro e experimento consistente.
+Propor funcionalidade inédita para o Validador Fiscal NF-e/NFS-e usando peça técnica brasileira (ex.: bibliotecas SPED/NF-e ou padrão SEFAZ) com preço publicado de alternativa paga.
 
 ## O que evitar
 
-Repetir alertas ou projeções de caixa no Caixa Fácil MEI, usar jargão em inglês para MEI ou apresentar inconsistência numérica na amostra do experimento.
+Usar bibliotecas europeias (XRechnung, ZUGFeRD, Factur-X) para NF-e brasileira, repetir validação genérica de XSD/assinatura (O014/O022) ou omitir preço publicado.
 
 ## Pergunta a responder
 
-Qual funcionalidade local com peça open-source licenciada resolve uma dor paga de outro produto da Oficina com experimento numericamente consistente e adaptado ao Brasil?
+Qual biblioteca open-source com licença conferida resolve uma dor específica de NF-e/NFS-e no Brasil com alternativa paga de preço público comprovado?
 
 ## Motivos do último veredito
 
-- Funcionalidade inédita para o Caixa Fácil MEI, com licença MIT conferida e fontes abertas com preço real de alternativa paga (R$ 19,90/mês).
-- Experimento define métrica, meta (>=85%) e limite (<70%), mas contradiz o tamanho da amostra: cita 30 CSVs e lista 40 (3x10 mais 10 normais).
-- Termos como runway e burn rate destoam do vocabulário do MEI brasileiro, e a peça AFIS em inglês exige adaptação para português.
-- Menor versão offline em SQLite é viável para uma pessoa sem custo de API, embora o repositório tenha baixa adoção (5 estrelas).
+- A biblioteca horstoeko/invoicesuite trata faturas europeias (XRechnung, ZUGFeRD, Factur-X), não NF-e/SEFAZ, invalidando a escolha técnica central.
+- Fontes desalinhadas: horstoeko/invoicesuite não comprova o problema brasileiro e tffiscal.com/pt cita e-commerce, sem preço publicado para escritórios contábeis.
+- Há sobreposição parcial com O014 e O022 na validação local de XSD e assinatura de NF-e, reduzindo a novidade.
+- Estrutura da Oficina cumprida: produto alvo válido, licença MIT conferida e experimento claro com métrica, meta e limite.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

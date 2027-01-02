@@ -4,102 +4,102 @@
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 16,
+   "julgamentos": 17,
    "aprovadas": 5,
-   "ajustes": 10,
+   "ajustes": 11,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "030",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2027-01-01 18:58:25",
-    "motivo": "Aderente ao tema de previsão de demanda, com licença MIT conferida e 100% das fontes abertas na rodada."
+    "entrega": "031",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2027-01-01 21:59:16",
+    "motivo": "A peça marieai/marie-ai usa arquitetura agentic com DAGs e LLM/VLLM, contradizendo a proposta de rodar em computador comum sem API paga."
    }
   },
   "oficina": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 16,
+   "julgamentos": 17,
    "aprovadas": 7,
-   "ajustes": 5,
+   "ajustes": 6,
    "reprovadas": 4,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "O026",
-    "veredito": "APROVADO",
-    "nota": 8,
-    "quando": "2027-01-01 18:58:56",
-    "motivo": "Funcionalidade inédita para o Caixa Fácil MEI, com licença MIT conferida e fontes abertas com preço real de alternativa paga (R$ 19,90/mês)."
+    "entrega": "O027",
+    "veredito": "AJUSTAR",
+    "nota": 5,
+    "quando": "2027-01-01 21:59:47",
+    "motivo": "A biblioteca horstoeko/invoicesuite trata faturas europeias (XRechnung, ZUGFeRD, Factur-X), não NF-e/SEFAZ, invalidando a escolha técnica central."
    }
   },
   "garimpo": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 17,
-   "aprovadas": 6,
+   "julgamentos": 18,
+   "aprovadas": 7,
    "ajustes": 10,
    "reprovadas": 1,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "031",
-    "veredito": "AJUSTAR",
-    "nota": 7,
-    "quando": "2027-01-01 19:00:43",
-    "motivo": "Repositório aderente ao refoco de multiagentes, com licença Apache-2.0 conferida e todas as URLs abertas e verificadas na rodada."
+    "entrega": "032",
+    "veredito": "APROVADO",
+    "nota": 8,
+    "quando": "2027-01-01 22:01:46",
+    "motivo": "Aderente ao refoco em RAG local barato, com repositório público pouco visível, licença MIT conferida e ambas as URLs verificadas na rodada."
    }
   },
   "observatorio": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 17,
-   "aprovadas": 4,
+   "julgamentos": 18,
+   "aprovadas": 5,
    "ajustes": 11,
    "reprovadas": 2,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "030",
-    "veredito": "AJUSTAR",
-    "nota": 6,
-    "quando": "2027-01-01 19:00:07",
-    "motivo": "Aderente ao refoco de modelos pequenos e sem repetição, com todas as três URLs citadas abertas e verificadas na rodada."
+    "entrega": "031",
+    "veredito": "APROVADO",
+    "nota": 7,
+    "quando": "2027-01-01 22:01:18",
+    "motivo": "Aderente ao refoco de agentes e multiagentes, sem repetição, com licença MIT conferida na API do GitHub e próximo passo verificável."
    }
   },
   "universidade": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 18,
+   "julgamentos": 19,
    "aprovadas": 12,
-   "ajustes": 3,
+   "ajustes": 4,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "031",
-    "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2027-01-01 18:59:39",
-    "motivo": "Artigo inédito dentro do tema agentes e multiagentes, com URL verificada na rodada e trecho central conferido pelo código."
+    "entrega": "032",
+    "veredito": "AJUSTAR",
+    "nota": 6,
+    "quando": "2027-01-01 22:00:46",
+    "motivo": "Artigo inédito de fonte aberta com métricas numéricas verificadas, mas foca RAG clínico sem abordar execução local ou baixo custo."
    }
   },
   "arbitro": {
    "reprovacoes_seguidas": 0,
    "pausada": false,
    "pausa_hash": null,
-   "julgamentos": 14,
+   "julgamentos": 15,
    "aprovadas": 9,
-   "ajustes": 2,
+   "ajustes": 3,
    "reprovadas": 3,
    "nao_julgadas": 0,
    "ultimo": {
-    "entrega": "L030-O026",
-    "veredito": "APROVADO",
-    "nota": 9,
-    "quando": "2027-01-01 18:59:21",
-    "motivo": "Aplica a mesma régua de 0 a 5 aos dois lados, justifica ponto a ponto e declara resultado coerente com as notas."
+    "entrega": "L031-O027",
+    "veredito": "AJUSTAR",
+    "nota": 7,
+    "quando": "2027-01-01 22:00:19",
+    "motivo": "Reabriu todas as quatro fontes, conferiu licenças MIT e auditou corretamente a falta de preços publicados e de fontes brasileiras nos dois lados."
    }
   },
   "dores": {
@@ -137,7 +137,8 @@
    "027",
    "028",
    "029",
-   "030"
+   "030",
+   "031"
   ],
   "oficina": [
    "O011",
@@ -155,7 +156,8 @@
    "O023",
    "O024",
    "O025",
-   "O026"
+   "O026",
+   "O027"
   ],
   "garimpo": [
    "013",
@@ -174,7 +176,8 @@
    "028",
    "029",
    "030",
-   "031"
+   "031",
+   "032"
   ],
   "observatorio": [
    "012",
@@ -193,7 +196,8 @@
    "027",
    "028",
    "029",
-   "030"
+   "030",
+   "031"
   ],
   "universidade": [
    "013",
@@ -213,7 +217,8 @@
    "028",
    "029",
    "030",
-   "031"
+   "031",
+   "032"
   ],
   "arbitro": [
    "L013-O011",
@@ -229,7 +234,8 @@
    "L027-O023",
    "L028-O024",
    "L029-O025",
-   "L030-O026"
+   "L030-O026",
+   "L031-O027"
   ],
   "dores": [
    "009",

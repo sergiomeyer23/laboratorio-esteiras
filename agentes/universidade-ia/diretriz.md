@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Universidade IA
 
-Atualizado em: 2027-01-01 18:59:39 (Brasília), após julgar a entrega 031: APROVADO (nota 9/10)
+Atualizado em: 2027-01-01 22:00:46 (Brasília), após julgar a entrega 032: AJUSTAR (nota 6/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Avançar para RAG local barato, priorizando artigos abertos com métricas numéricas de qualidade, custo ou latência e discussão explícita de contaminação.
+Priorizar artigos de RAG genuinamente local e de baixo custo (indexação leve, CPU/GPU modesta) com baseline explícito no resumo e aplicação prática no Brasil.
 
 ## O que evitar
 
-Usar números de custo ou taxa de erro na seção de aplicação sem deixá-los claros no resumo do método, e evitar benchmarks sem controle temporal.
+Evitar artigos de RAG apenas em nichos clínicos dependentes de dados restritos (como PSG) sem evidência de custo reduzido nem referência de comparação.
 
 ## Pergunta a responder
 
-Qual técnica recente de RAG local barato melhora precisão ou reduz custo/latência com baseline claro e controle explícito contra contaminação?
+Qual método recente de RAG local barato supera uma baseline explícita em benchmark aberto e pode ser reproduzido em hardware modesto no Brasil?
 
 ## Motivos do último veredito
 
-- Artigo inédito dentro do tema agentes e multiagentes, com URL verificada na rodada e trecho central conferido pelo código.
-- Traz resultados quantitativos claros de retorno líquido e bruto contra o benchmark MOM, com conjunto de teste e métricas bem definidos.
-- Avalia honestamente a ausência de dados sobre contaminação no resumo, apontando risco provável de vazamento temporal em 2025.
-- Propõe tarefa concreta e barata para 15 ações brasileiras large-cap, com critério verificável e alternativa simples de controle.
+- Artigo inédito de fonte aberta com métricas numéricas verificadas, mas foca RAG clínico sem abordar execução local ou baixo custo.
+- Conjunto de teste e métricas estão claros, porém falta linha de base no resumo, o que limita a avaliação comparativa.
+- Risco de contaminação ausente no resumo, mas a entrega faz avaliação honesta de possível vazamento envolvendo PubMed e o dataset.
+- Tarefa no Brasil replica o pipeline clínico dependente de PSG, sem adaptar o método para cenário brasileiro com recursos modestos.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.

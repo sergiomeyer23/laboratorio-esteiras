@@ -1,25 +1,25 @@
 # Diretrizes do juiz · Observatório
 
-Atualizado em: 2027-01-01 19:00:07 (Brasília), após julgar a entrega 030: AJUSTAR (nota 6/10)
+Atualizado em: 2027-01-01 22:01:18 (Brasília), após julgar a entrega 031: APROVADO (nota 7/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Na próxima rodada do Observatório dentro dos três temas do refoco, alinhar o mesmo público brasileiro na ponte, em quem paga e na contraprova, usando preço real publicado e peça aberta que implemente diretamente o sinal.
+Priorizar sinais de agentes/multiagentes, RAG local barato ou modelos pequenos cuja peça aberta reproduza diretamente o mecanismo avaliado, explicitando requisitos de hardware para PC comum no Brasil.
 
 ## O que evitar
 
-Evitar trocar o cliente entre seções, tratar créditos promocionais gratuitos como evidência de preço pago ou parear um artigo de GPU com repositório genérico em CPU sem conferir licença do código do sinal.
+Evitar conectar artigos a repositórios genéricos sem vínculo direto, citar métricas sem trecho conferido e usar ChatGPT Plus como única evidência de disposição a pagar.
 
 ## Pergunta a responder
 
-Qual solução aberta com código próprio licenciado e preço real de alternativa paga no Brasil entrega ganho mensurável em hardware comum para um único segmento brasileiro bem definido?
+Qual peça aberta recente no refoco roda em computador comum sem GPU dedicada e substitui uma ferramenta paga específica já contratada por pequenos negócios brasileiros?
 
 ## Motivos do último veredito
 
-- Aderente ao refoco de modelos pequenos e sem repetição, com todas as três URLs citadas abertas e verificadas na rodada.
-- Inconsistência de público: a ponte e a contraprova falam de contabilidades brasileiras, mas quem paga aponta varejistas online.
-- Evidência de pagamento fraca: US$ 300 em créditos para clientes novos é oferta gratuita, não preço real nem sinal de gasto.
-- Desconexão técnica: o sinal mede SLMCoach em GPU, mas o teste usa PhiCookBook em CPU sem verificar código ou licença do SLMCoach.
+- Aderente ao refoco de agentes e multiagentes, sem repetição, com licença MIT conferida na API do GitHub e próximo passo verificável.
+- Todas as 3 URLs foram abertas na rodada, mas métricas como 10,6% e EUR 0,03 aparecem sem trecho conferido no texto.
+- A ponte entre o backtest europeu FIRMAS e o framework genérico OMA para gestoras brasileiras de FIA é frouxa e omite requisitos de hardware.
+- Alternativa paga citada (ChatGPT Plus a R$ 99,90) é genérica e não comprova gasto específico de gestoras com relatórios multiagente.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
