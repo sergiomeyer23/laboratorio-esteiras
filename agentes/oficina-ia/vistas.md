@@ -26,3 +26,4 @@
 - O025 | Mercavel | Cálculo automático do custo total da cesta por fornecedor, considerando embalagens, ofertas vigentes, taxa de entrega e pedido mínimo, para mercadinhos de bairr | PENDENTE
 - O026 | Caixa Fácil MEI | Painel de alertas financeiros em linguagem natural que identifica runway curto, margem negativa e burn rate atípico para o MEI, com recomendações de ação | RECOMENDAR TESTE
 - O027 | Validador Fiscal NF-e/NFS-e | Módulo PHP de validação local em lote de XML de NF-e contra o XSD oficial da SEFAZ, extraindo e conferindo a assinatura digital sem chamada a API paga, para esc | PENDENTE
+- O028 | Ditado Técnico | Snippets de laudo por modalidade de exame, acionados por gatilho curto e inseridos localmente no cursor do RIS/PACS. | PENDENTE

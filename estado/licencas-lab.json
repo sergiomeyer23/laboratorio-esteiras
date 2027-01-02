@@ -142,5 +142,6 @@
  "sifter": "MIT",
  "VoiceStreamAI": "MIT",
  "Demand-Forecasting": "MIT",
- "marie-ai": "MIT"
+ "marie-ai": "MIT",
+ "knowledge-base-builder": "MIT"
 }

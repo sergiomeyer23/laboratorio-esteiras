@@ -1,30 +1,30 @@
-Injetado em: 2027-01-01 21:43:35 (Brasília)
+Injetado em: 2027-01-02 00:33:19 (Brasília)
 
 
 === DIRETRIZ DO JUIZ PARA ESTA RODADA (siga, sem afrouxar as regras da esteira) ===
 # Diretrizes do juiz · Garimpo
 
-Atualizado em: 2027-01-01 19:00:43 (Brasília), após julgar a entrega 031: AJUSTAR (nota 7/10)
+Atualizado em: 2027-01-01 22:01:46 (Brasília), após julgar a entrega 032: APROVADO (nota 8/10)
 Reprovações seguidas: 0
 
 ## Foco da próxima rodada
 
-Garimpar repositório público pouco visível de agentes ou multiagentes com licença conferida que execute localmente (ex.: Ollama ou modelo open-source), aplicável a pequenos negócios brasileiros.
+Buscar repositórios públicos pouco visíveis nos temas do refoco com requisitos de hardware explícitos para PC comum e sinal concreto de pagamento em novos segmentos brasileiros.
 
 ## O que evitar
 
-Evitar peças dependentes de APIs externas pagas sem execução local e evitar citar preços de ferramentas de outro nicho como alternativa paga.
+Repetir o nicho de escritórios contábeis da rodada 029, escolher sandboxes experimentais sem indicação de RAM/CPU e apresentar informações contraditórias de preço.
 
 ## Pergunta a responder
 
-Qual repositório pouco visível de agentes ou multiagentes roda localmente em computador comum e possui alternativa paga diretamente comparável no mesmo nicho brasileiro?
+Qual repositório pouco visível roda em computador comum sem GPU dedicada e resolve uma dor paga comprovada fora do nicho contábil?
 
 ## Motivos do último veredito
 
-- Repositório aderente ao refoco de multiagentes, com licença Apache-2.0 conferida e todas as URLs abertas e verificadas na rodada.
-- Alternativa paga citada (Atendente.AI, atendimento) é incompatível com o problema de ML preditivo, deixando sem evidência real de quem paga.
-- Peça exige APIs externas pagas e o modo mínimo não executa código, reduzindo viabilidade para pessoa só com pouco dinheiro.
-- Descarte foi honesto e trouxe experimento e próximo passo verificável, mas a próxima rodada precisa achar peça executável localmente.
+- Aderente ao refoco em RAG local barato, com repositório público pouco visível, licença MIT conferida e ambas as URLs verificadas na rodada.
+- Apresenta experimento concreto com métricas, meta, limite de reprovação e próximo passo verificável em ambiente local.
+- Há pequena contradição sobre o preço do MonoChat e sinal de pagamento apenas hipotético, repetindo o nicho contábil da rodada 029.
+- Faltou indicar requisitos mínimos de hardware para rodar modelos Ollama com tool calling confiável em computador comum.
 
 A régua do juiz (juiz/regras.md) continua valendo integralmente.
 === FIM DA DIRETRIZ DO JUIZ ===

@@ -26,3 +26,4 @@
 | 029 | RAG local barato | rodadas/029-20270101T1853Z.md | 2027-01-01 15:53:34 |
 | 030 | modelos pequenos e provedores gratuitos | rodadas/030-20270101T2144Z.md | 2027-01-01 18:44:20 |
 | 031 | agentes e multiagentes | rodadas/031-20270102T0043Z.md | 2027-01-01 21:43:35 |
+| 032 | RAG local barato | rodadas/032-20270102T0333Z.md | 2027-01-02 00:33:19 |

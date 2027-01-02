@@ -1,50 +1,50 @@
-# Observatório · rodada 031
+# Observatório · rodada 032
 
-Tema do refoco: agentes e multiagentes
-Gerado em: 2027-01-01 21:43:35 (Brasília)
+Tema do refoco: RAG local barato
+Gerado em: 2027-01-02 00:33:19 (Brasília)
 
 ## Sinal
-- Em backtest de 52 semanas com 15 large caps europeias, o portfólio FIRMAS teve retorno cumulativo líquido de 58.03% versus 34.18% do momentum, com custo estimado de EUR 21.91 de inferência.
-- Fonte: https://arxiv.org/abs/2612.50755 — trecho conferido pelo código: "Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM."
+- o sistema multi-agente colocou a fonte-alvo entre os 5 primeiros resultados em 70.6% dos casos (3 execuções), contra 31.1% do RAG convencional e 29.0% de agente único
+- Fonte: https://arxiv.org/abs/2612.49463 — trecho conferido pelo código: "the system placed a target source among the first five results in 70.6% of cases across three runs. Conventional retrieval-augmented generation achieved 31.1%"
 
 ## Consistência
-O sinal é um resultado pontual de backtest em 15 ações europeias de large cap, não uma evidência de desempenho futuro ou generalizável para outros mercados.
+consistente dentro do benchmark controlado de 193 perguntas elegíveis em 3 execuções; o ganho se explica pela combinação de agentes e intercalação de resultados por fonte, não por melhoria de segurança ou tempo de revisão medidos
 
 ## Ponte para o Brasil
-Analistas de fundos de ações brasileiros (FIA) produzem relatórios fundamentalistas e podem rodar localmente via OMA com Ollama, sem API paga, a custo estimado de EUR 0,03 por brief.
+Adoção viável em escritórios de inspeção NR-13 no Brasil: documentos em português, máquinas locais e volume pequeno (dezenas de laudos por cliente); o ganho de retrieval multi-agente pode reduzir busca manual em normas e relatórios, mas depende de modelo local com bom português.
 
 ## Quem paga
-- Quem paga: analistas de equity de pequenas gestoras brasileiras que já usam assistente de IA por assinatura
-- Por que pagaria (hipótese): eles já pagam por IA para redigir análises e precisam rastrear afirmações a evidências
-- Alternativa paga: ChatGPT Plus
-- Preço publicado: ChatGPT Plus: R$ 99,90 por mês
-- Fonte: https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia — trecho conferido pelo código: "ChatGPT Plus: R$ 99,90 por mês, segundo a ."
+- Quem paga: Engenheiros de integridade mecânica em plantas químicas e refinarias brasileiras que revisam laudos, normas e relatórios de incidente.
+- Por que pagaria (hipótese): Porque o sistema multi-agente elevou de 31,1% para 70,6% a taxa de fonte-alvo entre os 5 primeiros resultados, reduzindo busca manual em documentos técnicos.
+- Alternativa paga: MonoChat, base de conhecimento de IA com RAG para chatbots e fluxos de agentes.
+- Preço publicado: US$ 150 de crédito MonoChat para o primeiro mês de Growth.
+- Fonte: https://monochat.ai/pt/features/ai-knowledge-base — trecho conferido pelo código: "O seu primeiro mês de Growth é por nossa conta: US$ 150 de crédito MonoChat, sem cartão de crédito."
 
 ## Peça aberta para teste local
-- Peça técnica: open-multi-agent/open-multi-agent (https://github.com/open-multi-agent/open-multi-agent)
-- Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2027-01-02, 7214 estrelas
+- Peça técnica: Marker-Inc-Korea/AutoRAG (https://github.com/Marker-Inc-Korea/AutoRAG)
+- Licença: Apache-2.0 (conferida na API do GitHub)
+- Atividade: último envio em 2027-01-01, 6468 estrelas
 
 ## Contraprova
-Não há evidência de que gestoras brasileiras paguem por relatórios multiagente; a alternativa paga publicada é ChatGPT Plus a R$ 99,90 por mês e o backtest é apenas europeu.
+Não há evidência de uso no Brasil; a fonte é química nos EUA e o benchmark é em inglês. MonoChat oferece RAG pago em nuvem (US$ 150 de crédito no primeiro mês do plano Growth), enquanto AutoRAG roda 100% local sem API paga.
 
 ## Direção
 APTO para teste local
 
-- Pergunta verificável: Em 4 semanas, um piloto com 5 ações da B3 gera relatórios com claims vinculados a evidência e mantém share de claims não suportados abaixo de 10,6%?
-- Próximo passo verificável: Rodar o demo local do OMA sem API key e auditar offline os relatórios de 5 ações da B3; conclusão quando o relatório for auditado e o share de claims não suportados for medido.
+- Pergunta verificável: Em 20 perguntas sobre prazos de re-inspeção NR-13, o AutoRAG local coloca a fonte-alvo (laudo ou norma) entre os 5 primeiros resultados em pelo menos 60% dos casos em 3 execuções?
+- Próximo passo verificável: Clonar AutoRAG (Apache-2.0), indexar 50 laudos NR-13 em português e rodar as 20 perguntas com fonte-alvo conhecida; critério de conclusão: hit@5 ≥ 60% em 3 execuções.
 
-Feito: rodada 031 de Observatório
+Feito: rodada 032 de Observatório
 Pendente: executar o próximo passo.
-Próxima tarefa: Rodar o demo local do OMA sem API key e auditar offline os relatórios de 5 ações da B3; conclusão quando o relatório for auditado e o share de claims não suportados for medido.
+Próxima tarefa: Clonar AutoRAG (Apache-2.0), indexar 50 laudos NR-13 em português e rodar as 20 perguntas com fonte-alvo conhecida; critério de conclusão: hit@5 ≥ 60% em 3 execuções.
 
 ## Páginas abertas nesta rodada
-- https://arxiv.org/abs/2612.50755 (arXiv, 2026-12-31)
-- https://arxiv.org/abs/2612.48259 (arXiv, 2026-12-30)
-- https://arxiv.org/abs/2612.43098 (arXiv, 2026-12-27)
-- https://arxiv.org/abs/2612.41898 (arXiv, 2026-12-25)
-- https://gruponinja.com.br/blog/quanto-custa-um-agente-de-ia (Página web, sem data)
-- https://tolky.to/blog/quanto-custa-implementar-agente-ia-empresa-guia-custos-2026 (Página web, sem data)
-- https://www.retellai.com/pt/blog/ai-voice-agent-pricing-full-cost-breakdown-platform-comparison-roi-analysis (Página web, sem data)
-- https://github.com/open-multi-agent/open-multi-agent (GitHub, 2027-01-02)
-- https://github.com/LazyAGI/LazyLLM (GitHub, 2026-12-21)
+- https://arxiv.org/abs/2612.49463 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.48742 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47513 (arXiv, 2026-12-30)
+- https://arxiv.org/abs/2612.47207 (arXiv, 2026-12-29)
+- https://monochat.ai/pt/features/ai-knowledge-base (Página web, sem data)
+- https://www.mochii.ai/pt/features/knowledge-base (Página web, sem data)
+- https://docsbot.ai/pt (Página web, sem data)
+- https://github.com/Marker-Inc-Korea/AutoRAG (GitHub, 2027-01-01)
+- https://github.com/u14app/neo-chat (GitHub, 2027-01-01)

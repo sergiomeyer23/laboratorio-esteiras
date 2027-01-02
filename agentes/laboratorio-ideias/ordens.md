@@ -1,17 +1,17 @@
-Gerado em: 2027-01-01 21:41:43 (Brasília)
+Gerado em: 2027-01-02 00:30:59 (Brasília)
 
 # Ordem do Engenheiro
 
-Vale a partir da rodada 032
+Vale a partir da rodada 033
 
-## Ideia da rodada 031: marieai/marie-ai (CONSERTAR)
+## Ideia da rodada 032: kostadindev/knowledge-base-builder (SEGUIR)
 
-Decisão: CONSERTAR
+Decisão: SEGUIR
 
-- Motivo: A arquitetura agentic com DAGs e LLM/VLLM do Marie-AI pode exigir recursos além de um computador comum, comprometendo a viabilidade para um solo desenvolvedor.
-- Próximo passo verificável: Prototipar uma versão mínima com classificador de texto fine-tuned local (ex.: BERTimbau) sobre 200 documentos sintéticos e medir acurácia de tipo de ação antes de adotar a arquitetura agentic completa.
+- Motivo: Nicho com dor clara (perguntas repetitivas por WhatsApp e busca manual em PDFs) e alternativa paga cara (TotalBot R$ 1.200/mês), com caminho local viável via extração bruta sem API paga
+- Próximo passo verificável: Instalar o pacote core via pip, gerar base Markdown a partir de 5 documentos públicos locais e rodar as 20 perguntas sintéticas medindo acurácia; conclusão quando acerto >= 80% em 2 semanas
 
 ## Reconferência na API do GitHub
-- Peça técnica: marieai/marie-ai (https://github.com/marieai/marie-ai)
+- Peça técnica: kostadindev/knowledge-base-builder (https://github.com/kostadindev/knowledge-base-builder)
 - Licença: MIT (conferida na API do GitHub)
-- Atividade: último envio em 2026-12-31, 98 estrelas
+- Atividade: último envio em 2026-08-16, 11 estrelas
